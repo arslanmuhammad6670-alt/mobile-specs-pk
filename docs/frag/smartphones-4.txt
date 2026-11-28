@@ -1,4 +1,14 @@
-<div class="card" data-name="realme c55 realme smartphones" data-brand="Realme" data-price="33999" data-year="2023">
+<div class="card" data-name="realme c51 realme smartphones" data-brand="Realme" data-price="35999" data-year="2023">
+<span class="badge disc">Discontinued</span>
+<picture><source type="image/webp" srcset="img/realme-c51/main.webp"><img class="cardimg" src="img/realme-c51/main.jpg" alt="Realme C51" loading="lazy"></picture>
+<div class="cbody">
+<span class="cat">Smartphones</span>
+<p class="ct"><a href="phones/realme-c51.html">Realme C51</a></p>
+<div class="price"><span class="prc" data-pkr="35999"><b class="pkrv">Rs 35,999</b> <span class="usdv">$130</span></span><span class="plabel">Estimated price</span></div><div class="spec">6.74&quot; display</div><div class="spec">Unisoc Tiger T612</div><div class="spec">3 / 4 / 6 GB RAM</div><div class="spec">5000 mAh</div>
+<div class="spec">6.74&quot; display · Unisoc Tiger T612 · 3 / 4 / 6 GB RAM · 5000 mAh</div>
+<div class="btnrow"><a class="btn" href="phones/realme-c51.html">Full Specs</a>
+<a class="btn alt" href="compare.html?a=realme-c51">Compare</a></div>
+</div></div><div class="card" data-name="realme c55 realme smartphones" data-brand="Realme" data-price="33999" data-year="2023">
 <span class="badge disc">Discontinued</span>
 <picture><source type="image/webp" srcset="img/realme-c55/main.webp"><img class="cardimg" src="img/realme-c55/main.jpg" alt="Realme C55" loading="lazy"></picture>
 <div class="cbody">
@@ -568,13 +578,13 @@
 <div class="spec">6.82&quot; display · Mediatek MT6769Z Helio G85 · 4 / 8 GB RAM · 7000 mAh</div>
 <div class="btnrow"><a class="btn" href="phones/tecno-pova-neo-3.html">Full Specs</a>
 <a class="btn alt" href="compare.html?a=tecno-pova-neo-3">Compare</a></div>
-</div></div><div class="card" data-name="tecno spark 10 tecno smartphones" data-brand="Tecno" data-price="42999" data-year="2023">
+</div></div><div class="card" data-name="tecno spark 10 tecno smartphones" data-brand="Tecno" data-price="34999" data-year="2023">
 <span class="badge disc">Discontinued</span>
 <picture><source type="image/webp" srcset="img/tecno-spark-10/main.webp"><img class="cardimg" src="img/tecno-spark-10/main.jpg" alt="Tecno Spark 10" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/tecno-spark-10.html">Tecno Spark 10</a></p>
-<div class="price"><span class="prc" data-pkr="42999"><b class="pkrv">Rs 42,999</b> <span class="usdv">$155</span></span><span class="plabel">Estimated price</span></div><div class="spec">6.6&quot; display</div><div class="spec">Mediatek MT6765 Helio G37</div><div class="spec">8 GB RAM</div><div class="spec">5000 mAh</div>
+<div class="price"><span class="prc" data-pkr="34999"><b class="pkrv">Rs 34,999</b> <span class="usdv">$126</span></span><span class="plabel">Official price · Pakistan</span></div><div class="spec">6.6&quot; display</div><div class="spec">Mediatek MT6765 Helio G37</div><div class="spec">8 GB RAM</div><div class="spec">5000 mAh</div>
 <div class="spec">6.6&quot; display · Mediatek MT6765 Helio G37 · 8 GB RAM · 5000 mAh</div>
 <div class="btnrow"><a class="btn" href="phones/tecno-spark-10.html">Full Specs</a>
 <a class="btn alt" href="compare.html?a=tecno-spark-10">Compare</a></div>
@@ -3988,14 +3998,4 @@
 <div class="spec">6.58&quot; display · Mediatek Helio G99 · 12 GB RAM · 9600 mAh</div>
 <div class="btnrow"><a class="btn" href="phones/ulefone-power-armor-19.html">Full Specs</a>
 <a class="btn alt" href="compare.html?a=ulefone-power-armor-19">Compare</a></div>
-</div></div><div class="card" data-name="vivo s15 vivo smartphones" data-brand="Vivo" data-price="117999" data-year="2022">
-<span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/vivo-s15/main.webp"><img class="cardimg" src="img/vivo-s15/main.jpg" alt="Vivo S15" loading="lazy"></picture>
-<div class="cbody">
-<span class="cat">Smartphones</span>
-<p class="ct"><a href="phones/vivo-s15.html">Vivo S15</a></p>
-<div class="price"><span class="prc" data-pkr="117999"><b class="pkrv">Rs 117,999</b> <span class="usdv">$426</span></span><span class="plabel">Estimated price</span></div><div class="spec">6.62&quot; display</div><div class="spec">Qualcomm SM8250-AC Snapdragon 870 5G</div><div class="spec">8 / 12 GB RAM</div><div class="spec">4500 mAh</div>
-<div class="spec">6.62&quot; display · Qualcomm SM8250-AC Snapdragon 870 5G · 8 / 12 GB RAM · 4500 mAh</div>
-<div class="btnrow"><a class="btn" href="phones/vivo-s15.html">Full Specs</a>
-<a class="btn alt" href="compare.html?a=vivo-s15">Compare</a></div>
 </div></div>

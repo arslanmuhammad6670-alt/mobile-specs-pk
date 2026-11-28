@@ -13242,11 +13242,11 @@
   "name": "Vivo Y01",
   "brand": "Vivo",
   "cat": "Smartphones",
-  "price": 166,
-  "price_pkr": 45999,
+  "price": 87,
+  "price_pkr": 23999,
   "path": "phones/vivo-y01.html",
   "sb": 5,
-  "pl": "Estimated price"
+  "pl": "Official price"
  },
  {
   "slug": "tecno-f1",
@@ -13352,11 +13352,11 @@
   "name": "Xiaomi Poco M3",
   "brand": "Xiaomi",
   "cat": "Smartphones",
-  "price": 152,
-  "price_pkr": 41999,
+  "price": 98,
+  "price_pkr": 26999,
   "path": "phones/xiaomi-poco-m3.html",
   "sb": 16,
-  "pl": "Estimated price"
+  "pl": "Official price"
  },
  {
   "slug": "xiaomi-mi-11-lite-5g",
@@ -13418,11 +13418,11 @@
   "name": "Vivo Y15c",
   "brand": "Vivo",
   "cat": "Smartphones",
-  "price": 116,
-  "price_pkr": 31999,
+  "price": 123,
+  "price_pkr": 33999,
   "path": "phones/vivo-y15c.html",
   "sb": 15,
-  "pl": "Estimated price"
+  "pl": "Official price"
  },
  {
   "slug": "tecno-pop-5",
@@ -13440,11 +13440,11 @@
   "name": "Tecno Spark 10",
   "brand": "Tecno",
   "cat": "Smartphones",
-  "price": 155,
-  "price_pkr": 42999,
+  "price": 126,
+  "price_pkr": 34999,
   "path": "phones/tecno-spark-10.html",
   "sb": 12,
-  "pl": "Estimated price"
+  "pl": "Official price"
  },
  {
   "slug": "vivo-x60",
@@ -13484,22 +13484,22 @@
   "name": "Realme 5i",
   "brand": "Realme",
   "cat": "Smartphones",
-  "price": 192,
-  "price_pkr": 52999,
+  "price": 90,
+  "price_pkr": 24999,
   "path": "phones/realme-5i.html",
   "sb": 22,
-  "pl": "Estimated price"
+  "pl": "Official price"
  },
  {
   "slug": "realme-7i",
   "name": "Realme 7i",
   "brand": "Realme",
   "cat": "Smartphones",
-  "price": 202,
-  "price_pkr": 55999,
+  "price": 126,
+  "price_pkr": 34999,
   "path": "phones/realme-7i.html",
   "sb": 12,
-  "pl": "Estimated price"
+  "pl": "Official price"
  },
  {
   "slug": "oppo-a16k",
@@ -13649,11 +13649,11 @@
   "name": "Samsung Galaxy M31",
   "brand": "Samsung",
   "cat": "Smartphones",
-  "price": 347,
-  "price_pkr": 95999,
+  "price": 163,
+  "price_pkr": 45000,
   "path": "phones/samsung-galaxy-m31.html",
   "sb": 19,
-  "pl": "Estimated price"
+  "pl": "Official price"
  },
  {
   "slug": "samsung-galaxy-z-fold2-5g",
@@ -13682,11 +13682,11 @@
   "name": "Itel A100c",
   "brand": "Itel",
   "cat": "Smartphones",
-  "price": 112,
-  "price_pkr": 30999,
+  "price": 90,
+  "price_pkr": 24999,
   "path": "phones/itel-a100c.html",
   "sb": 11,
-  "pl": "Estimated price"
+  "pl": "Official price"
  },
  {
   "slug": "xiaomi-note-8",
@@ -13847,11 +13847,11 @@
   "name": "Samsung Galaxy S20",
   "brand": "Samsung",
   "cat": "Smartphones",
-  "price": 249,
-  "price_pkr": 68999,
+  "price": 618,
+  "price_pkr": 170999,
   "path": "phones/samsung-galaxy-s20.html",
   "sb": 14,
-  "pl": "Estimated price"
+  "pl": "Official price"
  },
  {
   "slug": "siemens-s6",

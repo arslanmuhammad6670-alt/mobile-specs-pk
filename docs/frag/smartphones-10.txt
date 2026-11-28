@@ -1,4 +1,14 @@
-<div class="card" data-name="apple iphone 3gs apple smartphones" data-brand="Apple" data-price="33999" data-year="2009">
+<div class="card" data-name="nokia x5-01 nokia smartphones" data-brand="Nokia" data-price="36999" data-year="2010">
+<span class="badge disc">Discontinued</span>
+<picture><source type="image/webp" srcset="img/nokia-x5-01/main.webp"><img class="cardimg" src="img/nokia-x5-01/main.jpg" alt="Nokia X5-01" loading="lazy"></picture>
+<div class="cbody">
+<span class="cat">Smartphones</span>
+<p class="ct"><a href="phones/nokia-x5-01.html">Nokia X5-01</a></p>
+<div class="price"><span class="prc" data-pkr="36999"><b class="pkrv">Rs 36,999</b> <span class="usdv">$134</span></span><span class="plabel">Estimated price</span></div><div class="spec">2.36&quot; display</div><div class="spec">600 MHz ARM 11</div><div class="spec">950 mAh</div>
+<div class="spec">2.36&quot; display · 600 MHz ARM 11 · 950 mAh</div>
+<div class="btnrow"><a class="btn" href="phones/nokia-x5-01.html">Full Specs</a>
+<a class="btn alt" href="compare.html?a=nokia-x5-01">Compare</a></div>
+</div></div><div class="card" data-name="apple iphone 3gs apple smartphones" data-brand="Apple" data-price="33999" data-year="2009">
 <span class="badge disc">Discontinued</span>
 <picture><source type="image/webp" srcset="img/apple-iphone-3gs/main-card.webp"><img class="cardimg" src="img/apple-iphone-3gs/main-card.jpg" alt="Apple iPhone 3gs" loading="lazy"></picture>
 <div class="cbody">

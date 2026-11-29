@@ -3250,6 +3250,30 @@
   "pl": "Expected price"
  },
  {
+  "slug": "oneplus-turbo-6xs-5g",
+  "name": "OnePlus Turbo 6Xs",
+  "brand": "OnePlus",
+  "cat": "Smartphones",
+  "price": 296,
+  "price_pkr": 81999,
+  "path": "phones/oneplus-turbo-6xs-5g.html",
+  "sb": 14,
+  "exp": 1,
+  "pl": "Expected price"
+ },
+ {
+  "slug": "hp-omnibook-ultra-16",
+  "name": "HP OmniBook Ultra 16",
+  "brand": "HP",
+  "cat": "Laptops",
+  "price": 5963,
+  "price_pkr": 1649999,
+  "path": "laptops/hp-omnibook-ultra-16.html",
+  "sb": 7,
+  "exp": 1,
+  "pl": "Expected price"
+ },
+ {
   "slug": "samsung-galaxy-tab-s8",
   "name": "Samsung Galaxy Tab S8",
   "brand": "Samsung",

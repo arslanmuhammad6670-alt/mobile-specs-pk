@@ -14355,11 +14355,12 @@
   "name": "Itel It2165",
   "brand": "Itel",
   "cat": "Keypad Phones",
-  "price": null,
-  "price_pkr": null,
+  "price": 11,
+  "price_pkr": 2999,
   "path": "keypad/itel-it2165.html",
   "sb": 6,
-  "unv": 1
+  "unv": 1,
+  "pl": "Official price"
  },
  {
   "slug": "oppo-a3-pro-5g-a80",

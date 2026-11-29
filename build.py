@@ -272,7 +272,13 @@ EXPECTED_SLUGS = {"samsung-galaxy-z-fold8-ultra-5g", "samsung-galaxy-z-fold-wide
     # nightly 2026-11-28: OnePlus 15 finalised (global launch 13 Nov 2026,
     # verified official $899.99 base / India INR 85,999 -> Expected at
     # USD x 276.7, floor to ...999 = Rs 248,999); not officially in Pakistan.
-    "oneplus-15-5g"}
+    "oneplus-15-5g",
+    # watch 2026-11-29: OnePlus Turbo 6Xs (China launch Nov 29, verified
+    # official CNY 1,999 -> Expected at CNY x 41.3907, floor to ...999 =
+    # Rs 81,999) + HP OmniBook Ultra 16 (India launch Nov 26, verified
+    # official INR 5,49,999 -> Expected at INR x 3, nearest ...999 =
+    # Rs 1,649,999); neither officially in Pakistan.
+    "oneplus-turbo-6xs-5g", "hp-omnibook-ultra-16"}
 for _d in ALL:
     _d["price_expected"] = _d["slug"] in EXPECTED_SLUGS
 

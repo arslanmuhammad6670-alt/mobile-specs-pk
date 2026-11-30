@@ -3274,6 +3274,18 @@
   "pl": "Expected price"
  },
  {
+  "slug": "sharp-simple-smartphone-8",
+  "name": "Sharp Simple Smartphone 8",
+  "brand": "Sharp",
+  "cat": "Smartphones",
+  "price": 437,
+  "price_pkr": 120999,
+  "path": "phones/sharp-simple-smartphone-8.html",
+  "sb": 21,
+  "exp": 1,
+  "pl": "Expected price"
+ },
+ {
   "slug": "samsung-galaxy-tab-s8",
   "name": "Samsung Galaxy Tab S8",
   "brand": "Samsung",

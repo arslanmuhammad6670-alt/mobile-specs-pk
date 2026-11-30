@@ -4232,7 +4232,7 @@
 ],
 "name": "Itel A100",
 "price": null,
-"price_src": "approx",
+"price_src": "https://priceoye.pk/mobiles/itel/itel-a100",
 "price_unverified": true,
 "rows": [
 [
@@ -4420,7 +4420,7 @@
 ],
 "name": "Vivo Y53s",
 "price": 70999,
-"price_src": "approx",
+"price_src": "https://priceoye.pk/mobiles/vivo/vivo-y53s",
 "rows": [
 [
 "Launch Year",
@@ -6886,7 +6886,7 @@
 ],
 "name": "Realme C25s",
 "price": 23999,
-"price_src": "approx",
+"price_src": "https://priceoye.pk/mobiles/realme/realme-c25s",
 "rows": [
 [
 "Launch Year",
@@ -7642,7 +7642,7 @@
 ],
 "name": "Xiaomi 12 Pro",
 "price": 150999,
-"price_src": "approx",
+"price_src": "https://priceoye.pk/mobiles/xiaomi/xiaomi-12-pro",
 "rows": [
 [
 "Launch Year",
@@ -8971,7 +8971,7 @@
 ],
 "name": "Tecno Pop 5 LTE",
 "price": 24999,
-"price_src": "approx",
+"price_src": "https://priceoye.pk/mobiles/tecno/tecno-pop-5-lte",
 "rows": [
 [
 "Launch Year",

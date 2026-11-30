@@ -6934,11 +6934,11 @@
   "name": "Motorola Edge 70 Pro",
   "brand": "Motorola",
   "cat": "Smartphones",
-  "price": 528,
-  "price_pkr": 145999,
+  "price": 632,
+  "price_pkr": 174999,
   "path": "phones/motorola-edge-70-pro-5g.html",
   "sb": 17,
-  "pl": "Estimated price"
+  "pl": "Official price"
  },
  {
   "slug": "honor-600-5g",
@@ -14610,11 +14610,12 @@
   "name": "Itel A100",
   "brand": "Itel",
   "cat": "Smartphones",
-  "price": null,
-  "price_pkr": null,
+  "price": 126,
+  "price_pkr": 34999,
   "path": "phones/itel-a100.html",
   "sb": 19,
-  "unv": 1
+  "unv": 1,
+  "pl": "Official price"
  },
  {
   "slug": "redmi-note-15",
@@ -14632,11 +14633,11 @@
   "name": "Vivo Y53s",
   "brand": "Vivo",
   "cat": "Smartphones",
-  "price": 257,
-  "price_pkr": 70999,
+  "price": 148,
+  "price_pkr": 40999,
   "path": "phones/vivo-y53s.html",
   "sb": 17,
-  "pl": "Estimated price"
+  "pl": "Official price"
  },
  {
   "slug": "huawei-honor-5x",
@@ -14919,11 +14920,11 @@
   "name": "Realme C25s",
   "brand": "Realme",
   "cat": "Smartphones",
-  "price": 87,
-  "price_pkr": 23999,
+  "price": 163,
+  "price_pkr": 44999,
   "path": "phones/realme-c25s.html",
   "sb": 11,
-  "pl": "Estimated price"
+  "pl": "Official price"
  },
  {
   "slug": "realme-gt2-pro",
@@ -15007,11 +15008,11 @@
   "name": "Xiaomi 12 Pro",
   "brand": "Xiaomi",
   "cat": "Smartphones",
-  "price": 546,
-  "price_pkr": 150999,
+  "price": 755,
+  "price_pkr": 208999,
   "path": "phones/xiaomi-12-pro.html",
   "sb": 0,
-  "pl": "Estimated price"
+  "pl": "Official price"
  },
  {
   "slug": "xiaomi-redmi-note-3",
@@ -15172,11 +15173,11 @@
   "name": "Tecno Pop 5 LTE",
   "brand": "Tecno",
   "cat": "Smartphones",
-  "price": 90,
-  "price_pkr": 24999,
+  "price": 92,
+  "price_pkr": 25499,
   "path": "phones/tecno-pop-5-lte.html",
   "sb": 1,
-  "pl": "Estimated price"
+  "pl": "Official price"
  },
  {
   "slug": "vivo-y52s-5g",
@@ -22072,11 +22073,11 @@
   "name": "Motorola Edge 70 Pro",
   "brand": "Motorola",
   "cat": "Smartphones",
-  "price": 361,
-  "price_pkr": 99999,
+  "price": 632,
+  "price_pkr": 174999,
   "path": "phones/motorola-edge-70-pro.html",
   "sb": 4,
-  "pl": "Estimated price"
+  "pl": "Official price"
  },
  {
   "slug": "oppo-f21s-pro",

@@ -278,7 +278,12 @@ EXPECTED_SLUGS = {"samsung-galaxy-z-fold8-ultra-5g", "samsung-galaxy-z-fold-wide
     # Rs 81,999) + HP OmniBook Ultra 16 (India launch Nov 26, verified
     # official INR 5,49,999 -> Expected at INR x 3, nearest ...999 =
     # Rs 1,649,999); neither officially in Pakistan.
-    "oneplus-turbo-6xs-5g", "hp-omnibook-ultra-16"}
+    "oneplus-turbo-6xs-5g", "hp-omnibook-ultra-16",
+    # watch 2026-11-30: Sharp Simple Smartphone 8 (Japan-only, announced
+    # Nov 26, sale Dec 4, verified SoftBank list JPY 69,840 -> Expected
+    # at site JPY rate, floor to ...999 = Rs 120,999); not officially in
+    # Pakistan.
+    "sharp-simple-smartphone-8"}
 for _d in ALL:
     _d["price_expected"] = _d["slug"] in EXPECTED_SLUGS
 

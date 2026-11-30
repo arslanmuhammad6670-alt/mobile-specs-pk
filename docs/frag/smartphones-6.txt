@@ -1,6 +1,26 @@
-<div class="card" data-name="vivo y54s vivo smartphones" data-brand="Vivo" data-price="73999" data-year="2021">
+<div class="card" data-name="vivo y53s vivo smartphones" data-brand="Vivo" data-price="70999" data-year="2021">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/vivo-y54s/main-card.webp"><img class="cardimg" src="img/vivo-y54s/main-card.jpg" alt="Vivo Y54s" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/vivo-y53s/main.webp"><img class="cardimg" src="img/vivo-y53s/main.jpg" alt="Vivo Y53s" loading="lazy"></picture>
+<div class="cbody">
+<span class="cat">Smartphones</span>
+<p class="ct"><a href="phones/vivo-y53s.html">Vivo Y53s</a></p>
+<div class="price"><span class="prc" data-pkr="70999"><b class="pkrv">Rs 70,999</b> <span class="usdv">$257</span></span><span class="plabel">Estimated price</span></div><div class="spec">6.58&quot; display</div><div class="spec">Qualcomm SM4350 Snapdragon 480 5G</div><div class="spec">8 GB RAM</div><div class="spec">5000 mAh</div>
+<div class="spec">6.58&quot; display · Qualcomm SM4350 Snapdragon 480 5G · 8 GB RAM · 5000 mAh</div>
+<div class="btnrow"><a class="btn" href="phones/vivo-y53s.html">Full Specs</a>
+<a class="btn alt" href="compare.html?a=vivo-y53s">Compare</a></div>
+</div></div><div class="card" data-name="vivo y53s 5g vivo smartphones" data-brand="Vivo" data-price="70999" data-year="2021">
+<span class="badge disc">Discontinued</span>
+<picture><source type="image/webp" srcset="img/vivo-y53s-5g/main-card.webp"><img class="cardimg" src="img/vivo-y53s-5g/main-card.jpg" alt="Vivo Y53s 5G" loading="lazy"></picture>
+<div class="cbody">
+<span class="cat">Smartphones</span>
+<p class="ct"><a href="phones/vivo-y53s-5g.html">Vivo Y53s 5G</a></p>
+<div class="price"><span class="prc" data-pkr="70999"><b class="pkrv">Rs 70,999</b> <span class="usdv">$257</span></span><span class="plabel">Estimated price</span></div><div class="spec">6.58&quot; display</div><div class="spec">Qualcomm Snapdragon 480 5G</div><div class="spec">8 GB RAM</div><div class="spec">5000 mAh</div>
+<div class="spec">6.58&quot; display · Qualcomm Snapdragon 480 5G · 8 GB RAM · 5000 mAh</div>
+<div class="btnrow"><a class="btn" href="phones/vivo-y53s-5g.html">Full Specs</a>
+<a class="btn alt" href="compare.html?a=vivo-y53s-5g">Compare</a></div>
+</div></div><div class="card" data-name="vivo y54s vivo smartphones" data-brand="Vivo" data-price="73999" data-year="2021">
+<span class="badge disc">Discontinued</span>
+<picture><source type="image/webp" srcset="img/vivo-y54s/main.webp"><img class="cardimg" src="img/vivo-y54s/main.jpg" alt="Vivo Y54s" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/vivo-y54s.html">Vivo Y54s</a></p>
@@ -30,7 +50,7 @@
 <a class="btn alt" href="compare.html?a=vivo-y72-5g">Compare</a></div>
 </div></div><div class="card" data-name="vivo y73 vivo smartphones" data-brand="Vivo" data-price="73999" data-year="2021">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/vivo-y73/main-card.webp"><img class="cardimg" src="img/vivo-y73/main-card.jpg" alt="Vivo Y73" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/vivo-y73/main.webp"><img class="cardimg" src="img/vivo-y73/main.jpg" alt="Vivo Y73" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/vivo-y73.html">Vivo Y73</a></p>
@@ -110,7 +130,7 @@
 <a class="btn alt" href="compare.html?a=vivo-iqoo-neo-5">Compare</a></div>
 </div></div><div class="card" data-name="vivo iqoo neo5 lite vivo smartphones" data-brand="Vivo" data-price="89999" data-year="2021">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/vivo-iqoo-neo5-lite/main-card.webp"><img class="cardimg" src="img/vivo-iqoo-neo5-lite/main-card.jpg" alt="Vivo iQOO Neo5 Lite" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/vivo-iqoo-neo5-lite/main.webp"><img class="cardimg" src="img/vivo-iqoo-neo5-lite/main.jpg" alt="Vivo iQOO Neo5 Lite" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/vivo-iqoo-neo5-lite.html">Vivo iQOO Neo5 Lite</a></p>
@@ -160,7 +180,7 @@
 <a class="btn alt" href="compare.html?a=xiaomi-11-lite-5g-ne">Compare</a></div>
 </div></div><div class="card" data-name="xiaomi 11t xiaomi smartphones" data-brand="Xiaomi" data-price="55999" data-year="2021">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/xiaomi-11t/main.webp"><img class="cardimg" src="img/xiaomi-11t/main.jpg" alt="Xiaomi 11t" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/xiaomi-11t/main-card.webp"><img class="cardimg" src="img/xiaomi-11t/main-card.jpg" alt="Xiaomi 11t" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/xiaomi-11t.html">Xiaomi 11t</a></p>
@@ -170,7 +190,7 @@
 <a class="btn alt" href="compare.html?a=xiaomi-11t">Compare</a></div>
 </div></div><div class="card" data-name="xiaomi 11t pro xiaomi smartphones" data-brand="Xiaomi" data-price="56999" data-year="2021">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/xiaomi-11t-pro/main.webp"><img class="cardimg" src="img/xiaomi-11t-pro/main.jpg" alt="Xiaomi 11t Pro" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/xiaomi-11t-pro/main-card.webp"><img class="cardimg" src="img/xiaomi-11t-pro/main-card.jpg" alt="Xiaomi 11t Pro" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/xiaomi-11t-pro.html">Xiaomi 11t Pro</a></p>
@@ -180,7 +200,7 @@
 <a class="btn alt" href="compare.html?a=xiaomi-11t-pro">Compare</a></div>
 </div></div><div class="card" data-name="xiaomi 12 xiaomi smartphones" data-brand="Xiaomi" data-price="199999" data-year="2021">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/xiaomi-12/main-card.webp"><img class="cardimg" src="img/xiaomi-12/main-card.jpg" alt="Xiaomi 12" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/xiaomi-12/main.webp"><img class="cardimg" src="img/xiaomi-12/main.jpg" alt="Xiaomi 12" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/xiaomi-12.html">Xiaomi 12</a></p>
@@ -230,7 +250,7 @@
 <a class="btn alt" href="compare.html?a=xiaomi-mi-10s">Compare</a></div>
 </div></div><div class="card" data-name="xiaomi mi 11 lite 5g xiaomi smartphones" data-brand="Xiaomi" data-price="37999" data-year="2021">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/xiaomi-mi-11-lite-5g/main-card.webp"><img class="cardimg" src="img/xiaomi-mi-11-lite-5g/main-card.jpg" alt="Xiaomi Mi 11 Lite 5G" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/xiaomi-mi-11-lite-5g/main.webp"><img class="cardimg" src="img/xiaomi-mi-11-lite-5g/main.jpg" alt="Xiaomi Mi 11 Lite 5G" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/xiaomi-mi-11-lite-5g.html">Xiaomi Mi 11 Lite 5G</a></p>
@@ -240,7 +260,7 @@
 <a class="btn alt" href="compare.html?a=xiaomi-mi-11-lite-5g">Compare</a></div>
 </div></div><div class="card" data-name="xiaomi mi 11 pro xiaomi smartphones" data-brand="Xiaomi" data-price="" data-year="2021">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/xiaomi-mi-11-pro/main-card.webp"><img class="cardimg" src="img/xiaomi-mi-11-pro/main-card.jpg" alt="Xiaomi Mi 11 Pro" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/xiaomi-mi-11-pro/main.webp"><img class="cardimg" src="img/xiaomi-mi-11-pro/main.jpg" alt="Xiaomi Mi 11 Pro" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/xiaomi-mi-11-pro.html">Xiaomi Mi 11 Pro</a></p>
@@ -320,7 +340,7 @@
 <a class="btn alt" href="compare.html?a=xiaomi-note-10t-aurora-green">Compare</a></div>
 </div></div><div class="card" data-name="xiaomi poco f3 xiaomi smartphones" data-brand="Xiaomi" data-price="56999" data-year="2021">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/xiaomi-poco-f3/main-card.webp"><img class="cardimg" src="img/xiaomi-poco-f3/main-card.jpg" alt="Xiaomi Poco F3" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/xiaomi-poco-f3/main.webp"><img class="cardimg" src="img/xiaomi-poco-f3/main.jpg" alt="Xiaomi Poco F3" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/xiaomi-poco-f3.html">Xiaomi Poco F3</a></p>
@@ -470,7 +490,7 @@
 <a class="btn alt" href="compare.html?a=apple-iphone-12-pro">Compare</a></div>
 </div></div><div class="card" data-name="apple iphone 12 pro max apple smartphones" data-brand="Apple" data-price="241000" data-year="2020">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/apple-iphone-12-pro-max/main-card.webp"><img class="cardimg" src="img/apple-iphone-12-pro-max/main-card.jpg" alt="Apple iPhone 12 Pro Max" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/apple-iphone-12-pro-max/main.webp"><img class="cardimg" src="img/apple-iphone-12-pro-max/main.jpg" alt="Apple iPhone 12 Pro Max" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/apple-iphone-12-pro-max.html">Apple iPhone 12 Pro Max</a></p>
@@ -500,7 +520,7 @@
 <a class="btn alt" href="compare.html?a=asus-rog-phone-3">Compare</a></div>
 </div></div><div class="card" data-name="asus rog phone 3 strix edition asus smartphones" data-brand="Asus" data-price="186999" data-year="2020">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/asus-rog-phone-3-strix-edition/main.webp"><img class="cardimg" src="img/asus-rog-phone-3-strix-edition/main.jpg" alt="Asus ROG Phone 3 Strix Edition" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/asus-rog-phone-3-strix-edition/main-card.webp"><img class="cardimg" src="img/asus-rog-phone-3-strix-edition/main-card.jpg" alt="Asus ROG Phone 3 Strix Edition" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/asus-rog-phone-3-strix-edition.html">Asus ROG Phone 3 Strix Edition</a></p>
@@ -570,7 +590,7 @@
 <a class="btn alt" href="compare.html?a=blackview-bv4900-pro">Compare</a></div>
 </div></div><div class="card" data-name="blackview bv5100 blackview smartphones" data-brand="Blackview" data-price="55999" data-year="2020">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/blackview-bv5100/main.webp"><img class="cardimg" src="img/blackview-bv5100/main.jpg" alt="Blackview Bv5100" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/blackview-bv5100/main-card.webp"><img class="cardimg" src="img/blackview-bv5100/main-card.jpg" alt="Blackview Bv5100" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/blackview-bv5100.html">Blackview Bv5100</a></p>
@@ -600,7 +620,7 @@
 <a class="btn alt" href="compare.html?a=blackview-bv9900-pro">Compare</a></div>
 </div></div><div class="card" data-name="doogee n20 pro doogee smartphones" data-brand="Doogee" data-price="52999" data-year="2020">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/doogee-n20-pro/main-card.webp"><img class="cardimg" src="img/doogee-n20-pro/main-card.jpg" alt="Doogee N20 Pro" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/doogee-n20-pro/main.webp"><img class="cardimg" src="img/doogee-n20-pro/main.jpg" alt="Doogee N20 Pro" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/doogee-n20-pro.html">Doogee N20 Pro</a></p>
@@ -610,7 +630,7 @@
 <a class="btn alt" href="compare.html?a=doogee-n20-pro">Compare</a></div>
 </div></div><div class="card" data-name="doogee n30 doogee smartphones" data-brand="Doogee" data-price="45999" data-year="2020">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/doogee-n30/main-card.webp"><img class="cardimg" src="img/doogee-n30/main-card.jpg" alt="Doogee N30" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/doogee-n30/main.webp"><img class="cardimg" src="img/doogee-n30/main.jpg" alt="Doogee N30" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/doogee-n30.html">Doogee N30</a></p>
@@ -690,7 +710,7 @@
 <a class="btn alt" href="compare.html?a=google-pixel-4a-5g">Compare</a></div>
 </div></div><div class="card" data-name="google pixel 5 google smartphones" data-brand="Google" data-price="88000" data-year="2020">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/google-pixel-5/main-card.webp"><img class="cardimg" src="img/google-pixel-5/main-card.jpg" alt="Google Pixel 5" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/google-pixel-5/main.webp"><img class="cardimg" src="img/google-pixel-5/main.jpg" alt="Google Pixel 5" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/google-pixel-5.html">Google Pixel 5</a></p>
@@ -740,7 +760,7 @@
 <a class="btn alt" href="compare.html?a=htc-desire-20-pro">Compare</a></div>
 </div></div><div class="card" data-name="htc desire 20+ htc smartphones" data-brand="HTC" data-price="77999" data-year="2020">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/htc-desire-20+/main-card.webp"><img class="cardimg" src="img/htc-desire-20+/main-card.jpg" alt="HTC Desire 20+" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/htc-desire-20+/main.webp"><img class="cardimg" src="img/htc-desire-20+/main.jpg" alt="HTC Desire 20+" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/htc-desire-20+.html">HTC Desire 20+</a></p>
@@ -760,7 +780,7 @@
 <a class="btn alt" href="compare.html?a=htc-u20-5g">Compare</a></div>
 </div></div><div class="card" data-name="htc wildfire e2 htc smartphones" data-brand="HTC" data-price="30999" data-year="2020">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/htc-wildfire-e2/main-card.webp"><img class="cardimg" src="img/htc-wildfire-e2/main-card.jpg" alt="HTC Wildfire E2" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/htc-wildfire-e2/main.webp"><img class="cardimg" src="img/htc-wildfire-e2/main.jpg" alt="HTC Wildfire E2" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/htc-wildfire-e2.html">HTC Wildfire E2</a></p>
@@ -800,7 +820,7 @@
 <a class="btn alt" href="compare.html?a=honor-30-pro">Compare</a></div>
 </div></div><div class="card" data-name="honor 9s honor smartphones" data-brand="Honor" data-price="27999" data-year="2020">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/honor-9s/main.webp"><img class="cardimg" src="img/honor-9s/main.jpg" alt="Honor 9s" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/honor-9s/main-card.webp"><img class="cardimg" src="img/honor-9s/main-card.jpg" alt="Honor 9s" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/honor-9s.html">Honor 9s</a></p>
@@ -850,7 +870,7 @@
 <a class="btn alt" href="compare.html?a=honor-view30-pro">Compare</a></div>
 </div></div><div class="card" data-name="honor x10 5g honor smartphones" data-brand="Honor" data-price="77999" data-year="2020">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/honor-x10-5g/main-card.webp"><img class="cardimg" src="img/honor-x10-5g/main-card.jpg" alt="Honor X10 5G" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/honor-x10-5g/main.webp"><img class="cardimg" src="img/honor-x10-5g/main.jpg" alt="Honor X10 5G" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/honor-x10-5g.html">Honor X10 5G</a></p>
@@ -920,7 +940,7 @@
 <a class="btn alt" href="compare.html?a=huawei-enjoy-20-pro-5g">Compare</a></div>
 </div></div><div class="card" data-name="huawei enjoy 20 se huawei smartphones" data-brand="Huawei" data-price="49999" data-year="2020">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/huawei-enjoy-20-se/main-card.webp"><img class="cardimg" src="img/huawei-enjoy-20-se/main-card.jpg" alt="Huawei Enjoy 20 SE" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/huawei-enjoy-20-se/main.webp"><img class="cardimg" src="img/huawei-enjoy-20-se/main.jpg" alt="Huawei Enjoy 20 SE" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/huawei-enjoy-20-se.html">Huawei Enjoy 20 SE</a></p>
@@ -940,7 +960,7 @@
 <a class="btn alt" href="compare.html?a=huawei-enjoy-20+-5g">Compare</a></div>
 </div></div><div class="card" data-name="huawei honor 30 huawei smartphones" data-brand="Huawei" data-price="" data-year="2020">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/huawei-honor-30/main-card.webp"><img class="cardimg" src="img/huawei-honor-30/main-card.jpg" alt="Huawei Honor 30" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/huawei-honor-30/main.webp"><img class="cardimg" src="img/huawei-honor-30/main.jpg" alt="Huawei Honor 30" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/huawei-honor-30.html">Huawei Honor 30</a></p>
@@ -950,7 +970,7 @@
 <a class="btn alt" href="compare.html?a=huawei-honor-30">Compare</a></div>
 </div></div><div class="card" data-name="huawei honor 30 pro + huawei smartphones" data-brand="Huawei" data-price="" data-year="2020">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/huawei-honor-30-pro-+/main-card.webp"><img class="cardimg" src="img/huawei-honor-30-pro-+/main-card.jpg" alt="Huawei Honor 30 Pro +" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/huawei-honor-30-pro-+/main.webp"><img class="cardimg" src="img/huawei-honor-30-pro-+/main.jpg" alt="Huawei Honor 30 Pro +" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/huawei-honor-30-pro-+.html">Huawei Honor 30 Pro +</a></p>
@@ -960,7 +980,7 @@
 <a class="btn alt" href="compare.html?a=huawei-honor-30-pro-+">Compare</a></div>
 </div></div><div class="card" data-name="huawei mate 30e pro huawei smartphones" data-brand="Huawei" data-price="210999" data-year="2020">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/huawei-mate-30e-pro/main-card.webp"><img class="cardimg" src="img/huawei-mate-30e-pro/main-card.jpg" alt="Huawei Mate 30e Pro" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/huawei-mate-30e-pro/main.webp"><img class="cardimg" src="img/huawei-mate-30e-pro/main.jpg" alt="Huawei Mate 30e Pro" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/huawei-mate-30e-pro.html">Huawei Mate 30e Pro</a></p>
@@ -1030,7 +1050,7 @@
 <a class="btn alt" href="compare.html?a=huawei-nova-7-5g">Compare</a></div>
 </div></div><div class="card" data-name="huawei nova 7 pro 5g huawei smartphones" data-brand="Huawei" data-price="148999" data-year="2020">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/huawei-nova-7-pro-5g/main-card.webp"><img class="cardimg" src="img/huawei-nova-7-pro-5g/main-card.jpg" alt="Huawei Nova 7 Pro 5G" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/huawei-nova-7-pro-5g/main.webp"><img class="cardimg" src="img/huawei-nova-7-pro-5g/main.jpg" alt="Huawei Nova 7 Pro 5G" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/huawei-nova-7-pro-5g.html">Huawei Nova 7 Pro 5G</a></p>
@@ -1040,7 +1060,7 @@
 <a class="btn alt" href="compare.html?a=huawei-nova-7-pro-5g">Compare</a></div>
 </div></div><div class="card" data-name="huawei nova 7 se 5g huawei smartphones" data-brand="Huawei" data-price="98999" data-year="2020">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/huawei-nova-7-se-5g/main.webp"><img class="cardimg" src="img/huawei-nova-7-se-5g/main.jpg" alt="Huawei Nova 7 SE 5G" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/huawei-nova-7-se-5g/main-card.webp"><img class="cardimg" src="img/huawei-nova-7-se-5g/main-card.jpg" alt="Huawei Nova 7 SE 5G" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/huawei-nova-7-se-5g.html">Huawei Nova 7 SE 5G</a></p>
@@ -1090,7 +1110,7 @@
 <a class="btn alt" href="compare.html?a=huawei-nova-8-pro-5g">Compare</a></div>
 </div></div><div class="card" data-name="huawei nova 8 se huawei smartphones" data-brand="Huawei" data-price="101999" data-year="2020">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/huawei-nova-8-se/main-card.webp"><img class="cardimg" src="img/huawei-nova-8-se/main-card.jpg" alt="Huawei Nova 8 SE" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/huawei-nova-8-se/main.webp"><img class="cardimg" src="img/huawei-nova-8-se/main.jpg" alt="Huawei Nova 8 SE" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/huawei-nova-8-se.html">Huawei Nova 8 SE</a></p>
@@ -1100,7 +1120,7 @@
 <a class="btn alt" href="compare.html?a=huawei-nova-8-se">Compare</a></div>
 </div></div><div class="card" data-name="huawei p smart 2020 huawei smartphones" data-brand="Huawei" data-price="61999" data-year="2020">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/huawei-p-smart-2020/main.webp"><img class="cardimg" src="img/huawei-p-smart-2020/main.jpg" alt="Huawei P Smart 2020" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/huawei-p-smart-2020/main-card.webp"><img class="cardimg" src="img/huawei-p-smart-2020/main-card.jpg" alt="Huawei P Smart 2020" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/huawei-p-smart-2020.html">Huawei P Smart 2020</a></p>
@@ -1110,7 +1130,7 @@
 <a class="btn alt" href="compare.html?a=huawei-p-smart-2020">Compare</a></div>
 </div></div><div class="card" data-name="huawei p smart 2021 huawei smartphones" data-brand="Huawei" data-price="70999" data-year="2020">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/huawei-p-smart-2021/main.webp"><img class="cardimg" src="img/huawei-p-smart-2021/main.jpg" alt="Huawei P Smart 2021" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/huawei-p-smart-2021/main-card.webp"><img class="cardimg" src="img/huawei-p-smart-2021/main-card.jpg" alt="Huawei P Smart 2021" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/huawei-p-smart-2021.html">Huawei P Smart 2021</a></p>
@@ -1150,7 +1170,7 @@
 <a class="btn alt" href="compare.html?a=huawei-p40-lite-5g">Compare</a></div>
 </div></div><div class="card" data-name="huawei p40 pro+ huawei smartphones" data-brand="Huawei" data-price="309999" data-year="2020">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/huawei-p40-pro+/main-card.webp"><img class="cardimg" src="img/huawei-p40-pro+/main-card.jpg" alt="Huawei P40 PRO+" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/huawei-p40-pro+/main.webp"><img class="cardimg" src="img/huawei-p40-pro+/main.jpg" alt="Huawei P40 PRO+" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/huawei-p40-pro+.html">Huawei P40 PRO+</a></p>
@@ -1170,7 +1190,7 @@
 <a class="btn alt" href="compare.html?a=huawei-p40-pro">Compare</a></div>
 </div></div><div class="card" data-name="huawei y6p huawei smartphones" data-brand="Huawei" data-price="49999" data-year="2020">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/huawei-y6p/main.webp"><img class="cardimg" src="img/huawei-y6p/main.jpg" alt="Huawei Y6p" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/huawei-y6p/main-card.webp"><img class="cardimg" src="img/huawei-y6p/main-card.jpg" alt="Huawei Y6p" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/huawei-y6p.html">Huawei Y6p</a></p>
@@ -1210,7 +1230,7 @@
 <a class="btn alt" href="compare.html?a=huawei-y8s">Compare</a></div>
 </div></div><div class="card" data-name="huawei y9a huawei smartphones" data-brand="Huawei" data-price="61999" data-year="2020">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/huawei-y9a/main.webp"><img class="cardimg" src="img/huawei-y9a/main.jpg" alt="Huawei Y9a" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/huawei-y9a/main-card.webp"><img class="cardimg" src="img/huawei-y9a/main-card.jpg" alt="Huawei Y9a" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/huawei-y9a.html">Huawei Y9a</a></p>
@@ -1220,7 +1240,7 @@
 <a class="btn alt" href="compare.html?a=huawei-y9a">Compare</a></div>
 </div></div><div class="card" data-name="infinix hot 10 lite infinix smartphones" data-brand="Infinix" data-price="14999" data-year="2020">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/infinix-hot-10-lite/main.webp"><img class="cardimg" src="img/infinix-hot-10-lite/main.jpg" alt="Infinix Hot 10 Lite" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/infinix-hot-10-lite/main-card.webp"><img class="cardimg" src="img/infinix-hot-10-lite/main-card.jpg" alt="Infinix Hot 10 Lite" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/infinix-hot-10-lite.html">Infinix Hot 10 Lite</a></p>
@@ -1310,7 +1330,7 @@
 <a class="btn alt" href="compare.html?a=lg-k22">Compare</a></div>
 </div></div><div class="card" data-name="lg k31 lg smartphones" data-brand="LG" data-price="39999" data-year="2020">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/lg-k31/main-card.webp"><img class="cardimg" src="img/lg-k31/main-card.jpg" alt="LG K31" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/lg-k31/main.webp"><img class="cardimg" src="img/lg-k31/main.jpg" alt="LG K31" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/lg-k31.html">LG K31</a></p>
@@ -1330,7 +1350,7 @@
 <a class="btn alt" href="compare.html?a=lg-k41s">Compare</a></div>
 </div></div><div class="card" data-name="lg k42 lg smartphones" data-brand="LG" data-price="42999" data-year="2020">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/lg-k42/main-card.webp"><img class="cardimg" src="img/lg-k42/main-card.jpg" alt="LG K42" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/lg-k42/main.webp"><img class="cardimg" src="img/lg-k42/main.jpg" alt="LG K42" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/lg-k42.html">LG K42</a></p>
@@ -1390,7 +1410,7 @@
 <a class="btn alt" href="compare.html?a=lg-k62">Compare</a></div>
 </div></div><div class="card" data-name="lg k7 lg smartphones" data-brand="LG" data-price="33999" data-year="2020">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/lg-k7/main-card.webp"><img class="cardimg" src="img/lg-k7/main-card.jpg" alt="LG K7" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/lg-k7/main.webp"><img class="cardimg" src="img/lg-k7/main.jpg" alt="LG K7" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/lg-k7.html">LG K7</a></p>
@@ -1410,7 +1430,7 @@
 <a class="btn alt" href="compare.html?a=lg-k71">Compare</a></div>
 </div></div><div class="card" data-name="lg k92 5g lg smartphones" data-brand="LG" data-price="104999" data-year="2020">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/lg-k92-5g/main-card.webp"><img class="cardimg" src="img/lg-k92-5g/main-card.jpg" alt="LG K92 5G" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/lg-k92-5g/main.webp"><img class="cardimg" src="img/lg-k92-5g/main.jpg" alt="LG K92 5G" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/lg-k92-5g.html">LG K92 5G</a></p>
@@ -1430,7 +1450,7 @@
 <a class="btn alt" href="compare.html?a=lg-q31">Compare</a></div>
 </div></div><div class="card" data-name="lg q51 lg smartphones" data-brand="LG" data-price="73999" data-year="2020">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/lg-q51/main.webp"><img class="cardimg" src="img/lg-q51/main.jpg" alt="LG Q51" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/lg-q51/main-card.webp"><img class="cardimg" src="img/lg-q51/main-card.jpg" alt="LG Q51" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/lg-q51.html">LG Q51</a></p>
@@ -1500,7 +1520,7 @@
 <a class="btn alt" href="compare.html?a=lg-velvet">Compare</a></div>
 </div></div><div class="card" data-name="lg velvet 5g lg smartphones" data-brand="LG" data-price="145999" data-year="2020">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/lg-velvet-5g/main.webp"><img class="cardimg" src="img/lg-velvet-5g/main.jpg" alt="LG Velvet 5G" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/lg-velvet-5g/main-card.webp"><img class="cardimg" src="img/lg-velvet-5g/main-card.jpg" alt="LG Velvet 5G" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/lg-velvet-5g.html">LG Velvet 5G</a></p>
@@ -1550,7 +1570,7 @@
 <a class="btn alt" href="compare.html?a=lg-w31">Compare</a></div>
 </div></div><div class="card" data-name="lg wing 5g lg smartphones" data-brand="LG" data-price="263999" data-year="2020">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/lg-wing-5g/main-card.webp"><img class="cardimg" src="img/lg-wing-5g/main-card.jpg" alt="LG Wing 5G" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/lg-wing-5g/main.webp"><img class="cardimg" src="img/lg-wing-5g/main.jpg" alt="LG Wing 5G" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/lg-wing-5g.html">LG Wing 5G</a></p>
@@ -1560,7 +1580,7 @@
 <a class="btn alt" href="compare.html?a=lg-wing-5g">Compare</a></div>
 </div></div><div class="card" data-name="motorola edge+ motorola smartphones" data-brand="Motorola" data-price="" data-year="2020">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/motorola-edge+/main.webp"><img class="cardimg" src="img/motorola-edge+/main.jpg" alt="Motorola EDGE+" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/motorola-edge+/main-card.webp"><img class="cardimg" src="img/motorola-edge+/main-card.jpg" alt="Motorola EDGE+" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/motorola-edge+.html">Motorola EDGE+</a></p>
@@ -1630,7 +1650,7 @@
 <a class="btn alt" href="compare.html?a=motorola-moto-g-power">Compare</a></div>
 </div></div><div class="card" data-name="motorola moto g pro motorola smartphones" data-brand="Motorola" data-price="98999" data-year="2020">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/motorola-moto-g-pro/main-card.webp"><img class="cardimg" src="img/motorola-moto-g-pro/main-card.jpg" alt="Motorola Moto G Pro" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/motorola-moto-g-pro/main.webp"><img class="cardimg" src="img/motorola-moto-g-pro/main.jpg" alt="Motorola Moto G Pro" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/motorola-moto-g-pro.html">Motorola Moto G Pro</a></p>
@@ -1740,7 +1760,7 @@
 <a class="btn alt" href="compare.html?a=motorola-razr-5g">Compare</a></div>
 </div></div><div class="card" data-name="nokia 3 v nokia smartphones" data-brand="Nokia" data-price="42999" data-year="2020">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/nokia-3-v/main.webp"><img class="cardimg" src="img/nokia-3-v/main.jpg" alt="Nokia 3 V" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/nokia-3-v/main-card.webp"><img class="cardimg" src="img/nokia-3-v/main-card.jpg" alt="Nokia 3 V" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/nokia-3-v.html">Nokia 3 V</a></p>
@@ -1780,7 +1800,7 @@
 <a class="btn alt" href="compare.html?a=nokia-8-v-5g-uw">Compare</a></div>
 </div></div><div class="card" data-name="nokia 8.3 5g nokia smartphones" data-brand="Nokia" data-price="145999" data-year="2020">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/nokia-8.3-5g/main.webp"><img class="cardimg" src="img/nokia-8.3-5g/main.jpg" alt="Nokia 8.3 5G" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/nokia-8.3-5g/main-card.webp"><img class="cardimg" src="img/nokia-8.3-5g/main-card.jpg" alt="Nokia 8.3 5G" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/nokia-8.3-5g.html">Nokia 8.3 5G</a></p>
@@ -1810,7 +1830,7 @@
 <a class="btn alt" href="compare.html?a=nokia-c3">Compare</a></div>
 </div></div><div class="card" data-name="oneplus 10 pro oneplus smartphones" data-brand="OnePlus" data-price="125999" data-year="2020">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/oneplus-10-pro/main.webp"><img class="cardimg" src="img/oneplus-10-pro/main.jpg" alt="OnePlus 10 Pro" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/oneplus-10-pro/main-card.webp"><img class="cardimg" src="img/oneplus-10-pro/main-card.jpg" alt="OnePlus 10 Pro" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/oneplus-10-pro.html">OnePlus 10 Pro</a></p>
@@ -1840,7 +1860,7 @@
 <a class="btn alt" href="compare.html?a=oneplus-8t+">Compare</a></div>
 </div></div><div class="card" data-name="oneplus 8t oneplus smartphones" data-brand="OnePlus" data-price="53999" data-year="2020">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/oneplus-8t/main-card.webp"><img class="cardimg" src="img/oneplus-8t/main-card.jpg" alt="OnePlus 8t" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/oneplus-8t/main.webp"><img class="cardimg" src="img/oneplus-8t/main.jpg" alt="OnePlus 8t" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/oneplus-8t.html">OnePlus 8t</a></p>
@@ -2020,7 +2040,7 @@
 <a class="btn alt" href="compare.html?a=oppo-a93-5g">Compare</a></div>
 </div></div><div class="card" data-name="oppo ace2 oppo smartphones" data-brand="Oppo" data-price="160999" data-year="2020">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/oppo-ace2/main.webp"><img class="cardimg" src="img/oppo-ace2/main.jpg" alt="Oppo Ace2" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/oppo-ace2/main-card.webp"><img class="cardimg" src="img/oppo-ace2/main-card.jpg" alt="Oppo Ace2" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/oppo-ace2.html">Oppo Ace2</a></p>
@@ -2050,7 +2070,7 @@
 <a class="btn alt" href="compare.html?a=oppo-f17">Compare</a></div>
 </div></div><div class="card" data-name="oppo f17 pro oppo smartphones" data-brand="Oppo" data-price="83999" data-year="2020">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/oppo-f17-pro/main.webp"><img class="cardimg" src="img/oppo-f17-pro/main.jpg" alt="Oppo F17 Pro" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/oppo-f17-pro/main-card.webp"><img class="cardimg" src="img/oppo-f17-pro/main-card.jpg" alt="Oppo F17 Pro" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/oppo-f17-pro.html">Oppo F17 Pro</a></p>
@@ -2090,7 +2110,7 @@
 <a class="btn alt" href="compare.html?a=oppo-find-x2-neo">Compare</a></div>
 </div></div><div class="card" data-name="oppo find x2 pro oppo smartphones" data-brand="Oppo" data-price="92999" data-year="2020">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/oppo-find-x2-pro/main.webp"><img class="cardimg" src="img/oppo-find-x2-pro/main.jpg" alt="Oppo Find X2 Pro" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/oppo-find-x2-pro/main-card.webp"><img class="cardimg" src="img/oppo-find-x2-pro/main-card.jpg" alt="Oppo Find X2 Pro" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/oppo-find-x2-pro.html">Oppo Find X2 Pro</a></p>
@@ -2110,7 +2130,7 @@
 <a class="btn alt" href="compare.html?a=oppo-k7x">Compare</a></div>
 </div></div><div class="card" data-name="oppo reno3 oppo smartphones" data-brand="Oppo" data-price="135999" data-year="2020">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/oppo-reno3/main.webp"><img class="cardimg" src="img/oppo-reno3/main.jpg" alt="Oppo Reno3" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/oppo-reno3/main-card.webp"><img class="cardimg" src="img/oppo-reno3/main-card.jpg" alt="Oppo Reno3" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/oppo-reno3.html">Oppo Reno3</a></p>
@@ -2130,7 +2150,7 @@
 <a class="btn alt" href="compare.html?a=oppo-reno3-pro">Compare</a></div>
 </div></div><div class="card" data-name="oppo reno4 5g oppo smartphones" data-brand="Oppo" data-price="58999" data-year="2020">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/oppo-reno4-5g/main-card.webp"><img class="cardimg" src="img/oppo-reno4-5g/main-card.jpg" alt="Oppo Reno4 5G" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/oppo-reno4-5g/main.webp"><img class="cardimg" src="img/oppo-reno4-5g/main.jpg" alt="Oppo Reno4 5G" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/oppo-reno4-5g.html">Oppo Reno4 5G</a></p>
@@ -2140,7 +2160,7 @@
 <a class="btn alt" href="compare.html?a=oppo-reno4-5g">Compare</a></div>
 </div></div><div class="card" data-name="oppo reno4 f oppo smartphones" data-brand="Oppo" data-price="77999" data-year="2020">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/oppo-reno4-f/main-card.webp"><img class="cardimg" src="img/oppo-reno4-f/main-card.jpg" alt="Oppo Reno4 F" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/oppo-reno4-f/main.webp"><img class="cardimg" src="img/oppo-reno4-f/main.jpg" alt="Oppo Reno4 F" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/oppo-reno4-f.html">Oppo Reno4 F</a></p>
@@ -2260,7 +2280,7 @@
 <a class="btn alt" href="compare.html?a=realme-10-5g">Compare</a></div>
 </div></div><div class="card" data-name="realme 5i realme smartphones" data-brand="Realme" data-price="24999" data-year="2020">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/realme-5i/main.webp"><img class="cardimg" src="img/realme-5i/main.jpg" alt="Realme 5i" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/realme-5i/main-card.webp"><img class="cardimg" src="img/realme-5i/main-card.jpg" alt="Realme 5i" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/realme-5i.html">Realme 5i</a></p>
@@ -2270,7 +2290,7 @@
 <a class="btn alt" href="compare.html?a=realme-5i">Compare</a></div>
 </div></div><div class="card" data-name="realme 6 realme smartphones" data-brand="Realme" data-price="36999" data-year="2020">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/realme-6/main.webp"><img class="cardimg" src="img/realme-6/main.jpg" alt="Realme 6" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/realme-6/main-card.webp"><img class="cardimg" src="img/realme-6/main-card.jpg" alt="Realme 6" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/realme-6.html">Realme 6</a></p>
@@ -2290,7 +2310,7 @@
 <a class="btn alt" href="compare.html?a=realme-6-pro">Compare</a></div>
 </div></div><div class="card" data-name="realme 6i realme smartphones" data-brand="Realme" data-price="123999" data-year="2020">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/realme-6i/main-card.webp"><img class="cardimg" src="img/realme-6i/main-card.jpg" alt="Realme 6i" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/realme-6i/main.webp"><img class="cardimg" src="img/realme-6i/main.jpg" alt="Realme 6i" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/realme-6i.html">Realme 6i</a></p>
@@ -2320,7 +2340,7 @@
 <a class="btn alt" href="compare.html?a=realme-7-5g">Compare</a></div>
 </div></div><div class="card" data-name="realme 7 pro realme smartphones" data-brand="Realme" data-price="58999" data-year="2020">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/realme-7-pro/main-card.webp"><img class="cardimg" src="img/realme-7-pro/main-card.jpg" alt="Realme 7 Pro" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/realme-7-pro/main.webp"><img class="cardimg" src="img/realme-7-pro/main.jpg" alt="Realme 7 Pro" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/realme-7-pro.html">Realme 7 Pro</a></p>
@@ -2480,7 +2500,7 @@
 <a class="btn alt" href="compare.html?a=realme-v5-5g">Compare</a></div>
 </div></div><div class="card" data-name="realme x3 super zoom realme smartphones" data-brand="Realme" data-price="" data-year="2020">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/realme-x3-super-zoom/main-card.webp"><img class="cardimg" src="img/realme-x3-super-zoom/main-card.jpg" alt="Realme X3 Super Zoom" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/realme-x3-super-zoom/main.webp"><img class="cardimg" src="img/realme-x3-super-zoom/main.jpg" alt="Realme X3 Super Zoom" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/realme-x3-super-zoom.html">Realme X3 Super Zoom</a></p>
@@ -2580,7 +2600,7 @@
 <a class="btn alt" href="compare.html?a=samsung-galaxy-a12">Compare</a></div>
 </div></div><div class="card" data-name="samsung galaxy a21 samsung smartphones" data-brand="Samsung" data-price="20999" data-year="2020">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/samsung-galaxy-a21/main.webp"><img class="cardimg" src="img/samsung-galaxy-a21/main.jpg" alt="Samsung Galaxy A21" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/samsung-galaxy-a21/main-card.webp"><img class="cardimg" src="img/samsung-galaxy-a21/main-card.jpg" alt="Samsung Galaxy A21" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/samsung-galaxy-a21.html">Samsung Galaxy A21</a></p>
@@ -2590,7 +2610,7 @@
 <a class="btn alt" href="compare.html?a=samsung-galaxy-a21">Compare</a></div>
 </div></div><div class="card" data-name="samsung galaxy a21s samsung smartphones" data-brand="Samsung" data-price="67999" data-year="2020">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/samsung-galaxy-a21s/main.webp"><img class="cardimg" src="img/samsung-galaxy-a21s/main.jpg" alt="Samsung Galaxy A21s" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/samsung-galaxy-a21s/main-card.webp"><img class="cardimg" src="img/samsung-galaxy-a21s/main-card.jpg" alt="Samsung Galaxy A21s" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/samsung-galaxy-a21s.html">Samsung Galaxy A21s</a></p>
@@ -2670,7 +2690,7 @@
 <a class="btn alt" href="compare.html?a=samsung-galaxy-m01">Compare</a></div>
 </div></div><div class="card" data-name="samsung galaxy m01 core samsung smartphones" data-brand="Samsung" data-price="18999" data-year="2020">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/samsung-galaxy-m01-core/main-card.webp"><img class="cardimg" src="img/samsung-galaxy-m01-core/main-card.jpg" alt="Samsung Galaxy M01 Core" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/samsung-galaxy-m01-core/main.webp"><img class="cardimg" src="img/samsung-galaxy-m01-core/main.jpg" alt="Samsung Galaxy M01 Core" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/samsung-galaxy-m01-core.html">Samsung Galaxy M01 Core</a></p>
@@ -2680,7 +2700,7 @@
 <a class="btn alt" href="compare.html?a=samsung-galaxy-m01-core">Compare</a></div>
 </div></div><div class="card" data-name="samsung galaxy m01s samsung smartphones" data-brand="Samsung" data-price="33999" data-year="2020">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/samsung-galaxy-m01s/main.webp"><img class="cardimg" src="img/samsung-galaxy-m01s/main.jpg" alt="Samsung Galaxy M01s" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/samsung-galaxy-m01s/main-card.webp"><img class="cardimg" src="img/samsung-galaxy-m01s/main-card.jpg" alt="Samsung Galaxy M01s" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/samsung-galaxy-m01s.html">Samsung Galaxy M01s</a></p>
@@ -2730,7 +2750,7 @@
 <a class="btn alt" href="compare.html?a=samsung-galaxy-m31s">Compare</a></div>
 </div></div><div class="card" data-name="samsung galaxy m51 samsung smartphones" data-brand="Samsung" data-price="145999" data-year="2020">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/samsung-galaxy-m51/main.webp"><img class="cardimg" src="img/samsung-galaxy-m51/main.jpg" alt="Samsung Galaxy M51" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/samsung-galaxy-m51/main-card.webp"><img class="cardimg" src="img/samsung-galaxy-m51/main-card.jpg" alt="Samsung Galaxy M51" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/samsung-galaxy-m51.html">Samsung Galaxy M51</a></p>
@@ -2740,7 +2760,7 @@
 <a class="btn alt" href="compare.html?a=samsung-galaxy-m51">Compare</a></div>
 </div></div><div class="card" data-name="samsung galaxy note10 lite samsung smartphones" data-brand="Samsung" data-price="169999" data-year="2020">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/samsung-galaxy-note10-lite/main.webp"><img class="cardimg" src="img/samsung-galaxy-note10-lite/main.jpg" alt="Samsung Galaxy Note10 Lite" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/samsung-galaxy-note10-lite/main-card.webp"><img class="cardimg" src="img/samsung-galaxy-note10-lite/main-card.jpg" alt="Samsung Galaxy Note10 Lite" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/samsung-galaxy-note10-lite.html">Samsung Galaxy Note10 Lite</a></p>
@@ -2850,7 +2870,7 @@
 <a class="btn alt" href="compare.html?a=samsung-galaxy-s20+-5g">Compare</a></div>
 </div></div><div class="card" data-name="samsung galaxy xcover pro samsung smartphones" data-brand="Samsung" data-price="34999" data-year="2020">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/samsung-galaxy-xcover-pro/main.webp"><img class="cardimg" src="img/samsung-galaxy-xcover-pro/main.jpg" alt="Samsung Galaxy Xcover Pro" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/samsung-galaxy-xcover-pro/main-card.webp"><img class="cardimg" src="img/samsung-galaxy-xcover-pro/main-card.jpg" alt="Samsung Galaxy Xcover Pro" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/samsung-galaxy-xcover-pro.html">Samsung Galaxy Xcover Pro</a></p>
@@ -2870,7 +2890,7 @@
 <a class="btn alt" href="compare.html?a=samsung-galaxy-z-flip-5g">Compare</a></div>
 </div></div><div class="card" data-name="samsung galaxy z fold 2 samsung smartphones" data-brand="Samsung" data-price="" data-year="2020">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/samsung-galaxy-z-fold-2/main.webp"><img class="cardimg" src="img/samsung-galaxy-z-fold-2/main.jpg" alt="Samsung Galaxy Z Fold 2" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/samsung-galaxy-z-fold-2/main-card.webp"><img class="cardimg" src="img/samsung-galaxy-z-fold-2/main-card.jpg" alt="Samsung Galaxy Z Fold 2" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/samsung-galaxy-z-fold-2.html">Samsung Galaxy Z Fold 2</a></p>
@@ -2890,7 +2910,7 @@
 <a class="btn alt" href="compare.html?a=samsung-galaxy-z-fold2-5g">Compare</a></div>
 </div></div><div class="card" data-name="sony xperia 1 ii sony smartphones" data-brand="Sony" data-price="216999" data-year="2020">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/sony-xperia-1-ii/main-card.webp"><img class="cardimg" src="img/sony-xperia-1-ii/main-card.jpg" alt="Sony Xperia 1 Ii" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/sony-xperia-1-ii/main.webp"><img class="cardimg" src="img/sony-xperia-1-ii/main.jpg" alt="Sony Xperia 1 Ii" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/sony-xperia-1-ii.html">Sony Xperia 1 Ii</a></p>
@@ -2990,7 +3010,7 @@
 <a class="btn alt" href="compare.html?a=tcl-1b">Compare</a></div>
 </div></div><div class="card" data-name="tcl 20 5g tcl smartphones" data-brand="TCL" data-price="92999" data-year="2020">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/tcl-20-5g/main.webp"><img class="cardimg" src="img/tcl-20-5g/main.jpg" alt="TCL 20 5G" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/tcl-20-5g/main-card.webp"><img class="cardimg" src="img/tcl-20-5g/main-card.jpg" alt="TCL 20 5G" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/tcl-20-5g.html">TCL 20 5G</a></p>
@@ -3030,7 +3050,7 @@
 <a class="btn alt" href="compare.html?a=tecno-camon-15-air">Compare</a></div>
 </div></div><div class="card" data-name="tecno camon 15 premier tecno smartphones" data-brand="Tecno" data-price="" data-year="2020">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/tecno-camon-15-premier/main.webp"><img class="cardimg" src="img/tecno-camon-15-premier/main.jpg" alt="Tecno Camon 15 Premier" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/tecno-camon-15-premier/main-card.webp"><img class="cardimg" src="img/tecno-camon-15-premier/main-card.jpg" alt="Tecno Camon 15 Premier" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/tecno-camon-15-premier.html">Tecno Camon 15 Premier</a></p>
@@ -3090,7 +3110,7 @@
 <a class="btn alt" href="compare.html?a=tecno-camon-16-s">Compare</a></div>
 </div></div><div class="card" data-name="tecno pop 4 lte tecno smartphones" data-brand="Tecno" data-price="" data-year="2020">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/tecno-pop-4-lte/main-card.webp"><img class="cardimg" src="img/tecno-pop-4-lte/main-card.jpg" alt="Tecno Pop 4 LTE" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/tecno-pop-4-lte/main.webp"><img class="cardimg" src="img/tecno-pop-4-lte/main.jpg" alt="Tecno Pop 4 LTE" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/tecno-pop-4-lte.html">Tecno Pop 4 LTE</a></p>
@@ -3190,7 +3210,7 @@
 <a class="btn alt" href="compare.html?a=tecno-spark-6-go">Compare</a></div>
 </div></div><div class="card" data-name="tecno spark go 2020 tecno smartphones" data-brand="Tecno" data-price="24999" data-year="2020">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/tecno-spark-go-2020/main.webp"><img class="cardimg" src="img/tecno-spark-go-2020/main.jpg" alt="Tecno Spark Go 2020" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/tecno-spark-go-2020/main-card.webp"><img class="cardimg" src="img/tecno-spark-go-2020/main-card.jpg" alt="Tecno Spark Go 2020" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/tecno-spark-go-2020.html">Tecno Spark Go 2020</a></p>
@@ -3230,7 +3250,7 @@
 <a class="btn alt" href="compare.html?a=ulefone-armor-8">Compare</a></div>
 </div></div><div class="card" data-name="ulefone armor 9 ulefone smartphones" data-brand="Ulefone" data-price="" data-year="2020">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/ulefone-armor-9/main.webp"><img class="cardimg" src="img/ulefone-armor-9/main.jpg" alt="Ulefone Armor 9" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/ulefone-armor-9/main-card.webp"><img class="cardimg" src="img/ulefone-armor-9/main-card.jpg" alt="Ulefone Armor 9" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/ulefone-armor-9.html">Ulefone Armor 9</a></p>
@@ -3250,7 +3270,7 @@
 <a class="btn alt" href="compare.html?a=ulefone-armor-9e">Compare</a></div>
 </div></div><div class="card" data-name="ulefone armor x5 pro ulefone smartphones" data-brand="Ulefone" data-price="" data-year="2020">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/ulefone-armor-x5-pro/main-card.webp"><img class="cardimg" src="img/ulefone-armor-x5-pro/main-card.jpg" alt="Ulefone Armor X5 Pro" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/ulefone-armor-x5-pro/main.webp"><img class="cardimg" src="img/ulefone-armor-x5-pro/main.jpg" alt="Ulefone Armor X5 Pro" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/ulefone-armor-x5-pro.html">Ulefone Armor X5 Pro</a></p>
@@ -3310,7 +3330,7 @@
 <a class="btn alt" href="compare.html?a=ulefone-note-9p">Compare</a></div>
 </div></div><div class="card" data-name="umidigi bison umidigi smartphones" data-brand="Umidigi" data-price="" data-year="2020">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/umidigi-bison/main.webp"><img class="cardimg" src="img/umidigi-bison/main.jpg" alt="Umidigi Bison" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/umidigi-bison/main-card.webp"><img class="cardimg" src="img/umidigi-bison/main-card.jpg" alt="Umidigi Bison" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/umidigi-bison.html">Umidigi Bison</a></p>
@@ -3460,7 +3480,7 @@
 <a class="btn alt" href="compare.html?a=vivo-y11s">Compare</a></div>
 </div></div><div class="card" data-name="vivo y12i vivo smartphones" data-brand="Vivo" data-price="33999" data-year="2020">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/vivo-y12i/main.webp"><img class="cardimg" src="img/vivo-y12i/main.jpg" alt="Vivo Y12i" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/vivo-y12i/main-card.webp"><img class="cardimg" src="img/vivo-y12i/main-card.jpg" alt="Vivo Y12i" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/vivo-y12i.html">Vivo Y12i</a></p>
@@ -3540,7 +3560,7 @@
 <a class="btn alt" href="compare.html?a=vivo-y20s">Compare</a></div>
 </div></div><div class="card" data-name="vivo y30 vivo smartphones" data-brand="Vivo" data-price="27999" data-year="2020">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/vivo-y30/main-card.webp"><img class="cardimg" src="img/vivo-y30/main-card.jpg" alt="Vivo Y30" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/vivo-y30/main.webp"><img class="cardimg" src="img/vivo-y30/main.jpg" alt="Vivo Y30" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/vivo-y30.html">Vivo Y30</a></p>
@@ -3590,7 +3610,7 @@
 <a class="btn alt" href="compare.html?a=vivo-y51s">Compare</a></div>
 </div></div><div class="card" data-name="vivo y52s 5g vivo smartphones" data-brand="Vivo" data-price="61999" data-year="2020">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/vivo-y52s-5g/main-card.webp"><img class="cardimg" src="img/vivo-y52s-5g/main-card.jpg" alt="Vivo Y52s 5G" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/vivo-y52s-5g/main.webp"><img class="cardimg" src="img/vivo-y52s-5g/main.jpg" alt="Vivo Y52s 5G" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/vivo-y52s-5g.html">Vivo Y52s 5G</a></p>
@@ -3630,7 +3650,7 @@
 <a class="btn alt" href="compare.html?a=vivo-z6">Compare</a></div>
 </div></div><div class="card" data-name="vivo iqoo 3 5g vivo smartphones" data-brand="Vivo" data-price="148999" data-year="2020">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/vivo-iqoo-3-5g/main.webp"><img class="cardimg" src="img/vivo-iqoo-3-5g/main.jpg" alt="Vivo iQOO 3 5G" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/vivo-iqoo-3-5g/main-card.webp"><img class="cardimg" src="img/vivo-iqoo-3-5g/main-card.jpg" alt="Vivo iQOO 3 5G" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/vivo-iqoo-3-5g.html">Vivo iQOO 3 5G</a></p>
@@ -3660,7 +3680,7 @@
 <a class="btn alt" href="compare.html?a=vivo-iqoo-u1">Compare</a></div>
 </div></div><div class="card" data-name="vivo iqoo u3 vivo smartphones" data-brand="Vivo" data-price="61999" data-year="2020">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/vivo-iqoo-u3/main-card.webp"><img class="cardimg" src="img/vivo-iqoo-u3/main-card.jpg" alt="Vivo iQOO U3" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/vivo-iqoo-u3/main.webp"><img class="cardimg" src="img/vivo-iqoo-u3/main.jpg" alt="Vivo iQOO U3" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/vivo-iqoo-u3.html">Vivo iQOO U3</a></p>
@@ -3730,7 +3750,7 @@
 <a class="btn alt" href="compare.html?a=xiaomi-mi-10-pro-5g">Compare</a></div>
 </div></div><div class="card" data-name="xiaomi mi 10 ultra xiaomi smartphones" data-brand="Xiaomi" data-price="201999" data-year="2020">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/xiaomi-mi-10-ultra/main.webp"><img class="cardimg" src="img/xiaomi-mi-10-ultra/main.jpg" alt="Xiaomi Mi 10 Ultra" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/xiaomi-mi-10-ultra/main-card.webp"><img class="cardimg" src="img/xiaomi-mi-10-ultra/main-card.jpg" alt="Xiaomi Mi 10 Ultra" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/xiaomi-mi-10-ultra.html">Xiaomi Mi 10 Ultra</a></p>
@@ -3740,7 +3760,7 @@
 <a class="btn alt" href="compare.html?a=xiaomi-mi-10-ultra">Compare</a></div>
 </div></div><div class="card" data-name="xiaomi mi 10 youth 5g xiaomi smartphones" data-brand="Xiaomi" data-price="83999" data-year="2020">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/xiaomi-mi-10-youth-5g/main-card.webp"><img class="cardimg" src="img/xiaomi-mi-10-youth-5g/main-card.jpg" alt="Xiaomi Mi 10 Youth 5G" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/xiaomi-mi-10-youth-5g/main.webp"><img class="cardimg" src="img/xiaomi-mi-10-youth-5g/main.jpg" alt="Xiaomi Mi 10 Youth 5G" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/xiaomi-mi-10-youth-5g.html">Xiaomi Mi 10 Youth 5G</a></p>
@@ -3820,7 +3840,7 @@
 <a class="btn alt" href="compare.html?a=xiaomi-note-8">Compare</a></div>
 </div></div><div class="card" data-name="xiaomi note 9 (2020) xiaomi smartphones" data-brand="Xiaomi" data-price="" data-year="2020">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/xiaomi-note-9-(2020)/main-card.webp"><img class="cardimg" src="img/xiaomi-note-9-(2020)/main-card.jpg" alt="Xiaomi Note 9 (2020)" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/xiaomi-note-9-(2020)/main.webp"><img class="cardimg" src="img/xiaomi-note-9-(2020)/main.jpg" alt="Xiaomi Note 9 (2020)" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/xiaomi-note-9-(2020).html">Xiaomi Note 9 (2020)</a></p>
@@ -3978,24 +3998,4 @@
 <div class="spec">6.3&quot; display · Qualcomm SM8150 Snapdragon 855 · 6 GB RAM · 3700 mAh</div>
 <div class="btnrow"><a class="btn" href="phones/google-pixel-4-xl.html">Full Specs</a>
 <a class="btn alt" href="compare.html?a=google-pixel-4-xl">Compare</a></div>
-</div></div><div class="card" data-name="hmd 2.3 hmd smartphones" data-brand="HMD" data-price="" data-year="2019">
-<span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/hmd-2.3/main.webp"><img class="cardimg" src="img/hmd-2.3/main.jpg" alt="HMD 2.3" loading="lazy"></picture>
-<div class="cbody">
-<span class="cat">Smartphones</span>
-<p class="ct"><a href="phones/hmd-2.3.html">HMD 2.3</a></p>
-<div class="price"><span class="usdv">Price not verified</span></div><div class="spec">6.2&quot; display</div><div class="spec">Mediatek MT6761 Helio A22</div><div class="spec">2 GB RAM</div><div class="spec">4000 mAh</div>
-<div class="spec">6.2&quot; display · Mediatek MT6761 Helio A22 · 2 GB RAM · 4000 mAh</div>
-<div class="btnrow"><a class="btn" href="phones/hmd-2.3.html">Full Specs</a>
-<a class="btn alt" href="compare.html?a=hmd-2.3">Compare</a></div>
-</div></div><div class="card" data-name="hmd 7.2 hmd smartphones" data-brand="HMD" data-price="" data-year="2019">
-<span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/hmd-7.2/main.webp"><img class="cardimg" src="img/hmd-7.2/main.jpg" alt="HMD 7.2" loading="lazy"></picture>
-<div class="cbody">
-<span class="cat">Smartphones</span>
-<p class="ct"><a href="phones/hmd-7.2.html">HMD 7.2</a></p>
-<div class="price"><span class="usdv">Price not verified</span></div><div class="spec">6.3&quot; display</div><div class="spec">Qualcomm SDM660 Snapdragon 660</div><div class="spec">4 / 6 GB RAM</div><div class="spec">3500 mAh</div>
-<div class="spec">6.3&quot; display · Qualcomm SDM660 Snapdragon 660 · 4 / 6 GB RAM · 3500 mAh</div>
-<div class="btnrow"><a class="btn" href="phones/hmd-7.2.html">Full Specs</a>
-<a class="btn alt" href="compare.html?a=hmd-7.2">Compare</a></div>
 </div></div>

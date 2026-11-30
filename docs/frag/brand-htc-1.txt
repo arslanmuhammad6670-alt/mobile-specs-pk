@@ -70,7 +70,7 @@
 <a class="btn alt" href="../compare.html?a=htc-u-play">Compare</a></div>
 </div></div><div class="card" data-name="htc u ultra htc smartphones" data-brand="HTC" data-price="77999" data-year="2017">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="../img/htc-u-ultra/main.webp"><img class="cardimg" src="../img/htc-u-ultra/main.jpg" alt="HTC U Ultra" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/htc-u-ultra/main-card.webp"><img class="cardimg" src="../img/htc-u-ultra/main-card.jpg" alt="HTC U Ultra" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/htc-u-ultra.html">HTC U Ultra</a></p>
@@ -160,7 +160,7 @@
 <a class="btn alt" href="../compare.html?a=htc-desire-816-dual-sim">Compare</a></div>
 </div></div><div class="card" data-name="htc desire 700 dual sim htc smartphones" data-brand="HTC" data-price="77999" data-year="2013">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="../img/htc-desire-700-dual-sim/main.webp"><img class="cardimg" src="../img/htc-desire-700-dual-sim/main.jpg" alt="HTC Desire 700 Dual Sim" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/htc-desire-700-dual-sim/main-card.webp"><img class="cardimg" src="../img/htc-desire-700-dual-sim/main-card.jpg" alt="HTC Desire 700 Dual Sim" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/htc-desire-700-dual-sim.html">HTC Desire 700 Dual Sim</a></p>
@@ -220,7 +220,7 @@
 <a class="btn alt" href="../compare.html?a=htc-desire-830">Compare</a></div>
 </div></div><div class="card" data-name="htc u11 life htc smartphones" data-brand="HTC" data-price="64999" data-year="2017">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="../img/htc-u11-life/main.webp"><img class="cardimg" src="../img/htc-u11-life/main.jpg" alt="HTC U11 Life" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/htc-u11-life/main-card.webp"><img class="cardimg" src="../img/htc-u11-life/main-card.jpg" alt="HTC U11 Life" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/htc-u11-life.html">HTC U11 Life</a></p>
@@ -330,7 +330,7 @@
 <a class="btn alt" href="../compare.html?a=htc-sensation-xe">Compare</a></div>
 </div></div><div class="card" data-name="htc rhyme htc smartphones" data-brand="HTC" data-price="42999" data-year="2011">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="../img/htc-rhyme/main-card.webp"><img class="cardimg" src="../img/htc-rhyme/main-card.jpg" alt="HTC Rhyme" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/htc-rhyme/main.webp"><img class="cardimg" src="../img/htc-rhyme/main.jpg" alt="HTC Rhyme" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/htc-rhyme.html">HTC Rhyme</a></p>
@@ -370,7 +370,7 @@
 <a class="btn alt" href="../compare.html?a=htc-one-x+">Compare</a></div>
 </div></div><div class="card" data-name="htc desire sv htc smartphones" data-brand="HTC" data-price="83999" data-year="2012">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="../img/htc-desire-sv/main.webp"><img class="cardimg" src="../img/htc-desire-sv/main.jpg" alt="HTC Desire Sv" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/htc-desire-sv/main-card.webp"><img class="cardimg" src="../img/htc-desire-sv/main-card.jpg" alt="HTC Desire Sv" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/htc-desire-sv.html">HTC Desire Sv</a></p>
@@ -480,7 +480,7 @@
 <a class="btn alt" href="../compare.html?a=htc-desire-620">Compare</a></div>
 </div></div><div class="card" data-name="htc desire 320 htc smartphones" data-brand="HTC" data-price="24999" data-year="2015">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="../img/htc-desire-320/main-card.webp"><img class="cardimg" src="../img/htc-desire-320/main-card.jpg" alt="HTC Desire 320" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/htc-desire-320/main.webp"><img class="cardimg" src="../img/htc-desire-320/main.jpg" alt="HTC Desire 320" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/htc-desire-320.html">HTC Desire 320</a></p>
@@ -650,7 +650,7 @@
 <a class="btn alt" href="../compare.html?a=htc-wildfire-r70">Compare</a></div>
 </div></div><div class="card" data-name="htc s710 htc smartphones" data-brand="HTC" data-price="61999" data-year="2007">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="../img/htc-s710/main-card.webp"><img class="cardimg" src="../img/htc-s710/main-card.jpg" alt="HTC S710" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/htc-s710/main.webp"><img class="cardimg" src="../img/htc-s710/main.jpg" alt="HTC S710" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/htc-s710.html">HTC S710</a></p>
@@ -660,7 +660,7 @@
 <a class="btn alt" href="../compare.html?a=htc-s710">Compare</a></div>
 </div></div><div class="card" data-name="htc tytn ii htc smartphones" data-brand="HTC" data-price="42999" data-year="2007">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="../img/htc-tytn-ii/main-card.webp"><img class="cardimg" src="../img/htc-tytn-ii/main-card.jpg" alt="HTC Tytn Ii" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/htc-tytn-ii/main.webp"><img class="cardimg" src="../img/htc-tytn-ii/main.jpg" alt="HTC Tytn Ii" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/htc-tytn-ii.html">HTC Tytn Ii</a></p>
@@ -670,7 +670,7 @@
 <a class="btn alt" href="../compare.html?a=htc-tytn-ii">Compare</a></div>
 </div></div><div class="card" data-name="htc s630 htc smartphones" data-brand="HTC" data-price="101999" data-year="2006">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="../img/htc-s630/main-card.webp"><img class="cardimg" src="../img/htc-s630/main-card.jpg" alt="HTC S630" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/htc-s630/main.webp"><img class="cardimg" src="../img/htc-s630/main.jpg" alt="HTC S630" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/htc-s630.html">HTC S630</a></p>
@@ -750,7 +750,7 @@
 <a class="btn alt" href="../compare.html?a=htc-hd-mini">Compare</a></div>
 </div></div><div class="card" data-name="htc desire z htc smartphones" data-brand="HTC" data-price="30999" data-year="2010">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="../img/htc-desire-z/main-card.webp"><img class="cardimg" src="../img/htc-desire-z/main-card.jpg" alt="HTC Desire Z" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/htc-desire-z/main.webp"><img class="cardimg" src="../img/htc-desire-z/main.jpg" alt="HTC Desire Z" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/htc-desire-z.html">HTC Desire Z</a></p>
@@ -820,7 +820,7 @@
 <a class="btn alt" href="../compare.html?a=htc-jetstream">Compare</a></div>
 </div></div><div class="card" data-name="htc raider 4g htc smartphones" data-brand="HTC" data-price="70999" data-year="2011">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="../img/htc-raider-4g/main-card.webp"><img class="cardimg" src="../img/htc-raider-4g/main-card.jpg" alt="HTC Raider 4G" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/htc-raider-4g/main.webp"><img class="cardimg" src="../img/htc-raider-4g/main.jpg" alt="HTC Raider 4G" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/htc-raider-4g.html">HTC Raider 4G</a></p>
@@ -850,7 +850,7 @@
 <a class="btn alt" href="../compare.html?a=htc-vivid">Compare</a></div>
 </div></div><div class="card" data-name="htc titan ii htc smartphones" data-brand="HTC" data-price="61999" data-year="2012">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="../img/htc-titan-ii/main.webp"><img class="cardimg" src="../img/htc-titan-ii/main.jpg" alt="HTC Titan Ii" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/htc-titan-ii/main-card.webp"><img class="cardimg" src="../img/htc-titan-ii/main-card.jpg" alt="HTC Titan Ii" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/htc-titan-ii.html">HTC Titan Ii</a></p>
@@ -900,7 +900,7 @@
 <a class="btn alt" href="../compare.html?a=htc-desire-xc">Compare</a></div>
 </div></div><div class="card" data-name="htc desire q htc smartphones" data-brand="HTC" data-price="" data-year="2013">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="../img/htc-desire-q/main-card.webp"><img class="cardimg" src="../img/htc-desire-q/main-card.jpg" alt="HTC Desire Q" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/htc-desire-q/main.webp"><img class="cardimg" src="../img/htc-desire-q/main.jpg" alt="HTC Desire Q" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/htc-desire-q.html">HTC Desire Q</a></p>
@@ -940,7 +940,7 @@
 <a class="btn alt" href="../compare.html?a=htc-desire-820q-dual-sim">Compare</a></div>
 </div></div><div class="card" data-name="htc desire 520 htc smartphones" data-brand="HTC" data-price="" data-year="2015">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="../img/htc-desire-520/main.webp"><img class="cardimg" src="../img/htc-desire-520/main.jpg" alt="HTC Desire 520" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/htc-desire-520/main-card.webp"><img class="cardimg" src="../img/htc-desire-520/main-card.jpg" alt="HTC Desire 520" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/htc-desire-520.html">HTC Desire 520</a></p>
@@ -1040,7 +1040,7 @@
 <a class="btn alt" href="../compare.html?a=htc-desire-12s">Compare</a></div>
 </div></div><div class="card" data-name="htc wildfire x htc smartphones" data-brand="HTC" data-price="45999" data-year="2019">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="../img/htc-wildfire-x/main.webp"><img class="cardimg" src="../img/htc-wildfire-x/main.jpg" alt="HTC Wildfire X" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/htc-wildfire-x/main-card.webp"><img class="cardimg" src="../img/htc-wildfire-x/main-card.jpg" alt="HTC Wildfire X" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/htc-wildfire-x.html">HTC Wildfire X</a></p>
@@ -1100,7 +1100,7 @@
 <a class="btn alt" href="../compare.html?a=htc-wildfire-e1">Compare</a></div>
 </div></div><div class="card" data-name="htc wildfire e2 htc smartphones" data-brand="HTC" data-price="30999" data-year="2020">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="../img/htc-wildfire-e2/main-card.webp"><img class="cardimg" src="../img/htc-wildfire-e2/main-card.jpg" alt="HTC Wildfire E2" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/htc-wildfire-e2/main.webp"><img class="cardimg" src="../img/htc-wildfire-e2/main.jpg" alt="HTC Wildfire E2" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/htc-wildfire-e2.html">HTC Wildfire E2</a></p>
@@ -1110,7 +1110,7 @@
 <a class="btn alt" href="../compare.html?a=htc-wildfire-e2">Compare</a></div>
 </div></div><div class="card" data-name="htc desire 20+ htc smartphones" data-brand="HTC" data-price="77999" data-year="2020">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="../img/htc-desire-20+/main-card.webp"><img class="cardimg" src="../img/htc-desire-20+/main-card.jpg" alt="HTC Desire 20+" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/htc-desire-20+/main.webp"><img class="cardimg" src="../img/htc-desire-20+/main.jpg" alt="HTC Desire 20+" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/htc-desire-20+.html">HTC Desire 20+</a></p>
@@ -1150,7 +1150,7 @@
 <a class="btn alt" href="../compare.html?a=htc-desire-21-pro-5g">Compare</a></div>
 </div></div><div class="card" data-name="htc wildfire e+ htc smartphones" data-brand="HTC" data-price="39999" data-year="2022">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="../img/htc-wildfire-e+/main-card.webp"><img class="cardimg" src="../img/htc-wildfire-e+/main-card.jpg" alt="HTC Wildfire E+" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/htc-wildfire-e+/main.webp"><img class="cardimg" src="../img/htc-wildfire-e+/main.jpg" alt="HTC Wildfire E+" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/htc-wildfire-e+.html">HTC Wildfire E+</a></p>
@@ -1240,7 +1240,7 @@
 <a class="btn alt" href="../compare.html?a=htc-a101+">Compare</a></div>
 </div></div><div class="card" data-name="htc wildfire e star htc smartphones" data-brand="HTC" data-price="30999" data-year="2023">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="../img/htc-wildfire-e-star/main-card.webp"><img class="cardimg" src="../img/htc-wildfire-e-star/main-card.jpg" alt="HTC Wildfire E Star" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/htc-wildfire-e-star/main.webp"><img class="cardimg" src="../img/htc-wildfire-e-star/main.jpg" alt="HTC Wildfire E Star" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/htc-wildfire-e-star.html">HTC Wildfire E Star</a></p>
@@ -1260,7 +1260,7 @@
 <a class="btn alt" href="../compare.html?a=htc-wildfire-e4+">Compare</a></div>
 </div></div><div class="card" data-name="htc wildfire e6 star htc smartphones" data-brand="HTC" data-price="24999" data-year="0">
 
-<picture><source type="image/webp" srcset="../img/htc-wildfire-e6-star/main.webp"><img class="cardimg" src="../img/htc-wildfire-e6-star/main.jpg" alt="HTC Wildfire E6 Star" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/htc-wildfire-e6-star/main-card.webp"><img class="cardimg" src="../img/htc-wildfire-e6-star/main-card.jpg" alt="HTC Wildfire E6 Star" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/htc-wildfire-e6-star.html">HTC Wildfire E6 Star</a></p>
@@ -1270,7 +1270,7 @@
 <a class="btn alt" href="../compare.html?a=htc-wildfire-e6-star">Compare</a></div>
 </div></div><div class="card" data-name="htc wildfire e5+ htc smartphones" data-brand="HTC" data-price="24999" data-year="2025">
 <span class="badge cont">Continued</span>
-<picture><source type="image/webp" srcset="../img/htc-wildfire-e5+/main.webp"><img class="cardimg" src="../img/htc-wildfire-e5+/main.jpg" alt="HTC Wildfire E5+" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/htc-wildfire-e5+/main-card.webp"><img class="cardimg" src="../img/htc-wildfire-e5+/main-card.jpg" alt="HTC Wildfire E5+" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/htc-wildfire-e5+.html">HTC Wildfire E5+</a></p>

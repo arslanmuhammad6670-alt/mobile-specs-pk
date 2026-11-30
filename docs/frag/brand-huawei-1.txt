@@ -1,4 +1,24 @@
-<div class="card" data-name="huawei p20 huawei smartphones" data-brand="Huawei" data-price="101999" data-year="2018">
+<div class="card" data-name="huawei y5 (2019) huawei smartphones" data-brand="Huawei" data-price="39999" data-year="2019">
+<span class="badge disc">Discontinued</span>
+<div class="cardph">📱</div>
+<div class="cbody">
+<span class="cat">Smartphones</span>
+<p class="ct"><a href="../phones/huawei-y5-(2019).html">Huawei Y5 (2019)</a></p>
+<div class="price"><span class="prc" data-pkr="39999"><b class="pkrv">Rs 39,999</b> <span class="usdv">$145</span></span><span class="plabel">Estimated price</span></div><div class="spec">IPS LCD; 5.71 inches</div><div class="spec">Mediatek MT6761 Helio A22</div><div class="spec">2 GB RAM</div><div class="spec">Li-Ion 3020 mAh, non-removable</div>
+<div class="spec">5.0&quot; display · Mediatek MT6737T · 2 GB RAM · 3000 mAh</div>
+<div class="btnrow"><a class="btn" href="../phones/huawei-y5-(2019).html">Full Specs</a>
+<a class="btn alt" href="../compare.html?a=huawei-y5-(2019)">Compare</a></div>
+</div></div><div class="card" data-name="huawei p9 huawei smartphones" data-brand="Huawei" data-price="104999" data-year="2016">
+<span class="badge disc">Discontinued</span>
+<picture><source type="image/webp" srcset="../img/huawei-p9/main.webp"><img class="cardimg" src="../img/huawei-p9/main.jpg" alt="Huawei P9" loading="lazy"></picture>
+<div class="cbody">
+<span class="cat">Smartphones</span>
+<p class="ct"><a href="../phones/huawei-p9.html">Huawei P9</a></p>
+<div class="price"><span class="prc" data-pkr="104999"><b class="pkrv">Rs 104,999</b> <span class="usdv">$379</span></span><span class="plabel">Estimated price</span></div><div class="spec">5.2&quot; display</div><div class="spec">Kirin 955</div><div class="spec">3 / 4 GB RAM</div><div class="spec">3000 mAh</div>
+<div class="spec">5.2&quot; display · Kirin 955 · 3 / 4 GB RAM · 3000 mAh</div>
+<div class="btnrow"><a class="btn" href="../phones/huawei-p9.html">Full Specs</a>
+<a class="btn alt" href="../compare.html?a=huawei-p9">Compare</a></div>
+</div></div><div class="card" data-name="huawei p20 huawei smartphones" data-brand="Huawei" data-price="101999" data-year="2018">
 <span class="badge disc">Discontinued</span>
 <picture><source type="image/webp" srcset="../img/huawei-p20/main.webp"><img class="cardimg" src="../img/huawei-p20/main.jpg" alt="Huawei P20" loading="lazy"></picture>
 <div class="cbody">
@@ -110,7 +130,7 @@
 <a class="btn alt" href="../compare.html?a=huawei-honor-9-lite">Compare</a></div>
 </div></div><div class="card" data-name="huawei mate 9 huawei smartphones" data-brand="Huawei" data-price="98999" data-year="2016">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="../img/huawei-mate-9/main-card.webp"><img class="cardimg" src="../img/huawei-mate-9/main-card.jpg" alt="Huawei Mate 9" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/huawei-mate-9/main.webp"><img class="cardimg" src="../img/huawei-mate-9/main.jpg" alt="Huawei Mate 9" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/huawei-mate-9.html">Huawei Mate 9</a></p>
@@ -190,7 +210,7 @@
 <a class="btn alt" href="../compare.html?a=huawei-nova-4e">Compare</a></div>
 </div></div><div class="card" data-name="huawei nova 3 huawei smartphones" data-brand="Huawei" data-price="107999" data-year="2018">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="../img/huawei-nova-3/main.webp"><img class="cardimg" src="../img/huawei-nova-3/main.jpg" alt="Huawei Nova 3" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/huawei-nova-3/main-card.webp"><img class="cardimg" src="../img/huawei-nova-3/main-card.jpg" alt="Huawei Nova 3" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/huawei-nova-3.html">Huawei Nova 3</a></p>
@@ -290,7 +310,7 @@
 <a class="btn alt" href="../compare.html?a=huawei-y3ii">Compare</a></div>
 </div></div><div class="card" data-name="huawei p smart 2021 huawei smartphones" data-brand="Huawei" data-price="70999" data-year="2020">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="../img/huawei-p-smart-2021/main.webp"><img class="cardimg" src="../img/huawei-p-smart-2021/main.jpg" alt="Huawei P Smart 2021" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/huawei-p-smart-2021/main-card.webp"><img class="cardimg" src="../img/huawei-p-smart-2021/main-card.jpg" alt="Huawei P Smart 2021" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/huawei-p-smart-2021.html">Huawei P Smart 2021</a></p>
@@ -330,7 +350,7 @@
 <a class="btn alt" href="../compare.html?a=huawei-honor-v10">Compare</a></div>
 </div></div><div class="card" data-name="huawei nova 7 pro 5g huawei smartphones" data-brand="Huawei" data-price="148999" data-year="2020">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="../img/huawei-nova-7-pro-5g/main-card.webp"><img class="cardimg" src="../img/huawei-nova-7-pro-5g/main-card.jpg" alt="Huawei Nova 7 Pro 5G" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/huawei-nova-7-pro-5g/main.webp"><img class="cardimg" src="../img/huawei-nova-7-pro-5g/main.jpg" alt="Huawei Nova 7 Pro 5G" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/huawei-nova-7-pro-5g.html">Huawei Nova 7 Pro 5G</a></p>
@@ -450,7 +470,7 @@
 <a class="btn alt" href="../compare.html?a=huawei-enjoy-5s">Compare</a></div>
 </div></div><div class="card" data-name="huawei mate 10 huawei smartphones" data-brand="Huawei" data-price="70999" data-year="2017">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="../img/huawei-mate-10/main.webp"><img class="cardimg" src="../img/huawei-mate-10/main.jpg" alt="Huawei Mate 10" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/huawei-mate-10/main-card.webp"><img class="cardimg" src="../img/huawei-mate-10/main-card.jpg" alt="Huawei Mate 10" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/huawei-mate-10.html">Huawei Mate 10</a></p>
@@ -490,7 +510,7 @@
 <a class="btn alt" href="../compare.html?a=huawei-mate-10-pro">Compare</a></div>
 </div></div><div class="card" data-name="huawei y6p huawei smartphones" data-brand="Huawei" data-price="49999" data-year="2020">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="../img/huawei-y6p/main.webp"><img class="cardimg" src="../img/huawei-y6p/main.jpg" alt="Huawei Y6p" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/huawei-y6p/main-card.webp"><img class="cardimg" src="../img/huawei-y6p/main-card.jpg" alt="Huawei Y6p" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/huawei-y6p.html">Huawei Y6p</a></p>
@@ -570,7 +590,7 @@
 <a class="btn alt" href="../compare.html?a=huawei-honor-5c">Compare</a></div>
 </div></div><div class="card" data-name="huawei honor play huawei smartphones" data-brand="Huawei" data-price="" data-year="2018">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="../img/huawei-honor-play/main.webp"><img class="cardimg" src="../img/huawei-honor-play/main.jpg" alt="Huawei Honor Play" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/huawei-honor-play/main-card.webp"><img class="cardimg" src="../img/huawei-honor-play/main-card.jpg" alt="Huawei Honor Play" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/huawei-honor-play.html">Huawei Honor Play</a></p>
@@ -620,7 +640,7 @@
 <a class="btn alt" href="../compare.html?a=huawei-enjoy-10s">Compare</a></div>
 </div></div><div class="card" data-name="huawei nova 8 se huawei smartphones" data-brand="Huawei" data-price="101999" data-year="2020">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="../img/huawei-nova-8-se/main-card.webp"><img class="cardimg" src="../img/huawei-nova-8-se/main-card.jpg" alt="Huawei Nova 8 SE" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/huawei-nova-8-se/main.webp"><img class="cardimg" src="../img/huawei-nova-8-se/main.jpg" alt="Huawei Nova 8 SE" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/huawei-nova-8-se.html">Huawei Nova 8 SE</a></p>
@@ -630,7 +650,7 @@
 <a class="btn alt" href="../compare.html?a=huawei-nova-8-se">Compare</a></div>
 </div></div><div class="card" data-name="huawei mate x5 huawei smartphones" data-brand="Huawei" data-price="" data-year="2023">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="../img/huawei-mate-x5/main-card.webp"><img class="cardimg" src="../img/huawei-mate-x5/main-card.jpg" alt="Huawei Mate X5" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/huawei-mate-x5/main.webp"><img class="cardimg" src="../img/huawei-mate-x5/main.jpg" alt="Huawei Mate X5" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/huawei-mate-x5.html">Huawei Mate X5</a></p>
@@ -660,7 +680,7 @@
 <a class="btn alt" href="../compare.html?a=huawei-enjoy-9s">Compare</a></div>
 </div></div><div class="card" data-name="huawei mate 10 lite huawei smartphones" data-brand="Huawei" data-price="58999" data-year="2017">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="../img/huawei-mate-10-lite/main-card.webp"><img class="cardimg" src="../img/huawei-mate-10-lite/main-card.jpg" alt="Huawei Mate 10 Lite" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/huawei-mate-10-lite/main.webp"><img class="cardimg" src="../img/huawei-mate-10-lite/main.jpg" alt="Huawei Mate 10 Lite" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/huawei-mate-10-lite.html">Huawei Mate 10 Lite</a></p>
@@ -750,7 +770,7 @@
 <a class="btn alt" href="../compare.html?a=huawei-honor-8c">Compare</a></div>
 </div></div><div class="card" data-name="huawei 9x pro huawei smartphones" data-brand="Huawei" data-price="" data-year="2019">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="../img/huawei-9x-pro/main-card.webp"><img class="cardimg" src="../img/huawei-9x-pro/main-card.jpg" alt="Huawei 9x Pro" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/huawei-9x-pro/main.webp"><img class="cardimg" src="../img/huawei-9x-pro/main.jpg" alt="Huawei 9x Pro" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/huawei-9x-pro.html">Huawei 9x Pro</a></p>
@@ -810,7 +830,7 @@
 <a class="btn alt" href="../compare.html?a=huawei-nova-2+">Compare</a></div>
 </div></div><div class="card" data-name="huawei p20 lite huawei smartphones" data-brand="Huawei" data-price="73999" data-year="2018">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="../img/huawei-p20-lite/main.webp"><img class="cardimg" src="../img/huawei-p20-lite/main.jpg" alt="Huawei P20 Lite" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/huawei-p20-lite/main-card.webp"><img class="cardimg" src="../img/huawei-p20-lite/main-card.jpg" alt="Huawei P20 Lite" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/huawei-p20-lite.html">Huawei P20 Lite</a></p>
@@ -1030,7 +1050,7 @@
 <a class="btn alt" href="../compare.html?a=huawei-honor">Compare</a></div>
 </div></div><div class="card" data-name="huawei honor 20 pro huawei smartphones" data-brand="Huawei" data-price="" data-year="2019">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="../img/huawei-honor-20-pro/main.webp"><img class="cardimg" src="../img/huawei-honor-20-pro/main.jpg" alt="Huawei Honor 20 Pro" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/huawei-honor-20-pro/main-card.webp"><img class="cardimg" src="../img/huawei-honor-20-pro/main-card.jpg" alt="Huawei Honor 20 Pro" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/huawei-honor-20-pro.html">Huawei Honor 20 Pro</a></p>
@@ -1050,7 +1070,7 @@
 <a class="btn alt" href="../compare.html?a=huawei-honor-x50i+">Compare</a></div>
 </div></div><div class="card" data-name="huawei enjoy 20 se huawei smartphones" data-brand="Huawei" data-price="49999" data-year="2020">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="../img/huawei-enjoy-20-se/main-card.webp"><img class="cardimg" src="../img/huawei-enjoy-20-se/main-card.jpg" alt="Huawei Enjoy 20 SE" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/huawei-enjoy-20-se/main.webp"><img class="cardimg" src="../img/huawei-enjoy-20-se/main.jpg" alt="Huawei Enjoy 20 SE" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/huawei-enjoy-20-se.html">Huawei Enjoy 20 SE</a></p>
@@ -1150,7 +1170,7 @@
 <a class="btn alt" href="../compare.html?a=huawei-honor-7i">Compare</a></div>
 </div></div><div class="card" data-name="huawei honor 30 huawei smartphones" data-brand="Huawei" data-price="" data-year="2020">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="../img/huawei-honor-30/main-card.webp"><img class="cardimg" src="../img/huawei-honor-30/main-card.jpg" alt="Huawei Honor 30" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/huawei-honor-30/main.webp"><img class="cardimg" src="../img/huawei-honor-30/main.jpg" alt="Huawei Honor 30" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/huawei-honor-30.html">Huawei Honor 30</a></p>
@@ -1190,7 +1210,7 @@
 <a class="btn alt" href="../compare.html?a=huawei-p-smart-z">Compare</a></div>
 </div></div><div class="card" data-name="huawei y9a huawei smartphones" data-brand="Huawei" data-price="61999" data-year="2020">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="../img/huawei-y9a/main.webp"><img class="cardimg" src="../img/huawei-y9a/main.jpg" alt="Huawei Y9a" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/huawei-y9a/main-card.webp"><img class="cardimg" src="../img/huawei-y9a/main-card.jpg" alt="Huawei Y9a" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/huawei-y9a.html">Huawei Y9a</a></p>
@@ -1210,7 +1230,7 @@
 <a class="btn alt" href="../compare.html?a=huawei-mate-40-pro+">Compare</a></div>
 </div></div><div class="card" data-name="huawei p50e huawei smartphones" data-brand="Huawei" data-price="179999" data-year="2022">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="../img/huawei-p50e/main.webp"><img class="cardimg" src="../img/huawei-p50e/main.jpg" alt="Huawei P50e" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/huawei-p50e/main-card.webp"><img class="cardimg" src="../img/huawei-p50e/main-card.jpg" alt="Huawei P50e" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/huawei-p50e.html">Huawei P50e</a></p>
@@ -1230,7 +1250,7 @@
 <a class="btn alt" href="../compare.html?a=huawei-nova-10-pro">Compare</a></div>
 </div></div><div class="card" data-name="huawei nova 11 huawei smartphones" data-brand="Huawei" data-price="112999" data-year="2023">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="../img/huawei-nova-11/main-card.webp"><img class="cardimg" src="../img/huawei-nova-11/main-card.jpg" alt="Huawei Nova 11" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/huawei-nova-11/main.webp"><img class="cardimg" src="../img/huawei-nova-11/main.jpg" alt="Huawei Nova 11" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/huawei-nova-11.html">Huawei Nova 11</a></p>
@@ -1240,7 +1260,7 @@
 <a class="btn alt" href="../compare.html?a=huawei-nova-11">Compare</a></div>
 </div></div><div class="card" data-name="huawei pura 70 ultra 5g huawei smartphones" data-brand="Huawei" data-price="396999" data-year="2024">
 <span class="badge cont">Continued</span>
-<picture><source type="image/webp" srcset="../img/huawei-pura-70-ultra-5g/main.webp"><img class="cardimg" src="../img/huawei-pura-70-ultra-5g/main.jpg" alt="Huawei Pura 70 Ultra 5G" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/huawei-pura-70-ultra-5g/main-card.webp"><img class="cardimg" src="../img/huawei-pura-70-ultra-5g/main-card.jpg" alt="Huawei Pura 70 Ultra 5G" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/huawei-pura-70-ultra-5g.html">Huawei Pura 70 Ultra 5G</a></p>
@@ -1250,7 +1270,7 @@
 <a class="btn alt" href="../compare.html?a=huawei-pura-70-ultra-5g">Compare</a></div>
 </div></div><div class="card" data-name="huawei ascend g6 huawei smartphones" data-brand="Huawei" data-price="77999" data-year="2014">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="../img/huawei-ascend-g6/main.webp"><img class="cardimg" src="../img/huawei-ascend-g6/main.jpg" alt="Huawei Ascend G6" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/huawei-ascend-g6/main-card.webp"><img class="cardimg" src="../img/huawei-ascend-g6/main-card.jpg" alt="Huawei Ascend G6" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/huawei-ascend-g6.html">Huawei Ascend G6</a></p>
@@ -1310,7 +1330,7 @@
 <a class="btn alt" href="../compare.html?a=huawei-mate-x">Compare</a></div>
 </div></div><div class="card" data-name="huawei mate 30e pro huawei smartphones" data-brand="Huawei" data-price="210999" data-year="2020">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="../img/huawei-mate-30e-pro/main-card.webp"><img class="cardimg" src="../img/huawei-mate-30e-pro/main-card.jpg" alt="Huawei Mate 30e Pro" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/huawei-mate-30e-pro/main.webp"><img class="cardimg" src="../img/huawei-mate-30e-pro/main.jpg" alt="Huawei Mate 30e Pro" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/huawei-mate-30e-pro.html">Huawei Mate 30e Pro</a></p>
@@ -1380,7 +1400,7 @@
 <a class="btn alt" href="../compare.html?a=huawei-honor-v8">Compare</a></div>
 </div></div><div class="card" data-name="huawei p40 pro+ huawei smartphones" data-brand="Huawei" data-price="309999" data-year="2020">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="../img/huawei-p40-pro+/main-card.webp"><img class="cardimg" src="../img/huawei-p40-pro+/main-card.jpg" alt="Huawei P40 PRO+" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/huawei-p40-pro+/main.webp"><img class="cardimg" src="../img/huawei-p40-pro+/main.jpg" alt="Huawei P40 PRO+" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/huawei-p40-pro+.html">Huawei P40 PRO+</a></p>
@@ -1390,7 +1410,7 @@
 <a class="btn alt" href="../compare.html?a=huawei-p40-pro+">Compare</a></div>
 </div></div><div class="card" data-name="huawei nova 7 se 5g huawei smartphones" data-brand="Huawei" data-price="98999" data-year="2020">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="../img/huawei-nova-7-se-5g/main.webp"><img class="cardimg" src="../img/huawei-nova-7-se-5g/main.jpg" alt="Huawei Nova 7 SE 5G" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/huawei-nova-7-se-5g/main-card.webp"><img class="cardimg" src="../img/huawei-nova-7-se-5g/main-card.jpg" alt="Huawei Nova 7 SE 5G" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/huawei-nova-7-se-5g.html">Huawei Nova 7 SE 5G</a></p>
@@ -1430,7 +1450,7 @@
 <a class="btn alt" href="../compare.html?a=huawei-nova+">Compare</a></div>
 </div></div><div class="card" data-name="huawei nova 8i huawei smartphones" data-brand="Huawei" data-price="34999" data-year="2021">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="../img/huawei-nova-8i/main-card.webp"><img class="cardimg" src="../img/huawei-nova-8i/main-card.jpg" alt="Huawei Nova 8i" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/huawei-nova-8i/main.webp"><img class="cardimg" src="../img/huawei-nova-8i/main.jpg" alt="Huawei Nova 8i" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/huawei-nova-8i.html">Huawei Nova 8i</a></p>
@@ -1460,7 +1480,7 @@
 <a class="btn alt" href="../compare.html?a=huawei-p60">Compare</a></div>
 </div></div><div class="card" data-name="huawei nova 12 lite huawei smartphones" data-brand="Huawei" data-price="98999" data-year="2023">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="../img/huawei-nova-12-lite/main-card.webp"><img class="cardimg" src="../img/huawei-nova-12-lite/main-card.jpg" alt="Huawei Nova 12 Lite" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/huawei-nova-12-lite/main.webp"><img class="cardimg" src="../img/huawei-nova-12-lite/main.jpg" alt="Huawei Nova 12 Lite" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/huawei-nova-12-lite.html">Huawei Nova 12 Lite</a></p>
@@ -1480,7 +1500,7 @@
 <a class="btn alt" href="../compare.html?a=huawei-nova-12-ultra">Compare</a></div>
 </div></div><div class="card" data-name="huawei pocket 2 huawei smartphones" data-brand="Huawei" data-price="297999" data-year="2024">
 <span class="badge cont">Continued</span>
-<picture><source type="image/webp" srcset="../img/huawei-pocket-2/main.webp"><img class="cardimg" src="../img/huawei-pocket-2/main.jpg" alt="Huawei Pocket 2" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/huawei-pocket-2/main-card.webp"><img class="cardimg" src="../img/huawei-pocket-2/main-card.jpg" alt="Huawei Pocket 2" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/huawei-pocket-2.html">Huawei Pocket 2</a></p>
@@ -1630,7 +1650,7 @@
 <a class="btn alt" href="../compare.html?a=huawei-honor-holly">Compare</a></div>
 </div></div><div class="card" data-name="huawei honor note 8 huawei smartphones" data-brand="Huawei" data-price="" data-year="2016">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="../img/huawei-honor-note-8/main-card.webp"><img class="cardimg" src="../img/huawei-honor-note-8/main-card.jpg" alt="Huawei Honor Note 8" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/huawei-honor-note-8/main.webp"><img class="cardimg" src="../img/huawei-honor-note-8/main.jpg" alt="Huawei Honor Note 8" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/huawei-honor-note-8.html">Huawei Honor Note 8</a></p>
@@ -1660,7 +1680,7 @@
 <a class="btn alt" href="../compare.html?a=huawei-p8max">Compare</a></div>
 </div></div><div class="card" data-name="huawei ascend p1 huawei smartphones" data-brand="Huawei" data-price="52999" data-year="2012">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="../img/huawei-ascend-p1/main.webp"><img class="cardimg" src="../img/huawei-ascend-p1/main.jpg" alt="Huawei Ascend P1" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/huawei-ascend-p1/main-card.webp"><img class="cardimg" src="../img/huawei-ascend-p1/main-card.jpg" alt="Huawei Ascend P1" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/huawei-ascend-p1.html">Huawei Ascend P1</a></p>
@@ -1700,7 +1720,7 @@
 <a class="btn alt" href="../compare.html?a=huawei-ascend-w2">Compare</a></div>
 </div></div><div class="card" data-name="huawei y635 huawei smartphones" data-brand="Huawei" data-price="42999" data-year="2015">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="../img/huawei-y635/main-card.webp"><img class="cardimg" src="../img/huawei-y635/main-card.jpg" alt="Huawei Y635" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/huawei-y635/main.webp"><img class="cardimg" src="../img/huawei-y635/main.jpg" alt="Huawei Y635" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/huawei-y635.html">Huawei Y635</a></p>
@@ -1740,7 +1760,7 @@
 <a class="btn alt" href="../compare.html?a=huawei-p40-lite-5g">Compare</a></div>
 </div></div><div class="card" data-name="huawei mate xs 2 huawei smartphones" data-brand="Huawei" data-price="619999" data-year="2022">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="../img/huawei-mate-xs-2/main.webp"><img class="cardimg" src="../img/huawei-mate-xs-2/main.jpg" alt="Huawei Mate XS 2" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/huawei-mate-xs-2/main-card.webp"><img class="cardimg" src="../img/huawei-mate-xs-2/main-card.jpg" alt="Huawei Mate XS 2" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/huawei-mate-xs-2.html">Huawei Mate XS 2</a></p>
@@ -1780,7 +1800,7 @@
 <a class="btn alt" href="../compare.html?a=huawei-mate-xt-ultimate">Compare</a></div>
 </div></div><div class="card" data-name="huawei pura x huawei smartphones" data-brand="Huawei" data-price="280999" data-year="2025">
 <span class="badge cont">Continued</span>
-<picture><source type="image/webp" srcset="../img/huawei-pura-x/main-card.webp"><img class="cardimg" src="../img/huawei-pura-x/main-card.jpg" alt="Huawei Pura X" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/huawei-pura-x/main.webp"><img class="cardimg" src="../img/huawei-pura-x/main.jpg" alt="Huawei Pura X" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/huawei-pura-x.html">Huawei Pura X</a></p>
@@ -1810,7 +1830,7 @@
 <a class="btn alt" href="../compare.html?a=huawei-honor-view-20">Compare</a></div>
 </div></div><div class="card" data-name="huawei honor 30 pro + huawei smartphones" data-brand="Huawei" data-price="" data-year="2020">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="../img/huawei-honor-30-pro-+/main-card.webp"><img class="cardimg" src="../img/huawei-honor-30-pro-+/main-card.jpg" alt="Huawei Honor 30 Pro +" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/huawei-honor-30-pro-+/main.webp"><img class="cardimg" src="../img/huawei-honor-30-pro-+/main.jpg" alt="Huawei Honor 30 Pro +" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/huawei-honor-30-pro-+.html">Huawei Honor 30 Pro +</a></p>
@@ -1880,7 +1900,7 @@
 <a class="btn alt" href="../compare.html?a=huawei-nova-7-se-5g-youth">Compare</a></div>
 </div></div><div class="card" data-name="huawei mate 40e 4g huawei smartphones" data-brand="Huawei" data-price="169999" data-year="2021">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="../img/huawei-mate-40e-4g/main.webp"><img class="cardimg" src="../img/huawei-mate-40e-4g/main.jpg" alt="Huawei Mate 40e 4G" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/huawei-mate-40e-4g/main-card.webp"><img class="cardimg" src="../img/huawei-mate-40e-4g/main-card.jpg" alt="Huawei Mate 40e 4G" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/huawei-mate-40e-4g.html">Huawei Mate 40e 4G</a></p>
@@ -1900,7 +1920,7 @@
 <a class="btn alt" href="../compare.html?a=huawei-p60-pro">Compare</a></div>
 </div></div><div class="card" data-name="huawei nova 12 5g huawei smartphones" data-brand="Huawei" data-price="117999" data-year="2023">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="../img/huawei-nova-12-5g/main-card.webp"><img class="cardimg" src="../img/huawei-nova-12-5g/main-card.jpg" alt="Huawei Nova 12 5G" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/huawei-nova-12-5g/main.webp"><img class="cardimg" src="../img/huawei-nova-12-5g/main.jpg" alt="Huawei Nova 12 5G" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/huawei-nova-12-5g.html">Huawei Nova 12 5G</a></p>
@@ -2010,7 +2030,7 @@
 <a class="btn alt" href="../compare.html?a=huawei-mate-x7">Compare</a></div>
 </div></div><div class="card" data-name="huawei y7 prime nova 2 lite huawei smartphones" data-brand="Huawei" data-price="" data-year="2018">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="../img/huawei-y7-prime-nova-2-lite/main.webp"><img class="cardimg" src="../img/huawei-y7-prime-nova-2-lite/main.jpg" alt="Huawei Y7 Prime Nova 2 Lite" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/huawei-y7-prime-nova-2-lite/main-card.webp"><img class="cardimg" src="../img/huawei-y7-prime-nova-2-lite/main-card.jpg" alt="Huawei Y7 Prime Nova 2 Lite" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/huawei-y7-prime-nova-2-lite.html">Huawei Y7 Prime Nova 2 Lite</a></p>
@@ -2030,7 +2050,7 @@
 <a class="btn alt" href="../compare.html?a=huawei-enjoy-8+">Compare</a></div>
 </div></div><div class="card" data-name="huawei p smart 2020 huawei smartphones" data-brand="Huawei" data-price="61999" data-year="2020">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="../img/huawei-p-smart-2020/main.webp"><img class="cardimg" src="../img/huawei-p-smart-2020/main.jpg" alt="Huawei P Smart 2020" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/huawei-p-smart-2020/main-card.webp"><img class="cardimg" src="../img/huawei-p-smart-2020/main-card.jpg" alt="Huawei P Smart 2020" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/huawei-p-smart-2020.html">Huawei P Smart 2020</a></p>
@@ -2050,7 +2070,7 @@
 <a class="btn alt" href="../compare.html?a=huawei-ascend-d-quad">Compare</a></div>
 </div></div><div class="card" data-name="huawei ascend d1 huawei smartphones" data-brand="Huawei" data-price="64999" data-year="2012">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="../img/huawei-ascend-d1/main.webp"><img class="cardimg" src="../img/huawei-ascend-d1/main.jpg" alt="Huawei Ascend D1" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/huawei-ascend-d1/main-card.webp"><img class="cardimg" src="../img/huawei-ascend-d1/main-card.jpg" alt="Huawei Ascend D1" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/huawei-ascend-d1.html">Huawei Ascend D1</a></p>
@@ -2110,7 +2130,7 @@
 <a class="btn alt" href="../compare.html?a=huawei-mate-50-pro">Compare</a></div>
 </div></div><div class="card" data-name="huawei pocket s huawei smartphones" data-brand="Huawei" data-price="256999" data-year="2022">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="../img/huawei-pocket-s/main.webp"><img class="cardimg" src="../img/huawei-pocket-s/main.jpg" alt="Huawei Pocket S" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/huawei-pocket-s/main-card.webp"><img class="cardimg" src="../img/huawei-pocket-s/main-card.jpg" alt="Huawei Pocket S" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/huawei-pocket-s.html">Huawei Pocket S</a></p>
@@ -2120,7 +2140,7 @@
 <a class="btn alt" href="../compare.html?a=huawei-pocket-s">Compare</a></div>
 </div></div><div class="card" data-name="huawei enjoy 50z huawei smartphones" data-brand="Huawei" data-price="45999" data-year="2022">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="../img/huawei-enjoy-50z/main.webp"><img class="cardimg" src="../img/huawei-enjoy-50z/main.jpg" alt="Huawei Enjoy 50z" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/huawei-enjoy-50z/main-card.webp"><img class="cardimg" src="../img/huawei-enjoy-50z/main-card.jpg" alt="Huawei Enjoy 50z" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/huawei-enjoy-50z.html">Huawei Enjoy 50z</a></p>
@@ -2130,7 +2150,7 @@
 <a class="btn alt" href="../compare.html?a=huawei-enjoy-50z">Compare</a></div>
 </div></div><div class="card" data-name="huawei nova y72 huawei smartphones" data-brand="Huawei" data-price="73999" data-year="2024">
 <span class="badge cont">Continued</span>
-<picture><source type="image/webp" srcset="../img/huawei-nova-y72/main.webp"><img class="cardimg" src="../img/huawei-nova-y72/main.jpg" alt="Huawei Nova Y72" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/huawei-nova-y72/main-card.webp"><img class="cardimg" src="../img/huawei-nova-y72/main-card.jpg" alt="Huawei Nova Y72" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/huawei-nova-y72.html">Huawei Nova Y72</a></p>
@@ -2200,7 +2220,7 @@
 <a class="btn alt" href="../compare.html?a=huawei-magic5-lite-x9a-5g">Compare</a></div>
 </div></div><div class="card" data-name="huawei ascend mate 2 huawei smartphones" data-brand="Huawei" data-price="" data-year="0">
 
-<picture><source type="image/webp" srcset="../img/huawei-ascend-mate-2/main-card.webp"><img class="cardimg" src="../img/huawei-ascend-mate-2/main-card.jpg" alt="Huawei Ascend Mate 2" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/huawei-ascend-mate-2/main.webp"><img class="cardimg" src="../img/huawei-ascend-mate-2/main.jpg" alt="Huawei Ascend Mate 2" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/huawei-ascend-mate-2.html">Huawei Ascend Mate 2</a></p>
@@ -2260,7 +2280,7 @@
 <a class="btn alt" href="../compare.html?a=huawei-honor-pad-2">Compare</a></div>
 </div></div><div class="card" data-name="huawei u8510 ideos x3 huawei smartphones" data-brand="Huawei" data-price="30999" data-year="2011">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="../img/huawei-u8510-ideos-x3/main-card.webp"><img class="cardimg" src="../img/huawei-u8510-ideos-x3/main-card.jpg" alt="Huawei U8510 Ideos X3" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/huawei-u8510-ideos-x3/main.webp"><img class="cardimg" src="../img/huawei-u8510-ideos-x3/main.jpg" alt="Huawei U8510 Ideos X3" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/huawei-u8510-ideos-x3.html">Huawei U8510 Ideos X3</a></p>
@@ -2320,7 +2340,7 @@
 <a class="btn alt" href="../compare.html?a=huawei-ascend-p6-s">Compare</a></div>
 </div></div><div class="card" data-name="huawei y625 huawei smartphones" data-brand="Huawei" data-price="39999" data-year="2015">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="../img/huawei-y625/main-card.webp"><img class="cardimg" src="../img/huawei-y625/main-card.jpg" alt="Huawei Y625" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/huawei-y625/main.webp"><img class="cardimg" src="../img/huawei-y625/main.jpg" alt="Huawei Y625" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/huawei-y625.html">Huawei Y625</a></p>
@@ -2330,7 +2350,7 @@
 <a class="btn alt" href="../compare.html?a=huawei-y625">Compare</a></div>
 </div></div><div class="card" data-name="huawei p smart+ 2019 huawei smartphones" data-brand="Huawei" data-price="80999" data-year="2018">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="../img/huawei-p-smart+-2019/main.webp"><img class="cardimg" src="../img/huawei-p-smart+-2019/main.jpg" alt="Huawei P SMART+ 2019" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/huawei-p-smart+-2019/main-card.webp"><img class="cardimg" src="../img/huawei-p-smart+-2019/main-card.jpg" alt="Huawei P SMART+ 2019" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/huawei-p-smart+-2019.html">Huawei P SMART+ 2019</a></p>
@@ -2350,7 +2370,7 @@
 <a class="btn alt" href="../compare.html?a=huawei-nova-8-se-youth">Compare</a></div>
 </div></div><div class="card" data-name="huawei nova 10z huawei smartphones" data-brand="Huawei" data-price="80999" data-year="2022">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="../img/huawei-nova-10z/main-card.webp"><img class="cardimg" src="../img/huawei-nova-10z/main-card.jpg" alt="Huawei Nova 10z" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/huawei-nova-10z/main.webp"><img class="cardimg" src="../img/huawei-nova-10z/main.jpg" alt="Huawei Nova 10z" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/huawei-nova-10z.html">Huawei Nova 10z</a></p>
@@ -2380,7 +2400,7 @@
 <a class="btn alt" href="../compare.html?a=huawei-nova-y71">Compare</a></div>
 </div></div><div class="card" data-name="huawei matepad se 11 huawei tablets" data-brand="Huawei" data-price="" data-year="2024">
 <span class="badge cont">Continued</span>
-<picture><source type="image/webp" srcset="../img/huawei-matepad-se-11/main.webp"><img class="cardimg" src="../img/huawei-matepad-se-11/main.jpg" alt="Huawei Matepad SE 11" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/huawei-matepad-se-11/main-card.webp"><img class="cardimg" src="../img/huawei-matepad-se-11/main-card.jpg" alt="Huawei Matepad SE 11" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Tablets</span>
 <p class="ct"><a href="../tablets/huawei-matepad-se-11.html">Huawei Matepad SE 11</a></p>
@@ -2560,7 +2580,7 @@
 <a class="btn alt" href="../compare.html?a=huawei-mate-50-rs-porsche">Compare</a></div>
 </div></div><div class="card" data-name="huawei enjoy 7s huawei smartphones" data-brand="Huawei" data-price="" data-year="2017">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="../img/huawei-enjoy-7s/main-card.webp"><img class="cardimg" src="../img/huawei-enjoy-7s/main-card.jpg" alt="Huawei Enjoy 7s" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/huawei-enjoy-7s/main.webp"><img class="cardimg" src="../img/huawei-enjoy-7s/main.jpg" alt="Huawei Enjoy 7s" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/huawei-enjoy-7s.html">Huawei Enjoy 7s</a></p>

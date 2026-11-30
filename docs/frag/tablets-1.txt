@@ -1,6 +1,6 @@
 <div class="card" data-name="huawei matepad 11.5 (2026) huawei tablets" data-brand="Huawei" data-price="69999" data-year="2025">
 <span class="badge cont">Continued</span>
-<picture><source type="image/webp" srcset="img/huawei-matepad-11-5-(2026)/main.webp"><img class="cardimg" src="img/huawei-matepad-11-5-(2026)/main.jpg" alt="Huawei MatePad 11.5 (2026)" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/huawei-matepad-11-5-(2026)/main-card.webp"><img class="cardimg" src="img/huawei-matepad-11-5-(2026)/main-card.jpg" alt="Huawei MatePad 11.5 (2026)" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Tablets</span>
 <p class="ct"><a href="tablets/huawei-matepad-11-5-(2026).html">Huawei MatePad 11.5 (2026)</a></p>
@@ -40,7 +40,7 @@
 <a class="btn alt" href="compare.html?a=infinix-xpad-edge">Compare</a></div>
 </div></div><div class="card" data-name="infinix xpad gt infinix tablets" data-brand="Infinix" data-price="107999" data-year="2025">
 <span class="badge cont">Continued</span>
-<picture><source type="image/webp" srcset="img/infinix-xpad-gt/main-card.webp"><img class="cardimg" src="img/infinix-xpad-gt/main-card.jpg" alt="Infinix Xpad GT" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/infinix-xpad-gt/main.webp"><img class="cardimg" src="img/infinix-xpad-gt/main.jpg" alt="Infinix Xpad GT" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Tablets</span>
 <p class="ct"><a href="tablets/infinix-xpad-gt.html">Infinix Xpad GT</a></p>
@@ -60,7 +60,7 @@
 <a class="btn alt" href="compare.html?a=motorola-moto-pad-60-lite">Compare</a></div>
 </div></div><div class="card" data-name="oneplus pad 2 pro oneplus tablets" data-brand="OnePlus" data-price="123999" data-year="2025">
 <span class="badge cont">Continued</span>
-<picture><source type="image/webp" srcset="img/oneplus-pad-2-pro/main-card.webp"><img class="cardimg" src="img/oneplus-pad-2-pro/main-card.jpg" alt="OnePlus Pad 2 Pro" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/oneplus-pad-2-pro/main.webp"><img class="cardimg" src="img/oneplus-pad-2-pro/main.jpg" alt="OnePlus Pad 2 Pro" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Tablets</span>
 <p class="ct"><a href="tablets/oneplus-pad-2-pro.html">OnePlus Pad 2 Pro</a></p>
@@ -120,7 +120,7 @@
 <a class="btn alt" href="compare.html?a=samsung-galaxy-tab-a11+">Compare</a></div>
 </div></div><div class="card" data-name="samsung galaxy tab s10 fe samsung tablets" data-brand="Samsung" data-price="134999" data-year="2025">
 <span class="badge cont">Continued</span>
-<picture><source type="image/webp" srcset="img/samsung-galaxy-tab-s10-fe/main.webp"><img class="cardimg" src="img/samsung-galaxy-tab-s10-fe/main.jpg" alt="Samsung Galaxy Tab S10 FE" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/samsung-galaxy-tab-s10-fe/main-card.webp"><img class="cardimg" src="img/samsung-galaxy-tab-s10-fe/main-card.jpg" alt="Samsung Galaxy Tab S10 FE" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Tablets</span>
 <p class="ct"><a href="tablets/samsung-galaxy-tab-s10-fe.html">Samsung Galaxy Tab S10 FE</a></p>
@@ -140,7 +140,7 @@
 <a class="btn alt" href="compare.html?a=samsung-galaxy-tab-s10-fe+">Compare</a></div>
 </div></div><div class="card" data-name="samsung galaxy tab s10 lite samsung tablets" data-brand="Samsung" data-price="107999" data-year="2025">
 <span class="badge cont">Continued</span>
-<picture><source type="image/webp" srcset="img/samsung-galaxy-tab-s10-lite-5g/main-card.webp"><img class="cardimg" src="img/samsung-galaxy-tab-s10-lite-5g/main-card.jpg" alt="Samsung Galaxy Tab S10 Lite" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/samsung-galaxy-tab-s10-lite-5g/main.webp"><img class="cardimg" src="img/samsung-galaxy-tab-s10-lite-5g/main.jpg" alt="Samsung Galaxy Tab S10 Lite" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Tablets</span>
 <p class="ct"><a href="tablets/samsung-galaxy-tab-s10-lite-5g.html">Samsung Galaxy Tab S10 Lite</a></p>
@@ -200,7 +200,7 @@
 <a class="btn alt" href="compare.html?a=xiaomi-poco-pad-x1">Compare</a></div>
 </div></div><div class="card" data-name="zte pad zte tablets" data-brand="ZTE" data-price="73999" data-year="2025">
 <span class="badge cont">Continued</span>
-<picture><source type="image/webp" srcset="img/zte-pad-5g-x1102n/main.webp"><img class="cardimg" src="img/zte-pad-5g-x1102n/main.jpg" alt="ZTE Pad" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/zte-pad-5g-x1102n/main-card.webp"><img class="cardimg" src="img/zte-pad-5g-x1102n/main-card.jpg" alt="ZTE Pad" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Tablets</span>
 <p class="ct"><a href="tablets/zte-pad-5g-x1102n.html">ZTE Pad</a></p>
@@ -240,7 +240,7 @@
 <a class="btn alt" href="compare.html?a=apple-ipad-air-13-(2024)">Compare</a></div>
 </div></div><div class="card" data-name="apple ipad pro 11 (2024) apple tablets" data-brand="Apple" data-price="289999" data-year="2024">
 <span class="badge cont">Continued</span>
-<picture><source type="image/webp" srcset="img/apple-ipad-pro-11-(2024)/main-card.webp"><img class="cardimg" src="img/apple-ipad-pro-11-(2024)/main-card.jpg" alt="Apple iPad Pro 11 (2024)" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/apple-ipad-pro-11-(2024)/main.webp"><img class="cardimg" src="img/apple-ipad-pro-11-(2024)/main.jpg" alt="Apple iPad Pro 11 (2024)" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Tablets</span>
 <p class="ct"><a href="tablets/apple-ipad-pro-11-(2024).html">Apple iPad Pro 11 (2024)</a></p>
@@ -320,7 +320,7 @@
 <a class="btn alt" href="compare.html?a=honor-pad-x8a-lte">Compare</a></div>
 </div></div><div class="card" data-name="huawei matepad se 11 huawei tablets" data-brand="Huawei" data-price="" data-year="2024">
 <span class="badge cont">Continued</span>
-<picture><source type="image/webp" srcset="img/huawei-matepad-se-11/main.webp"><img class="cardimg" src="img/huawei-matepad-se-11/main.jpg" alt="Huawei Matepad SE 11" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/huawei-matepad-se-11/main-card.webp"><img class="cardimg" src="img/huawei-matepad-se-11/main-card.jpg" alt="Huawei Matepad SE 11" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Tablets</span>
 <p class="ct"><a href="tablets/huawei-matepad-se-11.html">Huawei Matepad SE 11</a></p>
@@ -340,7 +340,7 @@
 <a class="btn alt" href="compare.html?a=infinix-xpad">Compare</a></div>
 </div></div><div class="card" data-name="itel vistatab 30 itel tablets" data-brand="Itel" data-price="" data-year="2024">
 <span class="badge cont">Continued</span>
-<picture><source type="image/webp" srcset="img/itel-vistatab-30/main-card.webp"><img class="cardimg" src="img/itel-vistatab-30/main-card.jpg" alt="Itel Vistatab 30" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/itel-vistatab-30/main.webp"><img class="cardimg" src="img/itel-vistatab-30/main.jpg" alt="Itel Vistatab 30" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Tablets</span>
 <p class="ct"><a href="tablets/itel-vistatab-30.html">Itel Vistatab 30</a></p>
@@ -430,7 +430,7 @@
 <a class="btn alt" href="compare.html?a=oukitel-ot12">Compare</a></div>
 </div></div><div class="card" data-name="oukitel ot8 oukitel tablets" data-brand="Oukitel" data-price="52999" data-year="2024">
 <span class="badge cont">Continued</span>
-<picture><source type="image/webp" srcset="img/oukitel-ot8/main.webp"><img class="cardimg" src="img/oukitel-ot8/main.jpg" alt="Oukitel Ot8" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/oukitel-ot8/main-card.webp"><img class="cardimg" src="img/oukitel-ot8/main-card.jpg" alt="Oukitel Ot8" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Tablets</span>
 <p class="ct"><a href="tablets/oukitel-ot8.html">Oukitel Ot8</a></p>
@@ -450,7 +450,7 @@
 <a class="btn alt" href="compare.html?a=oukitel-rt8">Compare</a></div>
 </div></div><div class="card" data-name="oukitel rt9 oukitel tablets" data-brand="Oukitel" data-price="83999" data-year="2024">
 <span class="badge cont">Continued</span>
-<picture><source type="image/webp" srcset="img/oukitel-rt9/main-card.webp"><img class="cardimg" src="img/oukitel-rt9/main-card.jpg" alt="Oukitel Rt9" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/oukitel-rt9/main.webp"><img class="cardimg" src="img/oukitel-rt9/main.jpg" alt="Oukitel Rt9" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Tablets</span>
 <p class="ct"><a href="tablets/oukitel-rt9.html">Oukitel Rt9</a></p>
@@ -470,7 +470,7 @@
 <a class="btn alt" href="compare.html?a=realme-pad-2-lite">Compare</a></div>
 </div></div><div class="card" data-name="samsung galaxy tab active5 5g samsung tablets" data-brand="Samsung" data-price="148999" data-year="2024">
 <span class="badge cont">Continued</span>
-<picture><source type="image/webp" srcset="img/samsung-galaxy-tab-active5-5g/main.webp"><img class="cardimg" src="img/samsung-galaxy-tab-active5-5g/main.jpg" alt="Samsung Galaxy Tab Active5 5G" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/samsung-galaxy-tab-active5-5g/main-card.webp"><img class="cardimg" src="img/samsung-galaxy-tab-active5-5g/main-card.jpg" alt="Samsung Galaxy Tab Active5 5G" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Tablets</span>
 <p class="ct"><a href="tablets/samsung-galaxy-tab-active5-5g.html">Samsung Galaxy Tab Active5 5G</a></p>
@@ -480,7 +480,7 @@
 <a class="btn alt" href="compare.html?a=samsung-galaxy-tab-active5-5g">Compare</a></div>
 </div></div><div class="card" data-name="samsung galaxy tab s10 plus samsung tablets" data-brand="Samsung" data-price="267999" data-year="2024">
 <span class="badge cont">Continued</span>
-<picture><source type="image/webp" srcset="img/samsung-galaxy-tab-s10-plus/main.webp"><img class="cardimg" src="img/samsung-galaxy-tab-s10-plus/main.jpg" alt="Samsung Galaxy Tab S10 Plus" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/samsung-galaxy-tab-s10-plus/main-card.webp"><img class="cardimg" src="img/samsung-galaxy-tab-s10-plus/main-card.jpg" alt="Samsung Galaxy Tab S10 Plus" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Tablets</span>
 <p class="ct"><a href="tablets/samsung-galaxy-tab-s10-plus.html">Samsung Galaxy Tab S10 Plus</a></p>
@@ -520,7 +520,7 @@
 <a class="btn alt" href="compare.html?a=tcl-tab-11-gen-2">Compare</a></div>
 </div></div><div class="card" data-name="tcl tab 8 gen 2 tcl tablets" data-brand="TCL" data-price="" data-year="2024">
 <span class="badge cont">Continued</span>
-<picture><source type="image/webp" srcset="img/tcl-tab-8-gen-2/main.webp"><img class="cardimg" src="img/tcl-tab-8-gen-2/main.jpg" alt="TCL Tab 8 Gen 2" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/tcl-tab-8-gen-2/main-card.webp"><img class="cardimg" src="img/tcl-tab-8-gen-2/main-card.jpg" alt="TCL Tab 8 Gen 2" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Tablets</span>
 <p class="ct"><a href="tablets/tcl-tab-8-gen-2.html">TCL Tab 8 Gen 2</a></p>
@@ -540,7 +540,7 @@
 <a class="btn alt" href="compare.html?a=tecno-megapad">Compare</a></div>
 </div></div><div class="card" data-name="tecno megapad 11 tecno tablets" data-brand="Tecno" data-price="61999" data-year="2024">
 <span class="badge cont">Continued</span>
-<picture><source type="image/webp" srcset="img/tecno-megapad-11/main-card.webp"><img class="cardimg" src="img/tecno-megapad-11/main-card.jpg" alt="Tecno Megapad 11" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/tecno-megapad-11/main.webp"><img class="cardimg" src="img/tecno-megapad-11/main.jpg" alt="Tecno Megapad 11" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Tablets</span>
 <p class="ct"><a href="tablets/tecno-megapad-11.html">Tecno Megapad 11</a></p>
@@ -550,7 +550,7 @@
 <a class="btn alt" href="compare.html?a=tecno-megapad-11">Compare</a></div>
 </div></div><div class="card" data-name="ulefone armor pad 3 pro ulefone tablets" data-brand="Ulefone" data-price="" data-year="2024">
 <span class="badge cont">Continued</span>
-<picture><source type="image/webp" srcset="img/ulefone-armor-pad-3-pro/main.webp"><img class="cardimg" src="img/ulefone-armor-pad-3-pro/main.jpg" alt="Ulefone Armor Pad 3 Pro" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/ulefone-armor-pad-3-pro/main-card.webp"><img class="cardimg" src="img/ulefone-armor-pad-3-pro/main-card.jpg" alt="Ulefone Armor Pad 3 Pro" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Tablets</span>
 <p class="ct"><a href="tablets/ulefone-armor-pad-3-pro.html">Ulefone Armor Pad 3 Pro</a></p>
@@ -560,7 +560,7 @@
 <a class="btn alt" href="compare.html?a=ulefone-armor-pad-3-pro">Compare</a></div>
 </div></div><div class="card" data-name="ulefone armor pad pro ulefone tablets" data-brand="Ulefone" data-price="" data-year="2024">
 <span class="badge cont">Continued</span>
-<picture><source type="image/webp" srcset="img/ulefone-armor-pad-pro/main.webp"><img class="cardimg" src="img/ulefone-armor-pad-pro/main.jpg" alt="Ulefone Armor Pad Pro" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/ulefone-armor-pad-pro/main-card.webp"><img class="cardimg" src="img/ulefone-armor-pad-pro/main-card.jpg" alt="Ulefone Armor Pad Pro" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Tablets</span>
 <p class="ct"><a href="tablets/ulefone-armor-pad-pro.html">Ulefone Armor Pad Pro</a></p>
@@ -570,7 +570,7 @@
 <a class="btn alt" href="compare.html?a=ulefone-armor-pad-pro">Compare</a></div>
 </div></div><div class="card" data-name="ulefone tab a11 pro ulefone tablets" data-brand="Ulefone" data-price="" data-year="2024">
 <span class="badge cont">Continued</span>
-<picture><source type="image/webp" srcset="img/ulefone-tab-a11-pro/main-card.webp"><img class="cardimg" src="img/ulefone-tab-a11-pro/main-card.jpg" alt="Ulefone Tab A11 Pro" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/ulefone-tab-a11-pro/main.webp"><img class="cardimg" src="img/ulefone-tab-a11-pro/main.jpg" alt="Ulefone Tab A11 Pro" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Tablets</span>
 <p class="ct"><a href="tablets/ulefone-tab-a11-pro.html">Ulefone Tab A11 Pro</a></p>
@@ -590,7 +590,7 @@
 <a class="btn alt" href="compare.html?a=xiaomi-pad-7">Compare</a></div>
 </div></div><div class="card" data-name="xiaomi pad 7 pro xiaomi tablets" data-brand="Xiaomi" data-price="165999" data-year="2024">
 <span class="badge cont">Continued</span>
-<picture><source type="image/webp" srcset="img/xiaomi-pad-7-pro/main-card.webp"><img class="cardimg" src="img/xiaomi-pad-7-pro/main-card.jpg" alt="Xiaomi Pad 7 Pro" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/xiaomi-pad-7-pro/main.webp"><img class="cardimg" src="img/xiaomi-pad-7-pro/main.jpg" alt="Xiaomi Pad 7 Pro" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Tablets</span>
 <p class="ct"><a href="tablets/xiaomi-pad-7-pro.html">Xiaomi Pad 7 Pro</a></p>
@@ -680,7 +680,7 @@
 <a class="btn alt" href="compare.html?a=doogee-t10s">Compare</a></div>
 </div></div><div class="card" data-name="doogee t20 ultra doogee tablets" data-brand="Doogee" data-price="70999" data-year="2023">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/doogee-t20-ultra/main-card.webp"><img class="cardimg" src="img/doogee-t20-ultra/main-card.jpg" alt="Doogee T20 Ultra" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/doogee-t20-ultra/main.webp"><img class="cardimg" src="img/doogee-t20-ultra/main.jpg" alt="Doogee T20 Ultra" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Tablets</span>
 <p class="ct"><a href="tablets/doogee-t20-ultra.html">Doogee T20 Ultra</a></p>
@@ -690,7 +690,7 @@
 <a class="btn alt" href="compare.html?a=doogee-t20-ultra">Compare</a></div>
 </div></div><div class="card" data-name="doogee t20mini pro doogee tablets" data-brand="Doogee" data-price="" data-year="2023">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/doogee-t20mini-pro/main.webp"><img class="cardimg" src="img/doogee-t20mini-pro/main.jpg" alt="Doogee T20MINI Pro" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/doogee-t20mini-pro/main-card.webp"><img class="cardimg" src="img/doogee-t20mini-pro/main-card.jpg" alt="Doogee T20MINI Pro" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Tablets</span>
 <p class="ct"><a href="tablets/doogee-t20mini-pro.html">Doogee T20MINI Pro</a></p>
@@ -820,7 +820,7 @@
 <a class="btn alt" href="compare.html?a=oukitel-rt5">Compare</a></div>
 </div></div><div class="card" data-name="oukitel rt6 oukitel tablets" data-brand="Oukitel" data-price="107999" data-year="2023">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/oukitel-rt6/main-card.webp"><img class="cardimg" src="img/oukitel-rt6/main-card.jpg" alt="Oukitel Rt6" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/oukitel-rt6/main.webp"><img class="cardimg" src="img/oukitel-rt6/main.jpg" alt="Oukitel Rt6" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Tablets</span>
 <p class="ct"><a href="tablets/oukitel-rt6.html">Oukitel Rt6</a></p>
@@ -880,7 +880,7 @@
 <a class="btn alt" href="compare.html?a=samsung-galaxy-tab-s9">Compare</a></div>
 </div></div><div class="card" data-name="samsung galaxy tab s9 fe samsung tablets" data-brand="Samsung" data-price="199999" data-year="2023">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/samsung-galaxy-tab-s9-fe/main-card.webp"><img class="cardimg" src="img/samsung-galaxy-tab-s9-fe/main-card.jpg" alt="Samsung Galaxy Tab S9 FE" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/samsung-galaxy-tab-s9-fe/main.webp"><img class="cardimg" src="img/samsung-galaxy-tab-s9-fe/main.jpg" alt="Samsung Galaxy Tab S9 FE" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Tablets</span>
 <p class="ct"><a href="tablets/samsung-galaxy-tab-s9-fe.html">Samsung Galaxy Tab S9 FE</a></p>
@@ -950,7 +950,7 @@
 <a class="btn alt" href="compare.html?a=apple-ipad-(2022)">Compare</a></div>
 </div></div><div class="card" data-name="apple ipad pro 11 (2022) apple tablets" data-brand="Apple" data-price="325999" data-year="2022">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/apple-ipad-pro-11-(2022)/main-card.webp"><img class="cardimg" src="img/apple-ipad-pro-11-(2022)/main-card.jpg" alt="Apple iPad Pro 11 (2022)" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/apple-ipad-pro-11-(2022)/main.webp"><img class="cardimg" src="img/apple-ipad-pro-11-(2022)/main.jpg" alt="Apple iPad Pro 11 (2022)" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Tablets</span>
 <p class="ct"><a href="tablets/apple-ipad-pro-11-(2022).html">Apple iPad Pro 11 (2022)</a></p>
@@ -1340,7 +1340,7 @@
 <a class="btn alt" href="compare.html?a=xiaomi-mi-pad-4">Compare</a></div>
 </div></div><div class="card" data-name="xiaomi mi pad 4+ xiaomi tablets" data-brand="Xiaomi" data-price="80999" data-year="2018">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/xiaomi-mi-pad-4+/main-card.webp"><img class="cardimg" src="img/xiaomi-mi-pad-4+/main-card.jpg" alt="Xiaomi Mi Pad 4+" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/xiaomi-mi-pad-4+/main.webp"><img class="cardimg" src="img/xiaomi-mi-pad-4+/main.jpg" alt="Xiaomi Mi Pad 4+" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Tablets</span>
 <p class="ct"><a href="tablets/xiaomi-mi-pad-4+.html">Xiaomi Mi Pad 4+</a></p>
@@ -1430,7 +1430,7 @@
 <a class="btn alt" href="compare.html?a=alcatel-hero-8">Compare</a></div>
 </div></div><div class="card" data-name="alcatel pixi 8 alcatel tablets" data-brand="Alcatel" data-price="30999" data-year="2014">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/alcatel-pixi-8/main-card.webp"><img class="cardimg" src="img/alcatel-pixi-8/main-card.jpg" alt="Alcatel Pixi 8" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/alcatel-pixi-8/main.webp"><img class="cardimg" src="img/alcatel-pixi-8/main.jpg" alt="Alcatel Pixi 8" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Tablets</span>
 <p class="ct"><a href="tablets/alcatel-pixi-8.html">Alcatel Pixi 8</a></p>
@@ -1450,7 +1450,7 @@
 <a class="btn alt" href="compare.html?a=google-nexus-9">Compare</a></div>
 </div></div><div class="card" data-name="lg g pad 7.0 lg tablets" data-brand="LG" data-price="49999" data-year="2014">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/lg-g-pad-7.0/main-card.webp"><img class="cardimg" src="img/lg-g-pad-7.0/main-card.jpg" alt="LG G Pad 7.0" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/lg-g-pad-7.0/main.webp"><img class="cardimg" src="img/lg-g-pad-7.0/main.jpg" alt="LG G Pad 7.0" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Tablets</span>
 <p class="ct"><a href="tablets/lg-g-pad-7.0.html">LG G Pad 7.0</a></p>
@@ -1480,7 +1480,7 @@
 <a class="btn alt" href="compare.html?a=sony-xperia-z2-tablet">Compare</a></div>
 </div></div><div class="card" data-name="asus fonepad asus tablets" data-brand="Asus" data-price="80999" data-year="2013">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/asus-fonepad/main-card.webp"><img class="cardimg" src="img/asus-fonepad/main-card.jpg" alt="Asus Fonepad" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/asus-fonepad/main.webp"><img class="cardimg" src="img/asus-fonepad/main.jpg" alt="Asus Fonepad" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Tablets</span>
 <p class="ct"><a href="tablets/asus-fonepad.html">Asus Fonepad</a></p>
@@ -1500,7 +1500,7 @@
 <a class="btn alt" href="compare.html?a=asus-fonepad-7">Compare</a></div>
 </div></div><div class="card" data-name="nokia lumia 2520 nokia tablets" data-brand="Nokia" data-price="111999" data-year="2013">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/nokia-lumia-2520/main-card.webp"><img class="cardimg" src="img/nokia-lumia-2520/main-card.jpg" alt="Nokia Lumia 2520" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/nokia-lumia-2520/main.webp"><img class="cardimg" src="img/nokia-lumia-2520/main.jpg" alt="Nokia Lumia 2520" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Tablets</span>
 <p class="ct"><a href="tablets/nokia-lumia-2520.html">Nokia Lumia 2520</a></p>
@@ -1570,7 +1570,7 @@
 <a class="btn alt" href="compare.html?a=htc-jetstream">Compare</a></div>
 </div></div><div class="card" data-name="samsung galaxy tab active5 pro samsung tablets" data-brand="Samsung" data-price="" data-year="0">
 
-<picture><source type="image/webp" srcset="img/samsung-galaxy-tab-active5-pro/main-card.webp"><img class="cardimg" src="img/samsung-galaxy-tab-active5-pro/main-card.jpg" alt="Samsung Galaxy Tab Active5 Pro" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/samsung-galaxy-tab-active5-pro/main.webp"><img class="cardimg" src="img/samsung-galaxy-tab-active5-pro/main.jpg" alt="Samsung Galaxy Tab Active5 Pro" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Tablets</span>
 <p class="ct"><a href="tablets/samsung-galaxy-tab-active5-pro.html">Samsung Galaxy Tab Active5 Pro</a></p>

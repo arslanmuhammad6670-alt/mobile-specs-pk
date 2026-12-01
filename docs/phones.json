@@ -15273,11 +15273,11 @@
   "name": "Oppo F11 Pro",
   "brand": "Oppo",
   "cat": "Smartphones",
-  "price": 358,
-  "price_pkr": 98999,
+  "price": 199,
+  "price_pkr": 54999,
   "path": "phones/oppo-f11-pro.html",
   "sb": 0,
-  "pl": "Estimated price"
+  "pl": "Official price"
  },
  {
   "slug": "oppo-reno",
@@ -15306,11 +15306,11 @@
   "name": "Realme Narzo 50i",
   "brand": "Realme",
   "cat": "Smartphones",
-  "price": 101,
-  "price_pkr": 27999,
+  "price": 105,
+  "price_pkr": 28999,
   "path": "phones/realme-narzo-50i.html",
   "sb": 12,
-  "pl": "Estimated price"
+  "pl": "Official price"
  },
  {
   "slug": "realme-11x-5g",
@@ -15449,11 +15449,11 @@
   "name": "Huawei Y6p",
   "brand": "Huawei",
   "cat": "Smartphones",
-  "price": 181,
-  "price_pkr": 49999,
+  "price": 76,
+  "price_pkr": 20899,
   "path": "phones/huawei-y6p.html",
   "sb": 0,
-  "pl": "Estimated price"
+  "pl": "Official price"
  },
  {
   "slug": "huawei-mate-60",
@@ -15548,11 +15548,12 @@
   "name": "Tecno Camon 20",
   "brand": "Tecno",
   "cat": "Smartphones",
-  "price": null,
-  "price_pkr": null,
+  "price": 163,
+  "price_pkr": 45000,
   "path": "phones/tecno-camon-20.html",
   "sb": 20,
-  "unv": 1
+  "unv": 1,
+  "pl": "Official price"
  },
  {
   "slug": "vivo-y37-5g",

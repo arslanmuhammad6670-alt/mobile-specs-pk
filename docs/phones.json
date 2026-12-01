@@ -3286,6 +3286,18 @@
   "pl": "Expected price"
  },
  {
+  "slug": "samsung-galaxy-book6",
+  "name": "Samsung Galaxy Book6",
+  "brand": "Samsung",
+  "cat": "Laptops",
+  "price": 813,
+  "price_pkr": 224999,
+  "path": "laptops/samsung-galaxy-book6.html",
+  "sb": 15,
+  "exp": 1,
+  "pl": "Expected price"
+ },
+ {
   "slug": "samsung-galaxy-tab-s8",
   "name": "Samsung Galaxy Tab S8",
   "brand": "Samsung",

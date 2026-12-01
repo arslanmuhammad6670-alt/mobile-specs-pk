@@ -283,7 +283,11 @@ EXPECTED_SLUGS = {"samsung-galaxy-z-fold8-ultra-5g", "samsung-galaxy-z-fold-wide
     # Nov 26, sale Dec 4, verified SoftBank list JPY 69,840 -> Expected
     # at site JPY rate, floor to ...999 = Rs 120,999); not officially in
     # Pakistan.
-    "sharp-simple-smartphone-8"}
+    "sharp-simple-smartphone-8",
+    # watch 2026-12-01: Samsung Galaxy Book6 (India-only launch Nov 30,
+    # verified official list INR 74,990 -> Expected at INR x 3, nearest
+    # ...999 = Rs 224,999); not officially in Pakistan.
+    "samsung-galaxy-book6"}
 for _d in ALL:
     _d["price_expected"] = _d["slug"] in EXPECTED_SLUGS
 

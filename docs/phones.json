@@ -15967,11 +15967,11 @@
   "name": "Oppo A95",
   "brand": "Oppo",
   "cat": "Smartphones",
-  "price": 257,
-  "price_pkr": 70999,
+  "price": 152,
+  "price_pkr": 41999,
   "path": "phones/oppo-a95.html",
   "sb": 13,
-  "pl": "Estimated price"
+  "pl": "Official price"
  },
  {
   "slug": "vivo-y21-5g",
@@ -16033,11 +16033,11 @@
   "name": "Vivo Y20 2021",
   "brand": "Vivo",
   "cat": "Smartphones",
-  "price": 134,
-  "price_pkr": 36999,
+  "price": 98,
+  "price_pkr": 26999,
   "path": "phones/vivo-y20-2021.html",
   "sb": 2,
-  "pl": "Estimated price"
+  "pl": "Official price"
  },
  {
   "slug": "vivo-v25-5g",
@@ -16143,11 +16143,11 @@
   "name": "Xiaomi 11t Pro",
   "brand": "Xiaomi",
   "cat": "Smartphones",
-  "price": 206,
-  "price_pkr": 56999,
+  "price": 398,
+  "price_pkr": 109999,
   "path": "phones/xiaomi-11t-pro.html",
   "sb": 20,
-  "pl": "Estimated price"
+  "pl": "Official price"
  },
  {
   "slug": "xiaomi-redmi-a2",

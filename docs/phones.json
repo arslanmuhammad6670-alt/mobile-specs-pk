@@ -16683,11 +16683,11 @@
   "name": "Tecno Spark 6 Go",
   "brand": "Tecno",
   "cat": "Smartphones",
-  "price": 80,
-  "price_pkr": 21999,
+  "price": 56,
+  "price_pkr": 15499,
   "path": "phones/tecno-spark-6-go.html",
   "sb": 20,
-  "pl": "Estimated price"
+  "pl": "Official price"
  },
  {
   "slug": "tecno-spark-go-2022",
@@ -16705,11 +16705,11 @@
   "name": "Tecno Spark 9t",
   "brand": "Tecno",
   "cat": "Smartphones",
-  "price": 202,
-  "price_pkr": 55999,
+  "price": 155,
+  "price_pkr": 42999,
   "path": "phones/tecno-spark-9t.html",
   "sb": 21,
-  "pl": "Estimated price"
+  "pl": "Official price"
  },
  {
   "slug": "vivo-y55l",
@@ -16848,11 +16848,11 @@
   "name": "Oppo F11",
   "brand": "Oppo",
   "cat": "Smartphones",
-  "price": 282,
-  "price_pkr": 77999,
+  "price": 130,
+  "price_pkr": 35999,
   "path": "phones/oppo-f11.html",
   "sb": 1,
-  "pl": "Estimated price"
+  "pl": "Official price"
  },
  {
   "slug": "oppo-reno3-pro",

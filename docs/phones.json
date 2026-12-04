@@ -17221,11 +17221,11 @@
   "name": "Tecno Spark 5 Pro",
   "brand": "Tecno",
   "cat": "Smartphones",
-  "price": 134,
-  "price_pkr": 36999,
+  "price": 69,
+  "price_pkr": 19000,
   "path": "phones/tecno-spark-5-pro.html",
   "sb": 17,
-  "pl": "Estimated price"
+  "pl": "Official price"
  },
  {
   "slug": "vivo-v7+",
@@ -17254,11 +17254,11 @@
   "name": "Vivo V20 SE",
   "brand": "Vivo",
   "cat": "Smartphones",
-  "price": 282,
-  "price_pkr": 77999,
+  "price": 152,
+  "price_pkr": 41999,
   "path": "phones/vivo-v20-se.html",
   "sb": 0,
-  "pl": "Estimated price"
+  "pl": "Official price"
  },
  {
   "slug": "vivo-t2x-5g",
@@ -17298,11 +17298,11 @@
   "name": "Oppo A31",
   "brand": "Oppo",
   "cat": "Smartphones",
-  "price": 181,
-  "price_pkr": 49999,
+  "price": 83,
+  "price_pkr": 22999,
   "path": "phones/oppo-a31.html",
   "sb": 6,
-  "pl": "Estimated price"
+  "pl": "Official price"
  },
  {
   "slug": "oppo-reno2-z",
@@ -17331,11 +17331,11 @@
   "name": "Realme 6 Pro",
   "brand": "Realme",
   "cat": "Smartphones",
-  "price": 538,
-  "price_pkr": 148999,
+  "price": 181,
+  "price_pkr": 49999,
   "path": "phones/realme-6-pro.html",
   "sb": 8,
-  "pl": "Estimated price"
+  "pl": "Official price"
  },
  {
   "slug": "realme-c3i",
@@ -17474,11 +17474,11 @@
   "name": "Xiaomi Redmi A2+",
   "brand": "Xiaomi",
   "cat": "Smartphones",
-  "price": 105,
-  "price_pkr": 28999,
+  "price": 76,
+  "price_pkr": 20999,
   "path": "phones/xiaomi-redmi-a2+.html",
   "sb": 7,
-  "pl": "Estimated price"
+  "pl": "Official price"
  },
  {
   "slug": "xiaomi-poco-m6",
@@ -17529,22 +17529,22 @@
   "name": "Huawei Y7p",
   "brand": "Huawei",
   "cat": "Smartphones",
-  "price": 155,
-  "price_pkr": 42999,
+  "price": 105,
+  "price_pkr": 29000,
   "path": "phones/huawei-y7p.html",
   "sb": 17,
-  "pl": "Estimated price"
+  "pl": "Official price"
  },
  {
   "slug": "huawei-nova-9",
   "name": "Huawei Nova 9",
   "brand": "Huawei",
   "cat": "Smartphones",
-  "price": 192,
-  "price_pkr": 52999,
+  "price": 398,
+  "price_pkr": 110000,
   "path": "phones/huawei-nova-9.html",
   "sb": 13,
-  "pl": "Estimated price"
+  "pl": "Official price"
  },
  {
   "slug": "huawei-nova-9-se",
@@ -17694,11 +17694,11 @@
   "name": "Samsung Galaxy A24 4G",
   "brand": "Samsung",
   "cat": "Smartphones",
-  "price": 188,
-  "price_pkr": 51999,
+  "price": 264,
+  "price_pkr": 72999,
   "path": "phones/samsung-galaxy-a24-4g.html",
   "sb": 4,
-  "pl": "Estimated price"
+  "pl": "Official price"
  },
  {
   "slug": "samsung-galaxy-tab-active5-5g",
@@ -17738,11 +17738,11 @@
   "name": "Tecno Camon 17",
   "brand": "Tecno",
   "cat": "Smartphones",
-  "price": 181,
-  "price_pkr": 49999,
+  "price": 90,
+  "price_pkr": 24999,
   "path": "phones/tecno-camon-17.html",
   "sb": 12,
-  "pl": "Estimated price"
+  "pl": "Official price"
  },
  {
   "slug": "vivo-x7+",

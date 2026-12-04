@@ -3298,6 +3298,27 @@
   "pl": "Expected price"
  },
  {
+  "slug": "oppo-pad-6-f",
+  "name": "Oppo Pad 6 F",
+  "brand": "Oppo",
+  "cat": "Tablets",
+  "price": 484,
+  "price_pkr": 133999,
+  "path": "tablets/oppo-pad-6-f.html",
+  "sb": 13,
+  "pl": "Estimated price"
+ },
+ {
+  "slug": "vivo-iqoo-16s-5g",
+  "name": "vivo iQOO 16s",
+  "brand": "Vivo",
+  "cat": "Smartphones",
+  "price": null,
+  "price_pkr": null,
+  "path": "phones/vivo-iqoo-16s-5g.html",
+  "sb": 21
+ },
+ {
   "slug": "samsung-galaxy-tab-s8",
   "name": "Samsung Galaxy Tab S8",
   "brand": "Samsung",

@@ -265,10 +265,9 @@ EXPECTED_SLUGS = {"samsung-galaxy-z-fold8-ultra-5g", "samsung-galaxy-z-fold-wide
     # Day-1 special price INR 9,999 -> Expected at INR x 3, floor to
     # ...999; post-Day-1 price not announced); not officially in Pakistan.
     "hmd-rise",
-    # watch 2026-11-28: vivo V80 FE finalised (Philippines pre-orders
-    # opened Nov 26, verified official Php 36,999 -> Expected at site PHP
-    # rate, nearest ...999 = Rs 159,999); not officially in Pakistan.
-    "vivo-v80-fe-5g",
+    # nightly 2026-12-06: vivo V80 FE REMOVED from Expected — officially
+    # launched in Pakistan 4 Dec 2026 (Rs 159,999 8/128 / Rs 179,999 8/256,
+    # sales from 12 Dec); price_src now the PriceOye URL (Official price).
     # nightly 2026-11-28: OnePlus 15 finalised (global launch 13 Nov 2026,
     # verified official $899.99 base / India INR 85,999 -> Expected at
     # USD x 276.7, floor to ...999 = Rs 248,999); not officially in Pakistan.
@@ -287,7 +286,11 @@ EXPECTED_SLUGS = {"samsung-galaxy-z-fold8-ultra-5g", "samsung-galaxy-z-fold-wide
     # watch 2026-12-01: Samsung Galaxy Book6 (India-only launch Nov 30,
     # verified official list INR 74,990 -> Expected at INR x 3, nearest
     # ...999 = Rs 224,999); not officially in Pakistan.
-    "samsung-galaxy-book6"}
+    "samsung-galaxy-book6",
+    # nightly 2026-12-06: ZTE nubia S3 (Japan-only, announced 3 Dec 2026,
+    # sale 10 Dec, verified Rakuten list JPY 25,990 -> Expected at site
+    # JPY rate, floor to ...999 = Rs 44,999); not officially in Pakistan.
+    "zte-nubia-s3"}
 for _d in ALL:
     _d["price_expected"] = _d["slug"] in EXPECTED_SLUGS
 

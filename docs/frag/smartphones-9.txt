@@ -1,4 +1,14 @@
-<div class="card" data-name="oppo r5s oppo smartphones" data-brand="Oppo" data-price="61999" data-year="2015">
+<div class="card" data-name="oppo r1x oppo smartphones" data-brand="Oppo" data-price="104999" data-year="2015">
+<span class="badge disc">Discontinued</span>
+<picture><source type="image/webp" srcset="img/oppo-r1x/main.webp"><img class="cardimg" src="img/oppo-r1x/main.jpg" alt="Oppo R1x" loading="lazy"></picture>
+<div class="cbody">
+<span class="cat">Smartphones</span>
+<p class="ct"><a href="phones/oppo-r1x.html">Oppo R1x</a></p>
+<div class="price"><span class="prc" data-pkr="104999"><b class="pkrv">Rs 104,999</b> <span class="usdv">$379</span></span><span class="plabel">Estimated price</span></div><div class="spec">5.0&quot; display</div><div class="spec">Qualcomm MSM8939 Snapdragon 615</div><div class="spec">2 GB RAM</div><div class="spec">2420 mAh</div>
+<div class="spec">5.0&quot; display · Qualcomm MSM8939 Snapdragon 615 · 2 GB RAM · 2420 mAh</div>
+<div class="btnrow"><a class="btn" href="phones/oppo-r1x.html">Full Specs</a>
+<a class="btn alt" href="compare.html?a=oppo-r1x">Compare</a></div>
+</div></div><div class="card" data-name="oppo r5s oppo smartphones" data-brand="Oppo" data-price="61999" data-year="2015">
 <span class="badge disc">Discontinued</span>
 <picture><source type="image/webp" srcset="img/oppo-r5s/main.webp"><img class="cardimg" src="img/oppo-r5s/main.jpg" alt="Oppo R5s" loading="lazy"></picture>
 <div class="cbody">
@@ -3988,14 +3998,4 @@
 <div class="spec">3.5&quot; display · 680 MHz ARM 11 · 1200 mAh</div>
 <div class="btnrow"><a class="btn" href="phones/nokia-c7.html">Full Specs</a>
 <a class="btn alt" href="compare.html?a=nokia-c7">Compare</a></div>
-</div></div><div class="card" data-name="nokia e5 nokia smartphones" data-brand="Nokia" data-price="27999" data-year="2010">
-<span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/nokia-e5/main-card.webp"><img class="cardimg" src="img/nokia-e5/main-card.jpg" alt="Nokia E5" loading="lazy"></picture>
-<div class="cbody">
-<span class="cat">Smartphones</span>
-<p class="ct"><a href="phones/nokia-e5.html">Nokia E5</a></p>
-<div class="price"><span class="prc" data-pkr="27999"><b class="pkrv">Rs 27,999</b> <span class="usdv">$101</span></span><span class="plabel">Estimated price</span></div><div class="spec">2.36&quot; display</div><div class="spec">600 MHz ARM 11</div><div class="spec">1200 mAh</div>
-<div class="spec">2.36&quot; display · 600 MHz ARM 11 · 1200 mAh</div>
-<div class="btnrow"><a class="btn" href="phones/nokia-e5.html">Full Specs</a>
-<a class="btn alt" href="compare.html?a=nokia-e5">Compare</a></div>
 </div></div>

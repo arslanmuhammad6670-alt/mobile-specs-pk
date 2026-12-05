@@ -1,4 +1,14 @@
-<div class="card" data-name="realme 11x 5g realme smartphones" data-brand="Realme" data-price="39999" data-year="2023">
+<div class="card" data-name="realme 11 pro+ realme smartphones" data-brand="Realme" data-price="134999" data-year="2023">
+<span class="badge disc">Discontinued</span>
+<picture><source type="image/webp" srcset="img/realme-11-pro+/main.webp"><img class="cardimg" src="img/realme-11-pro+/main.jpg" alt="Realme 11 Pro+" loading="lazy"></picture>
+<div class="cbody">
+<span class="cat">Smartphones</span>
+<p class="ct"><a href="phones/realme-11-pro+.html">Realme 11 Pro+</a></p>
+<div class="price"><span class="prc" data-pkr="134999"><b class="pkrv">Rs 134,999</b> <span class="usdv">$488</span></span><span class="plabel">Estimated price</span></div><div class="spec">6.7&quot; display</div><div class="spec">Mediatek Dimensity 7050</div><div class="spec">8 / 12 GB RAM</div><div class="spec">5000 mAh</div>
+<div class="spec">6.7&quot; display · Mediatek Dimensity 7050 · 8 / 12 GB RAM · 5000 mAh</div>
+<div class="btnrow"><a class="btn" href="phones/realme-11-pro+.html">Full Specs</a>
+<a class="btn alt" href="compare.html?a=realme-11-pro+">Compare</a></div>
+</div></div><div class="card" data-name="realme 11x 5g realme smartphones" data-brand="Realme" data-price="39999" data-year="2023">
 <span class="badge disc">Discontinued</span>
 <picture><source type="image/webp" srcset="img/realme-11x-5g/main.webp"><img class="cardimg" src="img/realme-11x-5g/main.jpg" alt="Realme 11x 5G" loading="lazy"></picture>
 <div class="cbody">
@@ -3988,14 +3998,4 @@
 <div class="spec">6.52&quot; display · Mediatek MT6769Z Helio G85 · 6 GB RAM · 10000 mAh</div>
 <div class="btnrow"><a class="btn" href="phones/ulefone-power-armor-14-pro.html">Full Specs</a>
 <a class="btn alt" href="compare.html?a=ulefone-power-armor-14-pro">Compare</a></div>
-</div></div><div class="card" data-name="ulefone power armor 16 pro ulefone smartphones" data-brand="Ulefone" data-price="" data-year="2022">
-<span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/ulefone-power-armor-16-pro/main.webp"><img class="cardimg" src="img/ulefone-power-armor-16-pro/main.jpg" alt="Ulefone Power Armor 16 Pro" loading="lazy"></picture>
-<div class="cbody">
-<span class="cat">Smartphones</span>
-<p class="ct"><a href="phones/ulefone-power-armor-16-pro.html">Ulefone Power Armor 16 Pro</a></p>
-<div class="price"><span class="usdv">Price not verified</span></div><div class="spec">5.93&quot; display</div><div class="spec">Mediatek MT6762G Helio G25</div><div class="spec">4 GB RAM</div><div class="spec">9600 mAh</div>
-<div class="spec">5.93&quot; display · Mediatek MT6762G Helio G25 · 4 GB RAM · 9600 mAh</div>
-<div class="btnrow"><a class="btn" href="phones/ulefone-power-armor-16-pro.html">Full Specs</a>
-<a class="btn alt" href="compare.html?a=ulefone-power-armor-16-pro">Compare</a></div>
 </div></div>

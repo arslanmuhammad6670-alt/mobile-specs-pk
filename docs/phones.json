@@ -3006,8 +3006,7 @@
   "price_pkr": 159999,
   "path": "phones/vivo-v80-fe-5g.html",
   "sb": 15,
-  "exp": 1,
-  "pl": "Expected price"
+  "pl": "Official price"
  },
  {
   "slug": "honor-700-5g",
@@ -3327,6 +3326,18 @@
   "price_pkr": null,
   "path": "keypad/itel-nano-pro.html",
   "sb": 7
+ },
+ {
+  "slug": "zte-nubia-s3",
+  "name": "ZTE nubia S3",
+  "brand": "ZTE",
+  "cat": "Smartphones",
+  "price": 163,
+  "price_pkr": 44999,
+  "path": "phones/zte-nubia-s3.html",
+  "sb": 13,
+  "exp": 1,
+  "pl": "Expected price"
  },
  {
   "slug": "samsung-galaxy-tab-s8",
@@ -17902,11 +17913,11 @@
   "name": "Oppo F17",
   "brand": "Oppo",
   "cat": "Smartphones",
-  "price": 224,
-  "price_pkr": 61999,
+  "price": 137,
+  "price_pkr": 37999,
   "path": "phones/oppo-f17.html",
   "sb": 20,
-  "pl": "Estimated price"
+  "pl": "Official price"
  },
  {
   "slug": "oppo-reno4-se",
@@ -18485,11 +18496,11 @@
   "name": "Vivo Y21t",
   "brand": "Vivo",
   "cat": "Smartphones",
-  "price": 213,
-  "price_pkr": 58999,
+  "price": 289,
+  "price_pkr": 79999,
   "path": "phones/vivo-y21t.html",
   "sb": 13,
-  "pl": "Estimated price"
+  "pl": "Official price"
  },
  {
   "slug": "vivo-t1-5g",

@@ -3319,6 +3319,16 @@
   "sb": 21
  },
  {
+  "slug": "itel-nano-pro",
+  "name": "itel Nano Pro",
+  "brand": "itel",
+  "cat": "Keypad Phones",
+  "price": null,
+  "price_pkr": null,
+  "path": "keypad/itel-nano-pro.html",
+  "sb": 7
+ },
+ {
   "slug": "samsung-galaxy-tab-s8",
   "name": "Samsung Galaxy Tab S8",
   "brand": "Samsung",

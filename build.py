@@ -290,7 +290,13 @@ EXPECTED_SLUGS = {"samsung-galaxy-z-fold8-ultra-5g", "samsung-galaxy-z-fold-wide
     # nightly 2026-12-06: ZTE nubia S3 (Japan-only, announced 3 Dec 2026,
     # sale 10 Dec, verified Rakuten list JPY 25,990 -> Expected at site
     # JPY rate, floor to ...999 = Rs 44,999); not officially in Pakistan.
-    "zte-nubia-s3"}
+    "zte-nubia-s3",
+    # watch 2026-12-06: Acer Googlebook 14 (India launch 4 Dec 2026,
+    # verified official INR 1,69,999 -> Expected at INR x 3, nearest
+    # ...999 = Rs 509,999) + Acer Swift Air 14 (2026) (India launch
+    # 4 Dec 2026, verified official INR 89,999 -> Expected at INR x 3,
+    # nearest ...999 = Rs 269,999); neither officially in Pakistan.
+    "acer-googlebook-14", "acer-swift-air-14-2026"}
 for _d in ALL:
     _d["price_expected"] = _d["slug"] in EXPECTED_SLUGS
 

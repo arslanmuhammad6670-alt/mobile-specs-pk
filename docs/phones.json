@@ -18553,11 +18553,11 @@
   "name": "Vivo V29e",
   "brand": "Vivo",
   "cat": "Smartphones",
-  "price": 358,
-  "price_pkr": 98999,
+  "price": 289,
+  "price_pkr": 79999,
   "path": "phones/vivo-v29e.html",
   "sb": 1,
-  "pl": "Estimated price"
+  "pl": "Official price"
  },
  {
   "slug": "alcatel-pixi-4-(5)-4g",
@@ -18729,11 +18729,11 @@
   "name": "OnePlus 8t",
   "brand": "OnePlus",
   "cat": "Smartphones",
-  "price": 195,
-  "price_pkr": 53999,
+  "price": 389,
+  "price_pkr": 107499,
   "path": "phones/oneplus-8t.html",
   "sb": 0,
-  "pl": "Estimated price"
+  "pl": "Official price"
  },
  {
   "slug": "htc-wildfire",
@@ -18938,11 +18938,11 @@
   "name": "Xiaomi 14 Ultra",
   "brand": "Xiaomi",
   "cat": "Smartphones",
-  "price": 1207,
-  "price_pkr": 333999,
+  "price": 1391,
+  "price_pkr": 384999,
   "path": "phones/xiaomi-14-ultra.html",
   "sb": 14,
-  "pl": "Estimated price"
+  "pl": "Official price"
  },
  {
   "slug": "huawei-nova-2+",
@@ -18971,11 +18971,11 @@
   "name": "Huawei Y8p",
   "brand": "Huawei",
   "cat": "Smartphones",
-  "price": 267,
-  "price_pkr": 73999,
+  "price": 116,
+  "price_pkr": 32199,
   "path": "phones/huawei-y8p.html",
   "sb": 22,
-  "pl": "Estimated price"
+  "pl": "Official price"
  },
  {
   "slug": "huawei-mate-40-pro-4g",
@@ -19202,11 +19202,11 @@
   "name": "Infinix Hot 60 PRO+",
   "brand": "Infinix",
   "cat": "Smartphones",
-  "price": 224,
-  "price_pkr": 61999,
+  "price": 307,
+  "price_pkr": 84999,
   "path": "phones/infinix-hot-60-pro+.html",
   "sb": 20,
-  "pl": "Estimated price"
+  "pl": "Official price"
  },
  {
   "slug": "huawei-mate-70-pro",

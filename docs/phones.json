@@ -3328,6 +3328,30 @@
   "sb": 7
  },
  {
+  "slug": "acer-googlebook-14",
+  "name": "Acer Googlebook 14",
+  "brand": "Acer",
+  "cat": "Laptops",
+  "price": 1843,
+  "price_pkr": 509999,
+  "path": "laptops/acer-googlebook-14.html",
+  "sb": 15,
+  "exp": 1,
+  "pl": "Expected price"
+ },
+ {
+  "slug": "acer-swift-air-14-2026",
+  "name": "Acer Swift Air 14 (2026)",
+  "brand": "Acer",
+  "cat": "Laptops",
+  "price": 976,
+  "price_pkr": 269999,
+  "path": "laptops/acer-swift-air-14-2026.html",
+  "sb": 16,
+  "exp": 1,
+  "pl": "Expected price"
+ },
+ {
   "slug": "zte-nubia-s3",
   "name": "ZTE nubia S3",
   "brand": "ZTE",
@@ -13770,7 +13794,7 @@
  {
   "slug": "itel-a100c",
   "name": "Itel A100c",
-  "brand": "Itel",
+  "brand": "itel",
   "cat": "Smartphones",
   "price": 90,
   "price_pkr": 24999,
@@ -14419,7 +14443,7 @@
  {
   "slug": "itel-it2165",
   "name": "Itel It2165",
-  "brand": "Itel",
+  "brand": "itel",
   "cat": "Keypad Phones",
   "price": 11,
   "price_pkr": 2999,
@@ -14662,7 +14686,7 @@
  {
   "slug": "itel-a100",
   "name": "Itel A100",
-  "brand": "Itel",
+  "brand": "itel",
   "cat": "Smartphones",
   "price": 126,
   "price_pkr": 34999,
@@ -16690,7 +16714,7 @@
  {
   "slug": "itel-a90",
   "name": "Itel A90",
-  "brand": "Itel",
+  "brand": "itel",
   "cat": "Smartphones",
   "price": null,
   "price_pkr": null,
@@ -17416,7 +17440,7 @@
  {
   "slug": "itel-ace-3",
   "name": "Itel Ace 3",
-  "brand": "Itel",
+  "brand": "itel",
   "cat": "Smartphones",
   "price": null,
   "price_pkr": null,
@@ -23568,7 +23592,7 @@
  {
   "slug": "itel-a06s",
   "name": "Itel A06s",
-  "brand": "Itel",
+  "brand": "itel",
   "cat": "Smartphones",
   "price": null,
   "price_pkr": null,
@@ -23700,7 +23724,7 @@
  {
   "slug": "itel-vistatab-30",
   "name": "Itel Vistatab 30",
-  "brand": "Itel",
+  "brand": "itel",
   "cat": "Tablets",
   "price": null,
   "price_pkr": null,
@@ -27167,7 +27191,7 @@
  {
   "slug": "itel-a50c",
   "name": "Itel A50c",
-  "brand": "Itel",
+  "brand": "itel",
   "cat": "Smartphones",
   "price": null,
   "price_pkr": null,
@@ -36080,7 +36104,7 @@
  {
   "slug": "itel-super-26-ultra",
   "name": "Itel Super 26 Ultra",
-  "brand": "Itel",
+  "brand": "itel",
   "cat": "Smartphones",
   "price": null,
   "price_pkr": null,

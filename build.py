@@ -296,7 +296,12 @@ EXPECTED_SLUGS = {"samsung-galaxy-z-fold8-ultra-5g", "samsung-galaxy-z-fold-wide
     # ...999 = Rs 509,999) + Acer Swift Air 14 (2026) (India launch
     # 4 Dec 2026, verified official INR 89,999 -> Expected at INR x 3,
     # nearest ...999 = Rs 269,999); neither officially in Pakistan.
-    "acer-googlebook-14", "acer-swift-air-14-2026"}
+    "acer-googlebook-14", "acer-swift-air-14-2026",
+    # watch 2026-12-07: TechLife Pad X (Philippines launch 3 Dec 2026,
+    # verified official PHP 12,999 -> Expected at site PHP rate
+    # (12999 / 0.230757 = 56,332), floor to ...999 = Rs 55,999);
+    # not officially in Pakistan.
+    "techlife-pad-x"}
 for _d in ALL:
     _d["price_expected"] = _d["slug"] in EXPECTED_SLUGS
 

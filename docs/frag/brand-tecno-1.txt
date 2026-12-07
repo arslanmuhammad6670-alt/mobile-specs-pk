@@ -20,7 +20,7 @@
 <a class="btn alt" href="../compare.html?a=tecno-f1">Compare</a></div>
 </div></div><div class="card" data-name="tecno pop 5 tecno smartphones" data-brand="Tecno" data-price="21999" data-year="2021">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="../img/tecno-pop-5/main.webp"><img class="cardimg" src="../img/tecno-pop-5/main.jpg" alt="Tecno Pop 5" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/tecno-pop-5/main-card.webp"><img class="cardimg" src="../img/tecno-pop-5/main-card.jpg" alt="Tecno Pop 5" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/tecno-pop-5.html">Tecno Pop 5</a></p>
@@ -40,7 +40,7 @@
 <a class="btn alt" href="../compare.html?a=tecno-spark-10">Compare</a></div>
 </div></div><div class="card" data-name="tecno spark go 2020 tecno smartphones" data-brand="Tecno" data-price="24999" data-year="2020">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="../img/tecno-spark-go-2020/main-card.webp"><img class="cardimg" src="../img/tecno-spark-go-2020/main-card.jpg" alt="Tecno Spark Go 2020" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/tecno-spark-go-2020/main.webp"><img class="cardimg" src="../img/tecno-spark-go-2020/main.jpg" alt="Tecno Spark Go 2020" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/tecno-spark-go-2020.html">Tecno Spark Go 2020</a></p>
@@ -50,7 +50,7 @@
 <a class="btn alt" href="../compare.html?a=tecno-spark-go-2020">Compare</a></div>
 </div></div><div class="card" data-name="tecno pop 20 tecno smartphones" data-brand="Tecno" data-price="" data-year="0">
 
-<picture><source type="image/webp" srcset="../img/tecno-pop-20/main-card.webp"><img class="cardimg" src="../img/tecno-pop-20/main-card.jpg" alt="Tecno Pop 20" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/tecno-pop-20/main.webp"><img class="cardimg" src="../img/tecno-pop-20/main.jpg" alt="Tecno Pop 20" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/tecno-pop-20.html">Tecno Pop 20</a></p>
@@ -78,23 +78,23 @@
 <div class="spec">6.52&quot; display · Quad-core 2.0 GHz · 2 / 3 GB RAM · 4000 mAh</div>
 <div class="btnrow"><a class="btn" href="../phones/tecno-spark-4.html">Full Specs</a>
 <a class="btn alt" href="../compare.html?a=tecno-spark-4">Compare</a></div>
-</div></div><div class="card" data-name="tecno pop 5 lte tecno smartphones" data-brand="Tecno" data-price="24999" data-year="2021">
+</div></div><div class="card" data-name="tecno pop 5 lte tecno smartphones" data-brand="Tecno" data-price="25499" data-year="2021">
 <span class="badge disc">Discontinued</span>
 <picture><source type="image/webp" srcset="../img/tecno-pop-5-lte/main.webp"><img class="cardimg" src="../img/tecno-pop-5-lte/main.jpg" alt="Tecno Pop 5 LTE" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/tecno-pop-5-lte.html">Tecno Pop 5 LTE</a></p>
-<div class="price"><span class="prc" data-pkr="24999"><b class="pkrv">Rs 24,999</b> <span class="usdv">$90</span></span><span class="plabel">Estimated price</span></div><div class="spec">6.52&quot; display</div><div class="spec">Unisoc SC9863A</div><div class="spec">2 GB RAM</div><div class="spec">5000 mAh</div>
+<div class="price"><span class="prc" data-pkr="25499"><b class="pkrv">Rs 25,499</b> <span class="usdv">$92</span></span><span class="plabel">Official price · Pakistan</span></div><div class="spec">6.52&quot; display</div><div class="spec">Unisoc SC9863A</div><div class="spec">2 GB RAM</div><div class="spec">5000 mAh</div>
 <div class="spec">6.52&quot; display · Unisoc SC9863A · 2 GB RAM · 5000 mAh</div>
 <div class="btnrow"><a class="btn" href="../phones/tecno-pop-5-lte.html">Full Specs</a>
 <a class="btn alt" href="../compare.html?a=tecno-pop-5-lte">Compare</a></div>
-</div></div><div class="card" data-name="tecno camon 20 tecno smartphones" data-brand="Tecno" data-price="" data-year="2023">
+</div></div><div class="card" data-name="tecno camon 20 tecno smartphones" data-brand="Tecno" data-price="45000" data-year="2023">
 <span class="badge disc">Discontinued</span>
 <picture><source type="image/webp" srcset="../img/tecno-camon-20/main.webp"><img class="cardimg" src="../img/tecno-camon-20/main.jpg" alt="Tecno Camon 20" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/tecno-camon-20.html">Tecno Camon 20</a></p>
-<div class="price"><span class="usdv">Price not verified</span></div><div class="spec">6.67&quot; display</div><div class="spec">Mediatek MT6769Z Helio G85</div><div class="spec">8 GB RAM</div><div class="spec">5000 mAh</div>
+<div class="price"><span class="prc" data-pkr="45000"><b class="pkrv">Rs 45,000</b> <span class="usdv">$163</span></span><span class="plabel">Official price · Pakistan</span></div><div class="spec">6.67&quot; display</div><div class="spec">Mediatek MT6769Z Helio G85</div><div class="spec">8 GB RAM</div><div class="spec">5000 mAh</div>
 <div class="spec">6.67&quot; display · Mediatek MT6769Z Helio G85 · 8 GB RAM · 5000 mAh</div>
 <div class="btnrow"><a class="btn" href="../phones/tecno-camon-20.html">Full Specs</a>
 <a class="btn alt" href="../compare.html?a=tecno-camon-20">Compare</a></div>
@@ -120,7 +120,7 @@
 <a class="btn alt" href="../compare.html?a=tecno-spark-6-go">Compare</a></div>
 </div></div><div class="card" data-name="tecno spark go 2022 tecno smartphones" data-brand="Tecno" data-price="27999" data-year="2021">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="../img/tecno-spark-go-2022/main.webp"><img class="cardimg" src="../img/tecno-spark-go-2022/main.jpg" alt="Tecno Spark Go 2022" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/tecno-spark-go-2022/main-card.webp"><img class="cardimg" src="../img/tecno-spark-go-2022/main-card.jpg" alt="Tecno Spark Go 2022" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/tecno-spark-go-2022.html">Tecno Spark Go 2022</a></p>
@@ -190,7 +190,7 @@
 <a class="btn alt" href="../compare.html?a=tecno-spark-8">Compare</a></div>
 </div></div><div class="card" data-name="tecno spark 8p tecno smartphones" data-brand="Tecno" data-price="30999" data-year="2021">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="../img/tecno-spark-8p/main.webp"><img class="cardimg" src="../img/tecno-spark-8p/main.jpg" alt="Tecno Spark 8p" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/tecno-spark-8p/main-card.webp"><img class="cardimg" src="../img/tecno-spark-8p/main-card.jpg" alt="Tecno Spark 8p" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/tecno-spark-8p.html">Tecno Spark 8p</a></p>
@@ -300,7 +300,7 @@
 <a class="btn alt" href="../compare.html?a=tecno-pouvoir-4">Compare</a></div>
 </div></div><div class="card" data-name="tecno camon 17 pro tecno smartphones" data-brand="Tecno" data-price="86999" data-year="2021">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="../img/tecno-camon-17-pro/main-card.webp"><img class="cardimg" src="../img/tecno-camon-17-pro/main-card.jpg" alt="Tecno Camon 17 Pro" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/tecno-camon-17-pro/main.webp"><img class="cardimg" src="../img/tecno-camon-17-pro/main.jpg" alt="Tecno Camon 17 Pro" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/tecno-camon-17-pro.html">Tecno Camon 17 Pro</a></p>
@@ -570,7 +570,7 @@
 <a class="btn alt" href="../compare.html?a=tecno-spark-3">Compare</a></div>
 </div></div><div class="card" data-name="tecno pouvoir 3 air tecno smartphones" data-brand="Tecno" data-price="" data-year="2019">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="../img/tecno-pouvoir-3-air/main.webp"><img class="cardimg" src="../img/tecno-pouvoir-3-air/main.jpg" alt="Tecno Pouvoir 3 Air" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/tecno-pouvoir-3-air/main-card.webp"><img class="cardimg" src="../img/tecno-pouvoir-3-air/main-card.jpg" alt="Tecno Pouvoir 3 Air" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/tecno-pouvoir-3-air.html">Tecno Pouvoir 3 Air</a></p>
@@ -600,7 +600,7 @@
 <a class="btn alt" href="../compare.html?a=tecno-spark-7p">Compare</a></div>
 </div></div><div class="card" data-name="tecno camon 18 premier tecno smartphones" data-brand="Tecno" data-price="120999" data-year="2021">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="../img/tecno-camon-18-premier/main-card.webp"><img class="cardimg" src="../img/tecno-camon-18-premier/main-card.jpg" alt="Tecno Camon 18 Premier" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/tecno-camon-18-premier/main.webp"><img class="cardimg" src="../img/tecno-camon-18-premier/main.jpg" alt="Tecno Camon 18 Premier" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/tecno-camon-18-premier.html">Tecno Camon 18 Premier</a></p>
@@ -680,7 +680,7 @@
 <a class="btn alt" href="../compare.html?a=tecno-camon-12">Compare</a></div>
 </div></div><div class="card" data-name="tecno pop 3+ tecno smartphones" data-brand="Tecno" data-price="" data-year="2019">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="../img/tecno-pop-3+/main-card.webp"><img class="cardimg" src="../img/tecno-pop-3+/main-card.jpg" alt="Tecno Pop 3+" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/tecno-pop-3+/main.webp"><img class="cardimg" src="../img/tecno-pop-3+/main.jpg" alt="Tecno Pop 3+" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/tecno-pop-3+.html">Tecno Pop 3+</a></p>
@@ -710,7 +710,7 @@
 <a class="btn alt" href="../compare.html?a=tecno-camon-16-premier">Compare</a></div>
 </div></div><div class="card" data-name="tecno pop 5 pro tecno smartphones" data-brand="Tecno" data-price="30999" data-year="2022">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="../img/tecno-pop-5-pro/main-card.webp"><img class="cardimg" src="../img/tecno-pop-5-pro/main-card.jpg" alt="Tecno Pop 5 Pro" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/tecno-pop-5-pro/main.webp"><img class="cardimg" src="../img/tecno-pop-5-pro/main.jpg" alt="Tecno Pop 5 Pro" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/tecno-pop-5-pro.html">Tecno Pop 5 Pro</a></p>
@@ -750,7 +750,7 @@
 <a class="btn alt" href="../compare.html?a=tecno-camon-20-premier-5g">Compare</a></div>
 </div></div><div class="card" data-name="tecno pova neo 3 tecno smartphones" data-brand="Tecno" data-price="" data-year="2023">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="../img/tecno-pova-neo-3/main-card.webp"><img class="cardimg" src="../img/tecno-pova-neo-3/main-card.jpg" alt="Tecno Pova Neo 3" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/tecno-pova-neo-3/main.webp"><img class="cardimg" src="../img/tecno-pova-neo-3/main.jpg" alt="Tecno Pova Neo 3" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/tecno-pova-neo-3.html">Tecno Pova Neo 3</a></p>
@@ -820,7 +820,7 @@
 <a class="btn alt" href="../compare.html?a=tecno-phantom-9">Compare</a></div>
 </div></div><div class="card" data-name="tecno camon 15 premier tecno smartphones" data-brand="Tecno" data-price="" data-year="2020">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="../img/tecno-camon-15-premier/main-card.webp"><img class="cardimg" src="../img/tecno-camon-15-premier/main-card.jpg" alt="Tecno Camon 15 Premier" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/tecno-camon-15-premier/main.webp"><img class="cardimg" src="../img/tecno-camon-15-premier/main.jpg" alt="Tecno Camon 15 Premier" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/tecno-camon-15-premier.html">Tecno Camon 15 Premier</a></p>
@@ -1190,7 +1190,7 @@
 <a class="btn alt" href="../compare.html?a=tecno-i3-pro">Compare</a></div>
 </div></div><div class="card" data-name="tecno phantom 6 tecno smartphones" data-brand="Tecno" data-price="" data-year="2016">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="../img/tecno-phantom-6/main-card.webp"><img class="cardimg" src="../img/tecno-phantom-6/main-card.jpg" alt="Tecno Phantom 6" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/tecno-phantom-6/main.webp"><img class="cardimg" src="../img/tecno-phantom-6/main.jpg" alt="Tecno Phantom 6" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/tecno-phantom-6.html">Tecno Phantom 6</a></p>
@@ -1220,7 +1220,7 @@
 <a class="btn alt" href="../compare.html?a=tecno-phantom-8">Compare</a></div>
 </div></div><div class="card" data-name="tecno spark cm tecno smartphones" data-brand="Tecno" data-price="" data-year="2017">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="../img/tecno-spark-cm/main-card.webp"><img class="cardimg" src="../img/tecno-spark-cm/main-card.jpg" alt="Tecno Spark Cm" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/tecno-spark-cm/main.webp"><img class="cardimg" src="../img/tecno-spark-cm/main.jpg" alt="Tecno Spark Cm" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/tecno-spark-cm.html">Tecno Spark Cm</a></p>
@@ -1310,7 +1310,7 @@
 <a class="btn alt" href="../compare.html?a=tecno-spark-4-air">Compare</a></div>
 </div></div><div class="card" data-name="tecno spark 50 4g tecno smartphones" data-brand="Tecno" data-price="64999" data-year="2026">
 <span class="badge cont">Continued</span>
-<picture><source type="image/webp" srcset="../img/tecno-spark-50-4g/main-card.webp"><img class="cardimg" src="../img/tecno-spark-50-4g/main-card.jpg" alt="Tecno Spark 50 4G" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/tecno-spark-50-4g/main.webp"><img class="cardimg" src="../img/tecno-spark-50-4g/main.jpg" alt="Tecno Spark 50 4G" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/tecno-spark-50-4g.html">Tecno Spark 50 4G</a></p>

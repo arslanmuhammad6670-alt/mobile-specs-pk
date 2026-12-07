@@ -1,4 +1,24 @@
-<div class="card" data-name="htc desire 628 dual sim htc smartphones" data-brand="HTC" data-price="19999" data-year="0">
+<div class="card" data-name="samsung galaxy m05 samsung smartphones" data-brand="Samsung" data-price="19999" data-year="2024">
+<span class="badge cont">Continued</span>
+<picture><source type="image/webp" srcset="img/samsung-galaxy-m05/main.webp"><img class="cardimg" src="img/samsung-galaxy-m05/main.jpg" alt="Samsung Galaxy M05" loading="lazy"></picture>
+<div class="cbody">
+<span class="cat">Smartphones</span>
+<p class="ct"><a href="phones/samsung-galaxy-m05.html">Samsung Galaxy M05</a></p>
+<div class="price"><span class="prc" data-pkr="19999"><b class="pkrv">Rs 19,999</b> <span class="usdv">$72</span></span><span class="plabel">Estimated price</span></div><div class="spec">6.7&quot; display</div><div class="spec">Mediatek Helio G85</div><div class="spec">4 GB RAM</div><div class="spec">5000 mAh</div>
+<div class="spec">6.7&quot; display · Mediatek Helio G85 · 4 GB RAM · 5000 mAh</div>
+<div class="btnrow"><a class="btn" href="phones/samsung-galaxy-m05.html">Full Specs</a>
+<a class="btn alt" href="compare.html?a=samsung-galaxy-m05">Compare</a></div>
+</div></div><div class="card" data-name="lava yuva smart 2 lava smartphones" data-brand="Lava" data-price="19999" data-year="0">
+
+<picture><source type="image/webp" srcset="img/lava-yuva-smart-2/main.webp"><img class="cardimg" src="img/lava-yuva-smart-2/main.jpg" alt="Lava Yuva Smart 2" loading="lazy"></picture>
+<div class="cbody">
+<span class="cat">Smartphones</span>
+<p class="ct"><a href="phones/lava-yuva-smart-2.html">Lava Yuva Smart 2</a></p>
+<div class="price"><span class="prc" data-pkr="19999"><b class="pkrv">Rs 19,999</b> <span class="usdv">$72</span></span><span class="plabel">Estimated price</span></div><div class="spec">Unisoc 98663a</div><div class="spec">3 GB RAM</div><div class="spec">5000 mAh</div>
+<div class="spec">Unisoc 98663a · 3 GB RAM · 5000 mAh</div>
+<div class="btnrow"><a class="btn" href="phones/lava-yuva-smart-2.html">Full Specs</a>
+<a class="btn alt" href="compare.html?a=lava-yuva-smart-2">Compare</a></div>
+</div></div><div class="card" data-name="htc desire 628 dual sim htc smartphones" data-brand="HTC" data-price="19999" data-year="0">
 
 <picture><source type="image/webp" srcset="img/htc-desire-628-dual-sim/main.webp"><img class="cardimg" src="img/htc-desire-628-dual-sim/main.jpg" alt="HTC Desire 628 Dual Sim" loading="lazy"></picture>
 <div class="cbody">
@@ -18,6 +38,16 @@
 <div class="spec">5.5&quot; display · Quad-core · 4 GB RAM · 3000 mAh</div>
 <div class="btnrow"><a class="btn" href="phones/asus-zenfone-4-selfie.html">Full Specs</a>
 <a class="btn alt" href="compare.html?a=asus-zenfone-4-selfie">Compare</a></div>
+</div></div><div class="card" data-name="huawei y6p huawei smartphones" data-brand="Huawei" data-price="20899" data-year="2020">
+<span class="badge disc">Discontinued</span>
+<picture><source type="image/webp" srcset="img/huawei-y6p/main.webp"><img class="cardimg" src="img/huawei-y6p/main.jpg" alt="Huawei Y6p" loading="lazy"></picture>
+<div class="cbody">
+<span class="cat">Smartphones</span>
+<p class="ct"><a href="phones/huawei-y6p.html">Huawei Y6p</a></p>
+<div class="price"><span class="prc" data-pkr="20899"><b class="pkrv">Rs 20,899</b> <span class="usdv">$76</span></span><span class="plabel">Official price · Pakistan</span></div><div class="spec">6.3&quot; display</div><div class="spec">Mediatek MT6762R Helio P22</div><div class="spec">3 / 4 GB RAM</div><div class="spec">5000 mAh</div>
+<div class="spec">6.3&quot; display · Mediatek MT6762R Helio P22 · 3 / 4 GB RAM · 5000 mAh</div>
+<div class="btnrow"><a class="btn" href="phones/huawei-y6p.html">Full Specs</a>
+<a class="btn alt" href="compare.html?a=huawei-y6p">Compare</a></div>
 </div></div><div class="card" data-name="infinix hot 10i infinix smartphones" data-brand="Infinix" data-price="20999" data-year="2021">
 <span class="badge disc">Discontinued</span>
 <picture><source type="image/webp" srcset="img/infinix-hot-10i/main.webp"><img class="cardimg" src="img/infinix-hot-10i/main.jpg" alt="Infinix Hot 10i" loading="lazy"></picture>
@@ -30,7 +60,7 @@
 <a class="btn alt" href="compare.html?a=infinix-hot-10i">Compare</a></div>
 </div></div><div class="card" data-name="samsung galaxy a21 samsung smartphones" data-brand="Samsung" data-price="20999" data-year="2020">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/samsung-galaxy-a21/main-card.webp"><img class="cardimg" src="img/samsung-galaxy-a21/main-card.jpg" alt="Samsung Galaxy A21" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/samsung-galaxy-a21/main.webp"><img class="cardimg" src="img/samsung-galaxy-a21/main.jpg" alt="Samsung Galaxy A21" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/samsung-galaxy-a21.html">Samsung Galaxy A21</a></p>
@@ -48,9 +78,19 @@
 <div class="spec">6.6&quot; display · 2 GB RAM · 5000 mAh</div>
 <div class="btnrow"><a class="btn" href="phones/tecno-pop-7.html">Full Specs</a>
 <a class="btn alt" href="compare.html?a=tecno-pop-7">Compare</a></div>
+</div></div><div class="card" data-name="xiaomi redmi a2+ xiaomi smartphones" data-brand="Xiaomi" data-price="20999" data-year="2023">
+<span class="badge disc">Discontinued</span>
+<picture><source type="image/webp" srcset="img/xiaomi-redmi-a2+/main.webp"><img class="cardimg" src="img/xiaomi-redmi-a2+/main.jpg" alt="Xiaomi Redmi A2+" loading="lazy"></picture>
+<div class="cbody">
+<span class="cat">Smartphones</span>
+<p class="ct"><a href="phones/xiaomi-redmi-a2+.html">Xiaomi Redmi A2+</a></p>
+<div class="price"><span class="prc" data-pkr="20999"><b class="pkrv">Rs 20,999</b> <span class="usdv">$76</span></span><span class="plabel">Official price · Pakistan</span></div><div class="spec">6.52&quot; display</div><div class="spec">Mediatek Helio G36</div><div class="spec">2 / 3 / 4 GB RAM</div><div class="spec">5000 mAh</div>
+<div class="spec">6.52&quot; display · Mediatek Helio G36 · 2 / 3 / 4 GB RAM · 5000 mAh</div>
+<div class="btnrow"><a class="btn" href="phones/xiaomi-redmi-a2+.html">Full Specs</a>
+<a class="btn alt" href="compare.html?a=xiaomi-redmi-a2+">Compare</a></div>
 </div></div><div class="card" data-name="samsung galaxy j2 (2018) samsung smartphones" data-brand="Samsung" data-price="20999" data-year="2018">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/samsung-galaxy-j2-(2018)/main-card.webp"><img class="cardimg" src="img/samsung-galaxy-j2-(2018)/main-card.jpg" alt="Samsung Galaxy J2 (2018)" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/samsung-galaxy-j2-(2018)/main.webp"><img class="cardimg" src="img/samsung-galaxy-j2-(2018)/main.jpg" alt="Samsung Galaxy J2 (2018)" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/samsung-galaxy-j2-(2018).html">Samsung Galaxy J2 (2018)</a></p>
@@ -120,7 +160,7 @@
 <a class="btn alt" href="compare.html?a=infinix-smart-10-plus">Compare</a></div>
 </div></div><div class="card" data-name="oukitel rt10 industry oukitel smartphones" data-brand="Oukitel" data-price="21999" data-year="2025">
 <span class="badge cont">Continued</span>
-<picture><source type="image/webp" srcset="img/oukitel-rt10-industry-5g/main-card.webp"><img class="cardimg" src="img/oukitel-rt10-industry-5g/main-card.jpg" alt="Oukitel RT10 Industry" loading="lazy"></picture>
+<img class="cardimg" src="img/oukitel-rt10-industry-5g/main.jpg" alt="Oukitel RT10 Industry" loading="lazy">
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/oukitel-rt10-industry-5g.html">Oukitel RT10 Industry</a></p>
@@ -180,7 +220,7 @@
 <a class="btn alt" href="compare.html?a=realme-narzo-50i-prime">Compare</a></div>
 </div></div><div class="card" data-name="tecno pop 5 tecno smartphones" data-brand="Tecno" data-price="21999" data-year="2021">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/tecno-pop-5/main.webp"><img class="cardimg" src="img/tecno-pop-5/main.jpg" alt="Tecno Pop 5" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/tecno-pop-5/main-card.webp"><img class="cardimg" src="img/tecno-pop-5/main-card.jpg" alt="Tecno Pop 5" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/tecno-pop-5.html">Tecno Pop 5</a></p>
@@ -198,16 +238,6 @@
 <div class="spec">Unisoc T7250 · 4 GB RAM · 6000 mAh</div>
 <div class="btnrow"><a class="btn" href="phones/infinix-smart-10+.html">Full Specs</a>
 <a class="btn alt" href="compare.html?a=infinix-smart-10+">Compare</a></div>
-</div></div><div class="card" data-name="tecno spark 6 go tecno smartphones" data-brand="Tecno" data-price="15499" data-year="2020">
-<span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/tecno-spark-6-go/main.webp"><img class="cardimg" src="img/tecno-spark-6-go/main.jpg" alt="Tecno Spark 6 Go" loading="lazy"></picture>
-<div class="cbody">
-<span class="cat">Smartphones</span>
-<p class="ct"><a href="phones/tecno-spark-6-go.html">Tecno Spark 6 Go</a></p>
-<div class="price"><span class="prc" data-pkr="15499"><b class="pkrv">Rs 15,499</b> <span class="usdv">$56</span></span><span class="plabel">Official price · Pakistan</span></div><div class="spec">6.52&quot; display</div><div class="spec">Mediatek MT6761D Helio A20</div><div class="spec">2 / 3 / 4 GB RAM</div><div class="spec">5000 mAh</div>
-<div class="spec">6.52&quot; display · Mediatek MT6761D Helio A20 · 2 / 3 / 4 GB RAM · 5000 mAh</div>
-<div class="btnrow"><a class="btn" href="phones/tecno-spark-6-go.html">Full Specs</a>
-<a class="btn alt" href="compare.html?a=tecno-spark-6-go">Compare</a></div>
 </div></div><div class="card" data-name="vivo y21l vivo smartphones" data-brand="Vivo" data-price="21999" data-year="0">
 
 <picture><source type="image/webp" srcset="img/vivo-y21l/main.webp"><img class="cardimg" src="img/vivo-y21l/main.jpg" alt="Vivo Y21l" loading="lazy"></picture>
@@ -220,7 +250,7 @@
 <a class="btn alt" href="compare.html?a=vivo-y21l">Compare</a></div>
 </div></div><div class="card" data-name="vivo y03t vivo smartphones" data-brand="Vivo" data-price="21999" data-year="2024">
 <span class="badge cont">Continued</span>
-<picture><source type="image/webp" srcset="img/vivo-y03t/main.webp"><img class="cardimg" src="img/vivo-y03t/main.jpg" alt="Vivo Y03t" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/vivo-y03t/main-card.webp"><img class="cardimg" src="img/vivo-y03t/main-card.jpg" alt="Vivo Y03t" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/vivo-y03t.html">Vivo Y03t</a></p>
@@ -260,7 +290,7 @@
 <a class="btn alt" href="compare.html?a=htc-explorer">Compare</a></div>
 </div></div><div class="card" data-name="lg x style lg smartphones" data-brand="LG" data-price="21999" data-year="2016">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/lg-x-style/main.webp"><img class="cardimg" src="img/lg-x-style/main.jpg" alt="LG X Style" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/lg-x-style/main-card.webp"><img class="cardimg" src="img/lg-x-style/main-card.jpg" alt="LG X Style" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/lg-x-style.html">LG X Style</a></p>
@@ -380,7 +410,7 @@
 <a class="btn alt" href="compare.html?a=oukitel-c15-pro">Compare</a></div>
 </div></div><div class="card" data-name="vivo y11 5g vivo smartphones" data-brand="Vivo" data-price="21999" data-year="2014">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/vivo-y11-5g/main-card.webp"><img class="cardimg" src="img/vivo-y11-5g/main-card.jpg" alt="Vivo Y11 5G" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/vivo-y11-5g/main.webp"><img class="cardimg" src="img/vivo-y11-5g/main.jpg" alt="Vivo Y11 5G" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/vivo-y11-5g.html">Vivo Y11 5G</a></p>
@@ -420,7 +450,7 @@
 <a class="btn alt" href="compare.html?a=vivo-y93">Compare</a></div>
 </div></div><div class="card" data-name="xiaomi redmi a2 xiaomi smartphones" data-brand="Xiaomi" data-price="22999" data-year="2023">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/xiaomi-redmi-a2/main.webp"><img class="cardimg" src="img/xiaomi-redmi-a2/main.jpg" alt="Xiaomi Redmi A2" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/xiaomi-redmi-a2/main-card.webp"><img class="cardimg" src="img/xiaomi-redmi-a2/main-card.jpg" alt="Xiaomi Redmi A2" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/xiaomi-redmi-a2.html">Xiaomi Redmi A2</a></p>
@@ -438,6 +468,16 @@
 <div class="spec">Mediatek Helio G81 Ultra · 4 GB RAM · 5200 mAh</div>
 <div class="btnrow"><a class="btn" href="phones/motorola-moto-g05.html">Full Specs</a>
 <a class="btn alt" href="compare.html?a=motorola-moto-g05">Compare</a></div>
+</div></div><div class="card" data-name="oppo a31 oppo smartphones" data-brand="Oppo" data-price="22999" data-year="2015">
+<span class="badge disc">Discontinued</span>
+<picture><source type="image/webp" srcset="img/oppo-a31/main.webp"><img class="cardimg" src="img/oppo-a31/main.jpg" alt="Oppo A31" loading="lazy"></picture>
+<div class="cbody">
+<span class="cat">Smartphones</span>
+<p class="ct"><a href="phones/oppo-a31.html">Oppo A31</a></p>
+<div class="price"><span class="prc" data-pkr="22999"><b class="pkrv">Rs 22,999</b> <span class="usdv">$83</span></span><span class="plabel">Official price · Pakistan</span></div><div class="spec">4.5&quot; display</div><div class="spec">Qualcomm MSM8916 Snapdragon 410</div><div class="spec">1 GB RAM</div><div class="spec">2000 mAh</div>
+<div class="spec">4.5&quot; display · Qualcomm MSM8916 Snapdragon 410 · 1 GB RAM · 2000 mAh</div>
+<div class="btnrow"><a class="btn" href="phones/oppo-a31.html">Full Specs</a>
+<a class="btn alt" href="compare.html?a=oppo-a31">Compare</a></div>
 </div></div><div class="card" data-name="motorola moto g 5g motorola smartphones" data-brand="Motorola" data-price="22999" data-year="2020">
 <span class="badge disc">Discontinued</span>
 <picture><source type="image/webp" srcset="img/motorola-moto-g-5g/main.webp"><img class="cardimg" src="img/motorola-moto-g-5g/main.jpg" alt="Motorola Moto G 5G" loading="lazy"></picture>
@@ -500,7 +540,7 @@
 <a class="btn alt" href="compare.html?a=infinix-smart-9-hd">Compare</a></div>
 </div></div><div class="card" data-name="honor x6b honor smartphones" data-brand="Honor" data-price="23999" data-year="2024">
 <span class="badge cont">Continued</span>
-<picture><source type="image/webp" srcset="img/honor-x6b/main-card.webp"><img class="cardimg" src="img/honor-x6b/main-card.jpg" alt="Honor X6b" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/honor-x6b/main.webp"><img class="cardimg" src="img/honor-x6b/main.jpg" alt="Honor X6b" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/honor-x6b.html">Honor X6b</a></p>
@@ -520,7 +560,7 @@
 <a class="btn alt" href="compare.html?a=samsung-galaxy-a20">Compare</a></div>
 </div></div><div class="card" data-name="motorola moto g stylus 5g motorola smartphones" data-brand="Motorola" data-price="23999" data-year="2021">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/motorola-moto-g-stylus-5g/main-card.webp"><img class="cardimg" src="img/motorola-moto-g-stylus-5g/main-card.jpg" alt="Motorola Moto G Stylus 5G" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/motorola-moto-g-stylus-5g/main.webp"><img class="cardimg" src="img/motorola-moto-g-stylus-5g/main.jpg" alt="Motorola Moto G Stylus 5G" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/motorola-moto-g-stylus-5g.html">Motorola Moto G Stylus 5G</a></p>
@@ -538,16 +578,6 @@
 <div class="spec">6.51&quot; display · Mediatek MT6765 Helio P35 · 2 / 3 GB RAM · 5000 mAh</div>
 <div class="btnrow"><a class="btn" href="phones/vivo-y01.html">Full Specs</a>
 <a class="btn alt" href="compare.html?a=vivo-y01">Compare</a></div>
-</div></div><div class="card" data-name="realme c25s realme smartphones" data-brand="Realme" data-price="44999" data-year="2021">
-<span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/realme-c25s/main-card.webp"><img class="cardimg" src="img/realme-c25s/main-card.jpg" alt="Realme C25s" loading="lazy"></picture>
-<div class="cbody">
-<span class="cat">Smartphones</span>
-<p class="ct"><a href="phones/realme-c25s.html">Realme C25s</a></p>
-<div class="price"><span class="prc" data-pkr="44999"><b class="pkrv">Rs 44,999</b> <span class="usdv">$163</span></span><span class="plabel">Official price · Pakistan</span></div><div class="spec">6.5&quot; display</div><div class="spec">Mediatek MT6769Z Helio G85</div><div class="spec">4 GB RAM</div><div class="spec">6000 mAh</div>
-<div class="spec">6.5&quot; display · Mediatek MT6769Z Helio G85 · 4 GB RAM · 6000 mAh</div>
-<div class="btnrow"><a class="btn" href="phones/realme-c25s.html">Full Specs</a>
-<a class="btn alt" href="compare.html?a=realme-c25s">Compare</a></div>
 </div></div><div class="card" data-name="samsung galaxy m04 samsung smartphones" data-brand="Samsung" data-price="23999" data-year="2022">
 <span class="badge disc">Discontinued</span>
 <picture><source type="image/webp" srcset="img/samsung-galaxy-m04/main.webp"><img class="cardimg" src="img/samsung-galaxy-m04/main.jpg" alt="Samsung Galaxy M04" loading="lazy"></picture>
@@ -680,7 +710,7 @@
 <a class="btn alt" href="compare.html?a=nokia-5230">Compare</a></div>
 </div></div><div class="card" data-name="vivo y02t vivo smartphones" data-brand="Vivo" data-price="24999" data-year="2023">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/vivo-y02t/main-card.webp"><img class="cardimg" src="img/vivo-y02t/main-card.jpg" alt="Vivo Y02t" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/vivo-y02t/main.webp"><img class="cardimg" src="img/vivo-y02t/main.jpg" alt="Vivo Y02t" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/vivo-y02t.html">Vivo Y02t</a></p>
@@ -690,7 +720,7 @@
 <a class="btn alt" href="compare.html?a=vivo-y02t">Compare</a></div>
 </div></div><div class="card" data-name="realme 5i realme smartphones" data-brand="Realme" data-price="24999" data-year="2020">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/realme-5i/main-card.webp"><img class="cardimg" src="img/realme-5i/main-card.jpg" alt="Realme 5i" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/realme-5i/main.webp"><img class="cardimg" src="img/realme-5i/main.jpg" alt="Realme 5i" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/realme-5i.html">Realme 5i</a></p>
@@ -710,7 +740,7 @@
 <a class="btn alt" href="compare.html?a=huawei-y3ii">Compare</a></div>
 </div></div><div class="card" data-name="samsung galaxy m02 samsung smartphones" data-brand="Samsung" data-price="24999" data-year="2021">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/samsung-galaxy-m02/main-card.webp"><img class="cardimg" src="img/samsung-galaxy-m02/main-card.jpg" alt="Samsung Galaxy M02" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/samsung-galaxy-m02/main.webp"><img class="cardimg" src="img/samsung-galaxy-m02/main.jpg" alt="Samsung Galaxy M02" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/samsung-galaxy-m02.html">Samsung Galaxy M02</a></p>
@@ -718,7 +748,7 @@
 <div class="spec">6.5&quot; display · Mediatek MT6739W · 2 / 3 GB RAM · 5000 mAh</div>
 <div class="btnrow"><a class="btn" href="phones/samsung-galaxy-m02.html">Full Specs</a>
 <a class="btn alt" href="compare.html?a=samsung-galaxy-m02">Compare</a></div>
-</div></div><div class="card" data-name="itel a100c itel smartphones" data-brand="Itel" data-price="24999" data-year="2025">
+</div></div><div class="card" data-name="itel a100c itel smartphones" data-brand="itel" data-price="24999" data-year="2025">
 <span class="badge cont">Continued</span>
 <picture><source type="image/webp" srcset="img/itel-a100c/main.webp"><img class="cardimg" src="img/itel-a100c/main.jpg" alt="Itel A100c" loading="lazy"></picture>
 <div class="cbody">
@@ -730,7 +760,7 @@
 <a class="btn alt" href="compare.html?a=itel-a100c">Compare</a></div>
 </div></div><div class="card" data-name="tecno spark go 2020 tecno smartphones" data-brand="Tecno" data-price="24999" data-year="2020">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/tecno-spark-go-2020/main-card.webp"><img class="cardimg" src="img/tecno-spark-go-2020/main-card.jpg" alt="Tecno Spark Go 2020" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/tecno-spark-go-2020/main.webp"><img class="cardimg" src="img/tecno-spark-go-2020/main.jpg" alt="Tecno Spark Go 2020" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/tecno-spark-go-2020.html">Tecno Spark Go 2020</a></p>
@@ -748,19 +778,9 @@
 <div class="spec">6.56&quot; display · Mediatek Helio G85 · 4 GB RAM · 5000 mAh</div>
 <div class="btnrow"><a class="btn" href="phones/vivo-y03.html">Full Specs</a>
 <a class="btn alt" href="compare.html?a=vivo-y03">Compare</a></div>
-</div></div><div class="card" data-name="tecno pop 5 lte tecno smartphones" data-brand="Tecno" data-price="25499" data-year="2021">
-<span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/tecno-pop-5-lte/main.webp"><img class="cardimg" src="img/tecno-pop-5-lte/main.jpg" alt="Tecno Pop 5 LTE" loading="lazy"></picture>
-<div class="cbody">
-<span class="cat">Smartphones</span>
-<p class="ct"><a href="phones/tecno-pop-5-lte.html">Tecno Pop 5 LTE</a></p>
-<div class="price"><span class="prc" data-pkr="25499"><b class="pkrv">Rs 25,499</b> <span class="usdv">$92</span></span><span class="plabel">Official price · Pakistan</span></div><div class="spec">6.52&quot; display</div><div class="spec">Unisoc SC9863A</div><div class="spec">2 GB RAM</div><div class="spec">5000 mAh</div>
-<div class="spec">6.52&quot; display · Unisoc SC9863A · 2 GB RAM · 5000 mAh</div>
-<div class="btnrow"><a class="btn" href="phones/tecno-pop-5-lte.html">Full Specs</a>
-<a class="btn alt" href="compare.html?a=tecno-pop-5-lte">Compare</a></div>
 </div></div><div class="card" data-name="motorola moto e5 play motorola smartphones" data-brand="Motorola" data-price="24999" data-year="2018">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/motorola-moto-e5-play/main.webp"><img class="cardimg" src="img/motorola-moto-e5-play/main.jpg" alt="Motorola Moto E5 Play" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/motorola-moto-e5-play/main-card.webp"><img class="cardimg" src="img/motorola-moto-e5-play/main-card.jpg" alt="Motorola Moto E5 Play" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/motorola-moto-e5-play.html">Motorola Moto E5 Play</a></p>
@@ -778,6 +798,16 @@
 <div class="spec">6.43&quot; display · Mediatek MT6765G Helio G35 · 3 / 4 GB RAM · 5000 mAh</div>
 <div class="btnrow"><a class="btn" href="phones/xiaomi-poco-c3.html">Full Specs</a>
 <a class="btn alt" href="compare.html?a=xiaomi-poco-c3">Compare</a></div>
+</div></div><div class="card" data-name="tecno camon 17 tecno smartphones" data-brand="Tecno" data-price="24999" data-year="2021">
+<span class="badge disc">Discontinued</span>
+<picture><source type="image/webp" srcset="img/tecno-camon-17/main.webp"><img class="cardimg" src="img/tecno-camon-17/main.jpg" alt="Tecno Camon 17" loading="lazy"></picture>
+<div class="cbody">
+<span class="cat">Smartphones</span>
+<p class="ct"><a href="phones/tecno-camon-17.html">Tecno Camon 17</a></p>
+<div class="price"><span class="prc" data-pkr="24999"><b class="pkrv">Rs 24,999</b> <span class="usdv">$90</span></span><span class="plabel">Official price · Pakistan</span></div><div class="spec">6.6&quot; display</div><div class="spec">Mediatek MT6769Z Helio G85</div><div class="spec">4 / 6 GB RAM</div><div class="spec">5000 mAh</div>
+<div class="spec">6.6&quot; display · Mediatek MT6769Z Helio G85 · 4 / 6 GB RAM · 5000 mAh</div>
+<div class="btnrow"><a class="btn" href="phones/tecno-camon-17.html">Full Specs</a>
+<a class="btn alt" href="compare.html?a=tecno-camon-17">Compare</a></div>
 </div></div><div class="card" data-name="tecno pop 6 pro tecno smartphones" data-brand="Tecno" data-price="24999" data-year="2022">
 <span class="badge disc">Discontinued</span>
 <picture><source type="image/webp" srcset="img/tecno-pop-6-pro/main.webp"><img class="cardimg" src="img/tecno-pop-6-pro/main.jpg" alt="Tecno Pop 6 Pro" loading="lazy"></picture>
@@ -800,7 +830,7 @@
 <a class="btn alt" href="compare.html?a=samsung-galaxy-f13">Compare</a></div>
 </div></div><div class="card" data-name="honor nic-an00 honor smartphones" data-brand="Honor" data-price="24999" data-year="2025">
 <span class="badge cont">Continued</span>
-<picture><source type="image/webp" srcset="img/honor-nic-an00/main-card.webp"><img class="cardimg" src="img/honor-nic-an00/main-card.jpg" alt="Honor NIC-AN00" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/honor-nic-an00/main.webp"><img class="cardimg" src="img/honor-nic-an00/main.jpg" alt="Honor NIC-AN00" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/honor-nic-an00.html">Honor NIC-AN00</a></p>
@@ -810,7 +840,7 @@
 <a class="btn alt" href="compare.html?a=honor-nic-an00">Compare</a></div>
 </div></div><div class="card" data-name="zte blade a35e zte smartphones" data-brand="ZTE" data-price="24999" data-year="0">
 
-<picture><source type="image/webp" srcset="img/zte-blade-a35e/main-card.webp"><img class="cardimg" src="img/zte-blade-a35e/main-card.jpg" alt="ZTE Blade A35e" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/zte-blade-a35e/main.webp"><img class="cardimg" src="img/zte-blade-a35e/main.jpg" alt="ZTE Blade A35e" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/zte-blade-a35e.html">ZTE Blade A35e</a></p>
@@ -980,7 +1010,7 @@
 <a class="btn alt" href="compare.html?a=microsoft-lumia-535">Compare</a></div>
 </div></div><div class="card" data-name="htc pure htc smartphones" data-brand="HTC" data-price="24999" data-year="2009">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/htc-pure/main.webp"><img class="cardimg" src="img/htc-pure/main.jpg" alt="HTC Pure" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/htc-pure/main-card.webp"><img class="cardimg" src="img/htc-pure/main-card.jpg" alt="HTC Pure" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/htc-pure.html">HTC Pure</a></p>
@@ -1010,7 +1040,7 @@
 <a class="btn alt" href="compare.html?a=vivo-y04s">Compare</a></div>
 </div></div><div class="card" data-name="htc wildfire e6 star htc smartphones" data-brand="HTC" data-price="24999" data-year="0">
 
-<picture><source type="image/webp" srcset="img/htc-wildfire-e6-star/main-card.webp"><img class="cardimg" src="img/htc-wildfire-e6-star/main-card.jpg" alt="HTC Wildfire E6 Star" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/htc-wildfire-e6-star/main.webp"><img class="cardimg" src="img/htc-wildfire-e6-star/main.jpg" alt="HTC Wildfire E6 Star" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/htc-wildfire-e6-star.html">HTC Wildfire E6 Star</a></p>
@@ -1040,7 +1070,7 @@
 <a class="btn alt" href="compare.html?a=blackview-a60-pro">Compare</a></div>
 </div></div><div class="card" data-name="htc wildfire e5+ htc smartphones" data-brand="HTC" data-price="24999" data-year="2025">
 <span class="badge cont">Continued</span>
-<picture><source type="image/webp" srcset="img/htc-wildfire-e5+/main-card.webp"><img class="cardimg" src="img/htc-wildfire-e5+/main-card.jpg" alt="HTC Wildfire E5+" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/htc-wildfire-e5+/main.webp"><img class="cardimg" src="img/htc-wildfire-e5+/main.jpg" alt="HTC Wildfire E5+" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/htc-wildfire-e5+.html">HTC Wildfire E5+</a></p>
@@ -1048,9 +1078,19 @@
 <div class="spec">Unisoc T606 · 6 GB RAM · 5000 mAh</div>
 <div class="btnrow"><a class="btn" href="phones/htc-wildfire-e5+.html">Full Specs</a>
 <a class="btn alt" href="compare.html?a=htc-wildfire-e5+">Compare</a></div>
+</div></div><div class="card" data-name="tecno pop 5 lte tecno smartphones" data-brand="Tecno" data-price="25499" data-year="2021">
+<span class="badge disc">Discontinued</span>
+<picture><source type="image/webp" srcset="img/tecno-pop-5-lte/main.webp"><img class="cardimg" src="img/tecno-pop-5-lte/main.jpg" alt="Tecno Pop 5 LTE" loading="lazy"></picture>
+<div class="cbody">
+<span class="cat">Smartphones</span>
+<p class="ct"><a href="phones/tecno-pop-5-lte.html">Tecno Pop 5 LTE</a></p>
+<div class="price"><span class="prc" data-pkr="25499"><b class="pkrv">Rs 25,499</b> <span class="usdv">$92</span></span><span class="plabel">Official price · Pakistan</span></div><div class="spec">6.52&quot; display</div><div class="spec">Unisoc SC9863A</div><div class="spec">2 GB RAM</div><div class="spec">5000 mAh</div>
+<div class="spec">6.52&quot; display · Unisoc SC9863A · 2 GB RAM · 5000 mAh</div>
+<div class="btnrow"><a class="btn" href="phones/tecno-pop-5-lte.html">Full Specs</a>
+<a class="btn alt" href="compare.html?a=tecno-pop-5-lte">Compare</a></div>
 </div></div><div class="card" data-name="infinix smart 7 (india) infinix smartphones" data-brand="Infinix" data-price="25999" data-year="2023">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/infinix-smart-7-(india)/main-card.webp"><img class="cardimg" src="img/infinix-smart-7-(india)/main-card.jpg" alt="Infinix Smart 7 (India)" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/infinix-smart-7-(india)/main.webp"><img class="cardimg" src="img/infinix-smart-7-(india)/main.jpg" alt="Infinix Smart 7 (India)" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/infinix-smart-7-(india).html">Infinix Smart 7 (India)</a></p>
@@ -1070,7 +1110,7 @@
 <a class="btn alt" href="compare.html?a=infinix-smart-7">Compare</a></div>
 </div></div><div class="card" data-name="infinix smart 5 (india) infinix smartphones" data-brand="Infinix" data-price="25999" data-year="2021">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/infinix-smart-5-(india)/main-card.webp"><img class="cardimg" src="img/infinix-smart-5-(india)/main-card.jpg" alt="Infinix Smart 5 (India)" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/infinix-smart-5-(india)/main.webp"><img class="cardimg" src="img/infinix-smart-5-(india)/main.jpg" alt="Infinix Smart 5 (India)" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/infinix-smart-5-(india).html">Infinix Smart 5 (India)</a></p>
@@ -1278,6 +1318,16 @@
 <div class="spec">6.5&quot; display · Unisoc T606 · 2 / 3 GB RAM · 4000 mAh</div>
 <div class="btnrow"><a class="btn" href="phones/motorola-moto-e20.html">Full Specs</a>
 <a class="btn alt" href="compare.html?a=motorola-moto-e20">Compare</a></div>
+</div></div><div class="card" data-name="vivo y20 2021 vivo smartphones" data-brand="Vivo" data-price="26999" data-year="2020">
+<span class="badge disc">Discontinued</span>
+<picture><source type="image/webp" srcset="img/vivo-y20-2021/main.webp"><img class="cardimg" src="img/vivo-y20-2021/main.jpg" alt="Vivo Y20 2021" loading="lazy"></picture>
+<div class="cbody">
+<span class="cat">Smartphones</span>
+<p class="ct"><a href="phones/vivo-y20-2021.html">Vivo Y20 2021</a></p>
+<div class="price"><span class="prc" data-pkr="26999"><b class="pkrv">Rs 26,999</b> <span class="usdv">$98</span></span><span class="plabel">Official price · Pakistan</span></div><div class="spec">6.51&quot; display</div><div class="spec">Mediatek MT6765 Helio P35</div><div class="spec">4 / 6 GB RAM</div><div class="spec">5000 mAh</div>
+<div class="spec">6.51&quot; display · Mediatek MT6765 Helio P35 · 4 / 6 GB RAM · 5000 mAh</div>
+<div class="btnrow"><a class="btn" href="phones/vivo-y20-2021.html">Full Specs</a>
+<a class="btn alt" href="compare.html?a=vivo-y20-2021">Compare</a></div>
 </div></div><div class="card" data-name="xiaomi poco m6 xiaomi smartphones" data-brand="Xiaomi" data-price="26999" data-year="2023">
 <span class="badge disc">Discontinued</span>
 <picture><source type="image/webp" srcset="img/xiaomi-poco-m6/main.webp"><img class="cardimg" src="img/xiaomi-poco-m6/main.jpg" alt="Xiaomi Poco M6" loading="lazy"></picture>
@@ -1360,7 +1410,7 @@
 <a class="btn alt" href="compare.html?a=blackview-bv5800">Compare</a></div>
 </div></div><div class="card" data-name="oukitel u18 oukitel smartphones" data-brand="Oukitel" data-price="26999" data-year="0">
 
-<picture><source type="image/webp" srcset="img/oukitel-u18/main.webp"><img class="cardimg" src="img/oukitel-u18/main.jpg" alt="Oukitel U18" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/oukitel-u18/main-card.webp"><img class="cardimg" src="img/oukitel-u18/main-card.jpg" alt="Oukitel U18" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/oukitel-u18.html">Oukitel U18</a></p>
@@ -1400,7 +1450,7 @@
 <a class="btn alt" href="compare.html?a=infinix-note-10">Compare</a></div>
 </div></div><div class="card" data-name="oppo a3x oppo smartphones" data-brand="Oppo" data-price="27999" data-year="2024">
 <span class="badge cont">Continued</span>
-<picture><source type="image/webp" srcset="img/oppo-a3x/main.webp"><img class="cardimg" src="img/oppo-a3x/main.jpg" alt="Oppo A3x" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/oppo-a3x/main-card.webp"><img class="cardimg" src="img/oppo-a3x/main-card.jpg" alt="Oppo A3x" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/oppo-a3x.html">Oppo A3x</a></p>
@@ -1498,16 +1548,6 @@
 <div class="spec">4.7&quot; display · Qualcomm MSM8228 Snapdragon 400 · 1 GB RAM · 2000 mAh</div>
 <div class="btnrow"><a class="btn" href="phones/xiaomi-redmi-1s.html">Full Specs</a>
 <a class="btn alt" href="compare.html?a=xiaomi-redmi-1s">Compare</a></div>
-</div></div><div class="card" data-name="realme narzo 50i realme smartphones" data-brand="Realme" data-price="28999" data-year="2021">
-<span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/realme-narzo-50i/main.webp"><img class="cardimg" src="img/realme-narzo-50i/main.jpg" alt="Realme Narzo 50i" loading="lazy"></picture>
-<div class="cbody">
-<span class="cat">Smartphones</span>
-<p class="ct"><a href="phones/realme-narzo-50i.html">Realme Narzo 50i</a></p>
-<div class="price"><span class="prc" data-pkr="28999"><b class="pkrv">Rs 28,999</b> <span class="usdv">$105</span></span><span class="plabel">Official price · Pakistan</span></div><div class="spec">6.5&quot; display</div><div class="spec">Octa-core 1.6 GHz</div><div class="spec">2 / 4 GB RAM</div><div class="spec">5000 mAh</div>
-<div class="spec">6.5&quot; display · Octa-core 1.6 GHz · 2 / 4 GB RAM · 5000 mAh</div>
-<div class="btnrow"><a class="btn" href="phones/realme-narzo-50i.html">Full Specs</a>
-<a class="btn alt" href="compare.html?a=realme-narzo-50i">Compare</a></div>
 </div></div><div class="card" data-name="motorola moto g8 play motorola smartphones" data-brand="Motorola" data-price="27999" data-year="2019">
 <span class="badge disc">Discontinued</span>
 <picture><source type="image/webp" srcset="img/motorola-moto-g8-play/main.webp"><img class="cardimg" src="img/motorola-moto-g8-play/main.jpg" alt="Motorola Moto G8 Play" loading="lazy"></picture>
@@ -1530,7 +1570,7 @@
 <a class="btn alt" href="compare.html?a=tecno-spark-6-air">Compare</a></div>
 </div></div><div class="card" data-name="tecno spark go 2022 tecno smartphones" data-brand="Tecno" data-price="27999" data-year="2021">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/tecno-spark-go-2022/main.webp"><img class="cardimg" src="img/tecno-spark-go-2022/main.jpg" alt="Tecno Spark Go 2022" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/tecno-spark-go-2022/main-card.webp"><img class="cardimg" src="img/tecno-spark-go-2022/main-card.jpg" alt="Tecno Spark Go 2022" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/tecno-spark-go-2022.html">Tecno Spark Go 2022</a></p>
@@ -1590,7 +1630,7 @@
 <a class="btn alt" href="compare.html?a=nokia-e72">Compare</a></div>
 </div></div><div class="card" data-name="nokia e5 nokia smartphones" data-brand="Nokia" data-price="27999" data-year="2010">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/nokia-e5/main-card.webp"><img class="cardimg" src="img/nokia-e5/main-card.jpg" alt="Nokia E5" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/nokia-e5/main.webp"><img class="cardimg" src="img/nokia-e5/main.jpg" alt="Nokia E5" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/nokia-e5.html">Nokia E5</a></p>
@@ -1780,7 +1820,7 @@
 <a class="btn alt" href="compare.html?a=sony-xperia-tipo-dual">Compare</a></div>
 </div></div><div class="card" data-name="nokia 6790 surge nokia smartphones" data-brand="Nokia" data-price="27999" data-year="2009">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/nokia-6790-surge/main.webp"><img class="cardimg" src="img/nokia-6790-surge/main.jpg" alt="Nokia 6790 Surge" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/nokia-6790-surge/main-card.webp"><img class="cardimg" src="img/nokia-6790-surge/main-card.jpg" alt="Nokia 6790 Surge" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/nokia-6790-surge.html">Nokia 6790 Surge</a></p>
@@ -1800,7 +1840,7 @@
 <a class="btn alt" href="compare.html?a=samsung-galaxy-f05">Compare</a></div>
 </div></div><div class="card" data-name="honor 9s honor smartphones" data-brand="Honor" data-price="27999" data-year="2020">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/honor-9s/main-card.webp"><img class="cardimg" src="img/honor-9s/main-card.jpg" alt="Honor 9s" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/honor-9s/main.webp"><img class="cardimg" src="img/honor-9s/main.jpg" alt="Honor 9s" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/honor-9s.html">Honor 9s</a></p>
@@ -2028,6 +2068,16 @@
 <div class="spec">6.5&quot; display · Qualcomm SM4250 Snapdragon 460 · 4 / 6 GB RAM · 5000 mAh</div>
 <div class="btnrow"><a class="btn" href="phones/realme-c17.html">Full Specs</a>
 <a class="btn alt" href="compare.html?a=realme-c17">Compare</a></div>
+</div></div><div class="card" data-name="realme narzo 50i realme smartphones" data-brand="Realme" data-price="28999" data-year="2021">
+<span class="badge disc">Discontinued</span>
+<picture><source type="image/webp" srcset="img/realme-narzo-50i/main.webp"><img class="cardimg" src="img/realme-narzo-50i/main.jpg" alt="Realme Narzo 50i" loading="lazy"></picture>
+<div class="cbody">
+<span class="cat">Smartphones</span>
+<p class="ct"><a href="phones/realme-narzo-50i.html">Realme Narzo 50i</a></p>
+<div class="price"><span class="prc" data-pkr="28999"><b class="pkrv">Rs 28,999</b> <span class="usdv">$105</span></span><span class="plabel">Official price · Pakistan</span></div><div class="spec">6.5&quot; display</div><div class="spec">Octa-core 1.6 GHz</div><div class="spec">2 / 4 GB RAM</div><div class="spec">5000 mAh</div>
+<div class="spec">6.5&quot; display · Octa-core 1.6 GHz · 2 / 4 GB RAM · 5000 mAh</div>
+<div class="btnrow"><a class="btn" href="phones/realme-narzo-50i.html">Full Specs</a>
+<a class="btn alt" href="compare.html?a=realme-narzo-50i">Compare</a></div>
 </div></div><div class="card" data-name="motorola moto g04s motorola smartphones" data-brand="Motorola" data-price="28999" data-year="2024">
 <span class="badge cont">Continued</span>
 <picture><source type="image/webp" srcset="img/motorola-moto-g04s/main.webp"><img class="cardimg" src="img/motorola-moto-g04s/main.jpg" alt="Motorola Moto G04s" loading="lazy"></picture>
@@ -2038,16 +2088,6 @@
 <div class="spec">6.56&quot; display · Unisoc T606 · 4 / 8 GB RAM · 5000 mAh</div>
 <div class="btnrow"><a class="btn" href="phones/motorola-moto-g04s.html">Full Specs</a>
 <a class="btn alt" href="compare.html?a=motorola-moto-g04s">Compare</a></div>
-</div></div><div class="card" data-name="xiaomi redmi a2+ xiaomi smartphones" data-brand="Xiaomi" data-price="20999" data-year="2023">
-<span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/xiaomi-redmi-a2+/main.webp"><img class="cardimg" src="img/xiaomi-redmi-a2+/main.jpg" alt="Xiaomi Redmi A2+" loading="lazy"></picture>
-<div class="cbody">
-<span class="cat">Smartphones</span>
-<p class="ct"><a href="phones/xiaomi-redmi-a2+.html">Xiaomi Redmi A2+</a></p>
-<div class="price"><span class="prc" data-pkr="20999"><b class="pkrv">Rs 20,999</b> <span class="usdv">$76</span></span><span class="plabel">Official price · Pakistan</span></div><div class="spec">6.52&quot; display</div><div class="spec">Mediatek Helio G36</div><div class="spec">2 / 3 / 4 GB RAM</div><div class="spec">5000 mAh</div>
-<div class="spec">6.52&quot; display · Mediatek Helio G36 · 2 / 3 / 4 GB RAM · 5000 mAh</div>
-<div class="btnrow"><a class="btn" href="phones/xiaomi-redmi-a2+.html">Full Specs</a>
-<a class="btn alt" href="compare.html?a=xiaomi-redmi-a2+">Compare</a></div>
 </div></div><div class="card" data-name="samsung galaxy f06 5g samsung smartphones" data-brand="Samsung" data-price="28999" data-year="2025">
 <span class="badge cont">Continued</span>
 <picture><source type="image/webp" srcset="img/samsung-galaxy-f06-5g/main.webp"><img class="cardimg" src="img/samsung-galaxy-f06-5g/main.jpg" alt="Samsung Galaxy F06 5G" loading="lazy"></picture>
@@ -2058,9 +2098,19 @@
 <div class="spec">Mediatek Dimensity 6300 · 4 GB RAM · 5000 mAh</div>
 <div class="btnrow"><a class="btn" href="phones/samsung-galaxy-f06-5g.html">Full Specs</a>
 <a class="btn alt" href="compare.html?a=samsung-galaxy-f06-5g">Compare</a></div>
+</div></div><div class="card" data-name="huawei y7p huawei smartphones" data-brand="Huawei" data-price="29000" data-year="2020">
+<span class="badge disc">Discontinued</span>
+<picture><source type="image/webp" srcset="img/huawei-y7p/main.webp"><img class="cardimg" src="img/huawei-y7p/main.jpg" alt="Huawei Y7p" loading="lazy"></picture>
+<div class="cbody">
+<span class="cat">Smartphones</span>
+<p class="ct"><a href="phones/huawei-y7p.html">Huawei Y7p</a></p>
+<div class="price"><span class="prc" data-pkr="29000"><b class="pkrv">Rs 29,000</b> <span class="usdv">$105</span></span><span class="plabel">Official price · Pakistan</span></div><div class="spec">6.39&quot; display</div><div class="spec">Kirin 710F</div><div class="spec">4 GB RAM</div><div class="spec">4000 mAh</div>
+<div class="spec">6.39&quot; display · Kirin 710F · 4 GB RAM · 4000 mAh</div>
+<div class="btnrow"><a class="btn" href="phones/huawei-y7p.html">Full Specs</a>
+<a class="btn alt" href="compare.html?a=huawei-y7p">Compare</a></div>
 </div></div><div class="card" data-name="tecno pop 9 tecno smartphones" data-brand="Tecno" data-price="29999" data-year="2024">
 <span class="badge cont">Continued</span>
-<picture><source type="image/webp" srcset="img/tecno-pop-9/main.webp"><img class="cardimg" src="img/tecno-pop-9/main.jpg" alt="Tecno Pop 9" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/tecno-pop-9/main-card.webp"><img class="cardimg" src="img/tecno-pop-9/main-card.jpg" alt="Tecno Pop 9" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/tecno-pop-9.html">Tecno Pop 9</a></p>
@@ -2220,7 +2270,7 @@
 <a class="btn alt" href="compare.html?a=apple-iphone-6">Compare</a></div>
 </div></div><div class="card" data-name="samsung galaxy a32 5g samsung smartphones" data-brand="Samsung" data-price="30999" data-year="2021">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/samsung-galaxy-a32-5g/main-card.webp"><img class="cardimg" src="img/samsung-galaxy-a32-5g/main-card.jpg" alt="Samsung Galaxy A32 5G" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/samsung-galaxy-a32-5g/main.webp"><img class="cardimg" src="img/samsung-galaxy-a32-5g/main.jpg" alt="Samsung Galaxy A32 5G" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/samsung-galaxy-a32-5g.html">Samsung Galaxy A32 5G</a></p>
@@ -2370,7 +2420,7 @@
 <a class="btn alt" href="compare.html?a=nokia-lumia-530">Compare</a></div>
 </div></div><div class="card" data-name="tecno spark 8p tecno smartphones" data-brand="Tecno" data-price="30999" data-year="2021">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/tecno-spark-8p/main.webp"><img class="cardimg" src="img/tecno-spark-8p/main.jpg" alt="Tecno Spark 8p" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/tecno-spark-8p/main-card.webp"><img class="cardimg" src="img/tecno-spark-8p/main-card.jpg" alt="Tecno Spark 8p" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/tecno-spark-8p.html">Tecno Spark 8p</a></p>
@@ -2440,7 +2490,7 @@
 <a class="btn alt" href="compare.html?a=nokia-5530-xpressmusic">Compare</a></div>
 </div></div><div class="card" data-name="nokia 2.1 nokia smartphones" data-brand="Nokia" data-price="30999" data-year="2018">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/nokia-2.1/main-card.webp"><img class="cardimg" src="img/nokia-2.1/main-card.jpg" alt="Nokia 2.1" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/nokia-2.1/main.webp"><img class="cardimg" src="img/nokia-2.1/main.jpg" alt="Nokia 2.1" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/nokia-2.1.html">Nokia 2.1</a></p>
@@ -2460,7 +2510,7 @@
 <a class="btn alt" href="compare.html?a=tecno-spark-7t">Compare</a></div>
 </div></div><div class="card" data-name="alcatel u5 alcatel smartphones" data-brand="Alcatel" data-price="30999" data-year="2017">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/alcatel-u5/main-card.webp"><img class="cardimg" src="img/alcatel-u5/main-card.jpg" alt="Alcatel U5" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/alcatel-u5/main.webp"><img class="cardimg" src="img/alcatel-u5/main.jpg" alt="Alcatel U5" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/alcatel-u5.html">Alcatel U5</a></p>
@@ -2550,7 +2600,7 @@
 <a class="btn alt" href="compare.html?a=samsung-galaxy-m13-5g">Compare</a></div>
 </div></div><div class="card" data-name="tecno pop 5 pro tecno smartphones" data-brand="Tecno" data-price="30999" data-year="2022">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/tecno-pop-5-pro/main-card.webp"><img class="cardimg" src="img/tecno-pop-5-pro/main-card.jpg" alt="Tecno Pop 5 Pro" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/tecno-pop-5-pro/main.webp"><img class="cardimg" src="img/tecno-pop-5-pro/main.jpg" alt="Tecno Pop 5 Pro" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/tecno-pop-5-pro.html">Tecno Pop 5 Pro</a></p>
@@ -2600,7 +2650,7 @@
 <a class="btn alt" href="compare.html?a=oppo-joy+">Compare</a></div>
 </div></div><div class="card" data-name="realme c51s realme smartphones" data-brand="Realme" data-price="30999" data-year="2024">
 <span class="badge cont">Continued</span>
-<picture><source type="image/webp" srcset="img/realme-c51s/main-card.webp"><img class="cardimg" src="img/realme-c51s/main-card.jpg" alt="Realme C51s" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/realme-c51s/main.webp"><img class="cardimg" src="img/realme-c51s/main.jpg" alt="Realme C51s" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/realme-c51s.html">Realme C51s</a></p>
@@ -2770,7 +2820,7 @@
 <a class="btn alt" href="compare.html?a=doogee-x97">Compare</a></div>
 </div></div><div class="card" data-name="doogee x98 doogee smartphones" data-brand="Doogee" data-price="30999" data-year="2022">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/doogee-x98/main.webp"><img class="cardimg" src="img/doogee-x98/main.jpg" alt="Doogee X98" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/doogee-x98/main-card.webp"><img class="cardimg" src="img/doogee-x98/main-card.jpg" alt="Doogee X98" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/doogee-x98.html">Doogee X98</a></p>
@@ -3098,6 +3148,16 @@
 <div class="spec">6.75&quot; display · Qualcomm SM6225 Snapdragon 685 · 4 GB RAM · 6500 mAh</div>
 <div class="btnrow"><a class="btn" href="phones/oppo-a6t.html">Full Specs</a>
 <a class="btn alt" href="compare.html?a=oppo-a6t">Compare</a></div>
+</div></div><div class="card" data-name="huawei y8p huawei smartphones" data-brand="Huawei" data-price="32199" data-year="2020">
+<span class="badge disc">Discontinued</span>
+<picture><source type="image/webp" srcset="img/huawei-y8p/main.webp"><img class="cardimg" src="img/huawei-y8p/main.jpg" alt="Huawei Y8p" loading="lazy"></picture>
+<div class="cbody">
+<span class="cat">Smartphones</span>
+<p class="ct"><a href="phones/huawei-y8p.html">Huawei Y8p</a></p>
+<div class="price"><span class="prc" data-pkr="32199"><b class="pkrv">Rs 32,199</b> <span class="usdv">$116</span></span><span class="plabel">Official price · Pakistan</span></div><div class="spec">6.3&quot; display</div><div class="spec">Kirin 710F</div><div class="spec">4 / 6 GB RAM</div><div class="spec">4000 mAh</div>
+<div class="spec">6.3&quot; display · Kirin 710F · 4 / 6 GB RAM · 4000 mAh</div>
+<div class="btnrow"><a class="btn" href="phones/huawei-y8p.html">Full Specs</a>
+<a class="btn alt" href="compare.html?a=huawei-y8p">Compare</a></div>
 </div></div><div class="card" data-name="lava smart 4 pro lava smartphones" data-brand="Lava" data-price="32999" data-year="2026">
 <span class="badge cont">Continued</span>
 <div class="cardph">📱</div>
@@ -3140,7 +3200,7 @@
 <a class="btn alt" href="compare.html?a=vivo-y51">Compare</a></div>
 </div></div><div class="card" data-name="xiaomi poco c40 xiaomi smartphones" data-brand="Xiaomi" data-price="32999" data-year="2022">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/xiaomi-poco-c40/main.webp"><img class="cardimg" src="img/xiaomi-poco-c40/main.jpg" alt="Xiaomi Poco C40" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/xiaomi-poco-c40/main-card.webp"><img class="cardimg" src="img/xiaomi-poco-c40/main-card.jpg" alt="Xiaomi Poco C40" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/xiaomi-poco-c40.html">Xiaomi Poco C40</a></p>
@@ -3150,7 +3210,7 @@
 <a class="btn alt" href="compare.html?a=xiaomi-poco-c40">Compare</a></div>
 </div></div><div class="card" data-name="realme c63 5g realme smartphones" data-brand="Realme" data-price="32999" data-year="2024">
 <span class="badge cont">Continued</span>
-<picture><source type="image/webp" srcset="img/realme-c63-5g/main-card.webp"><img class="cardimg" src="img/realme-c63-5g/main-card.jpg" alt="Realme C63 5G" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/realme-c63-5g/main.webp"><img class="cardimg" src="img/realme-c63-5g/main.jpg" alt="Realme C63 5G" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/realme-c63-5g.html">Realme C63 5G</a></p>
@@ -3190,7 +3250,7 @@
 <a class="btn alt" href="compare.html?a=oppo-a6x-5g-(global)">Compare</a></div>
 </div></div><div class="card" data-name="realme note 60x realme smartphones" data-brand="Realme" data-price="33999" data-year="2024">
 <span class="badge cont">Continued</span>
-<picture><source type="image/webp" srcset="img/realme-note-60x/main-card.webp"><img class="cardimg" src="img/realme-note-60x/main-card.jpg" alt="Realme Note 60x" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/realme-note-60x/main.webp"><img class="cardimg" src="img/realme-note-60x/main.jpg" alt="Realme Note 60x" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/realme-note-60x.html">Realme Note 60x</a></p>
@@ -3230,7 +3290,7 @@
 <a class="btn alt" href="compare.html?a=realme-c55">Compare</a></div>
 </div></div><div class="card" data-name="samsung galaxy a04e samsung smartphones" data-brand="Samsung" data-price="33999" data-year="2022">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/samsung-galaxy-a04e/main.webp"><img class="cardimg" src="img/samsung-galaxy-a04e/main.jpg" alt="Samsung Galaxy A04e" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/samsung-galaxy-a04e/main-card.webp"><img class="cardimg" src="img/samsung-galaxy-a04e/main-card.jpg" alt="Samsung Galaxy A04e" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/samsung-galaxy-a04e.html">Samsung Galaxy A04e</a></p>
@@ -3360,7 +3420,7 @@
 <a class="btn alt" href="compare.html?a=huawei-y5ii">Compare</a></div>
 </div></div><div class="card" data-name="vivo y15c vivo smartphones" data-brand="Vivo" data-price="33999" data-year="2022">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/vivo-y15c/main.webp"><img class="cardimg" src="img/vivo-y15c/main.jpg" alt="Vivo Y15c" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/vivo-y15c/main-card.webp"><img class="cardimg" src="img/vivo-y15c/main-card.jpg" alt="Vivo Y15c" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/vivo-y15c.html">Vivo Y15c</a></p>
@@ -3450,7 +3510,7 @@
 <a class="btn alt" href="compare.html?a=nokia-2">Compare</a></div>
 </div></div><div class="card" data-name="motorola moto g24 motorola smartphones" data-brand="Motorola" data-price="33999" data-year="2024">
 <span class="badge cont">Continued</span>
-<picture><source type="image/webp" srcset="img/motorola-moto-g24/main.webp"><img class="cardimg" src="img/motorola-moto-g24/main.jpg" alt="Motorola Moto G24" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/motorola-moto-g24/main-card.webp"><img class="cardimg" src="img/motorola-moto-g24/main-card.jpg" alt="Motorola Moto G24" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/motorola-moto-g24.html">Motorola Moto G24</a></p>
@@ -3510,7 +3570,7 @@
 <a class="btn alt" href="compare.html?a=samsung-galaxy-m01">Compare</a></div>
 </div></div><div class="card" data-name="nokia c22 nokia smartphones" data-brand="Nokia" data-price="33999" data-year="2023">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/nokia-c22/main-card.webp"><img class="cardimg" src="img/nokia-c22/main-card.jpg" alt="Nokia C22" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/nokia-c22/main.webp"><img class="cardimg" src="img/nokia-c22/main.jpg" alt="Nokia C22" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/nokia-c22.html">Nokia C22</a></p>
@@ -3560,7 +3620,7 @@
 <a class="btn alt" href="compare.html?a=huawei-honor-7i">Compare</a></div>
 </div></div><div class="card" data-name="realme narzo 30 5g realme smartphones" data-brand="Realme" data-price="33999" data-year="2021">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/realme-narzo-30-5g/main-card.webp"><img class="cardimg" src="img/realme-narzo-30-5g/main-card.jpg" alt="Realme Narzo 30 5G" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/realme-narzo-30-5g/main.webp"><img class="cardimg" src="img/realme-narzo-30-5g/main.jpg" alt="Realme Narzo 30 5G" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/realme-narzo-30-5g.html">Realme Narzo 30 5G</a></p>
@@ -3630,7 +3690,7 @@
 <a class="btn alt" href="compare.html?a=vivo-y02a">Compare</a></div>
 </div></div><div class="card" data-name="alcatel pop 4+ alcatel smartphones" data-brand="Alcatel" data-price="33999" data-year="2016">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/alcatel-pop-4+/main-card.webp"><img class="cardimg" src="img/alcatel-pop-4+/main-card.jpg" alt="Alcatel Pop 4+" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/alcatel-pop-4+/main.webp"><img class="cardimg" src="img/alcatel-pop-4+/main.jpg" alt="Alcatel Pop 4+" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/alcatel-pop-4+.html">Alcatel Pop 4+</a></p>
@@ -3660,7 +3720,7 @@
 <a class="btn alt" href="compare.html?a=nokia-500">Compare</a></div>
 </div></div><div class="card" data-name="vivo y12i vivo smartphones" data-brand="Vivo" data-price="33999" data-year="2020">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/vivo-y12i/main-card.webp"><img class="cardimg" src="img/vivo-y12i/main-card.jpg" alt="Vivo Y12i" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/vivo-y12i/main.webp"><img class="cardimg" src="img/vivo-y12i/main.jpg" alt="Vivo Y12i" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/vivo-y12i.html">Vivo Y12i</a></p>
@@ -3710,7 +3770,7 @@
 <a class="btn alt" href="compare.html?a=sony-xperia-m5-dual">Compare</a></div>
 </div></div><div class="card" data-name="samsung galaxy m01s samsung smartphones" data-brand="Samsung" data-price="33999" data-year="2020">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/samsung-galaxy-m01s/main-card.webp"><img class="cardimg" src="img/samsung-galaxy-m01s/main-card.jpg" alt="Samsung Galaxy M01s" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/samsung-galaxy-m01s/main.webp"><img class="cardimg" src="img/samsung-galaxy-m01s/main.jpg" alt="Samsung Galaxy M01s" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/samsung-galaxy-m01s.html">Samsung Galaxy M01s</a></p>
@@ -3790,7 +3850,7 @@
 <a class="btn alt" href="compare.html?a=samsung-galaxy-m10s">Compare</a></div>
 </div></div><div class="card" data-name="motorola defy motorola smartphones" data-brand="Motorola" data-price="33999" data-year="2010">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/motorola-defy/main-card.webp"><img class="cardimg" src="img/motorola-defy/main-card.jpg" alt="Motorola Defy" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/motorola-defy/main.webp"><img class="cardimg" src="img/motorola-defy/main.jpg" alt="Motorola Defy" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/motorola-defy.html">Motorola Defy</a></p>
@@ -3938,64 +3998,4 @@
 <div class="spec">8GB RAM sabse kam rate mein</div>
 <div class="btnrow"><a class="btn" href="phones/tecno-spark-20.html">Full Specs</a>
 <a class="btn alt" href="compare.html?a=tecno-spark-20">Compare</a></div>
-</div></div><div class="card" data-name="infinix hot 20s infinix smartphones" data-brand="Infinix" data-price="34999" data-year="2022">
-<span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/infinix-hot-20s/main.webp"><img class="cardimg" src="img/infinix-hot-20s/main.jpg" alt="Infinix Hot 20S" loading="lazy"></picture>
-<div class="cbody">
-<span class="cat">Smartphones</span>
-<p class="ct"><a href="phones/infinix-hot-20s.html">Infinix Hot 20S</a></p>
-<div class="price"><span class="prc" data-pkr="34999"><b class="pkrv">Rs 34,999</b> <span class="usdv">$126</span></span><span class="plabel">Market price · Pakistan</span></div><div class="spec">6.78&quot; display</div><div class="spec">Mediatek MT6781 Helio G96</div><div class="spec">8 GB RAM</div><div class="spec">5000 mAh</div>
-<div class="spec">6.78&quot; display · Mediatek MT6781 Helio G96 · 8 GB RAM · 5000 mAh</div>
-<div class="btnrow"><a class="btn" href="phones/infinix-hot-20s.html">Full Specs</a>
-<a class="btn alt" href="compare.html?a=infinix-hot-20s">Compare</a></div>
-</div></div><div class="card" data-name="infinix note 12i 2022 infinix smartphones" data-brand="Infinix" data-price="34999" data-year="2022">
-<span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/infinix-note-12i-2022/main.webp"><img class="cardimg" src="img/infinix-note-12i-2022/main.jpg" alt="Infinix Note 12i 2022" loading="lazy"></picture>
-<div class="cbody">
-<span class="cat">Smartphones</span>
-<p class="ct"><a href="phones/infinix-note-12i-2022.html">Infinix Note 12i 2022</a></p>
-<div class="price"><span class="prc" data-pkr="34999"><b class="pkrv">Rs 34,999</b> <span class="usdv">$126</span></span><span class="plabel">Market price · Pakistan</span></div><div class="spec">6.7&quot; display</div><div class="spec">Mediatek MT6769Z Helio G85</div><div class="spec">4 GB RAM</div><div class="spec">5000 mAh</div>
-<div class="spec">6.7&quot; display · Mediatek MT6769Z Helio G85 · 4 GB RAM · 5000 mAh</div>
-<div class="btnrow"><a class="btn" href="phones/infinix-note-12i-2022.html">Full Specs</a>
-<a class="btn alt" href="compare.html?a=infinix-note-12i-2022">Compare</a></div>
-</div></div><div class="card" data-name="infinix hot 11 2022 infinix smartphones" data-brand="Infinix" data-price="34999" data-year="2022">
-<span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/infinix-hot-11-2022/main-card.webp"><img class="cardimg" src="img/infinix-hot-11-2022/main-card.jpg" alt="Infinix Hot 11 2022" loading="lazy"></picture>
-<div class="cbody">
-<span class="cat">Smartphones</span>
-<p class="ct"><a href="phones/infinix-hot-11-2022.html">Infinix Hot 11 2022</a></p>
-<div class="price"><span class="prc" data-pkr="34999"><b class="pkrv">Rs 34,999</b> <span class="usdv">$126</span></span><span class="plabel">Estimated price</span></div><div class="spec">6.7&quot; display</div><div class="spec">Unisoc T610</div><div class="spec">4 GB RAM</div><div class="spec">5000 mAh</div>
-<div class="spec">6.7&quot; display · Unisoc T610 · 4 GB RAM · 5000 mAh</div>
-<div class="btnrow"><a class="btn" href="phones/infinix-hot-11-2022.html">Full Specs</a>
-<a class="btn alt" href="compare.html?a=infinix-hot-11-2022">Compare</a></div>
-</div></div><div class="card" data-name="infinix zero x neo infinix smartphones" data-brand="Infinix" data-price="34999" data-year="2021">
-<span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/infinix-zero-x-neo/main.webp"><img class="cardimg" src="img/infinix-zero-x-neo/main.jpg" alt="Infinix Zero X Neo" loading="lazy"></picture>
-<div class="cbody">
-<span class="cat">Smartphones</span>
-<p class="ct"><a href="phones/infinix-zero-x-neo.html">Infinix Zero X Neo</a></p>
-<div class="price"><span class="prc" data-pkr="34999"><b class="pkrv">Rs 34,999</b> <span class="usdv">$126</span></span><span class="plabel">Official price · Pakistan</span></div><div class="spec">6.78&quot; display</div><div class="spec">Mediatek MT6785V/CD Helio G95</div><div class="spec">8 GB RAM</div><div class="spec">5000 mAh</div>
-<div class="spec">6.78&quot; display · Mediatek MT6785V/CD Helio G95 · 8 GB RAM · 5000 mAh</div>
-<div class="btnrow"><a class="btn" href="phones/infinix-zero-x-neo.html">Full Specs</a>
-<a class="btn alt" href="compare.html?a=infinix-zero-x-neo">Compare</a></div>
-</div></div><div class="card" data-name="infinix note 10 pro infinix smartphones" data-brand="Infinix" data-price="34999" data-year="2021">
-<span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/infinix-note-10-pro/main.webp"><img class="cardimg" src="img/infinix-note-10-pro/main.jpg" alt="Infinix Note 10 Pro" loading="lazy"></picture>
-<div class="cbody">
-<span class="cat">Smartphones</span>
-<p class="ct"><a href="phones/infinix-note-10-pro.html">Infinix Note 10 Pro</a></p>
-<div class="price"><span class="prc" data-pkr="34999"><b class="pkrv">Rs 34,999</b> <span class="usdv">$126</span></span><span class="plabel">Official price · Pakistan</span></div><div class="spec">6.95&quot; display</div><div class="spec">Mediatek MT6785V/CD Helio G95</div><div class="spec">6 GB RAM</div><div class="spec">5000 mAh</div>
-<div class="spec">6.95&quot; display · Mediatek MT6785V/CD Helio G95 · 6 GB RAM · 5000 mAh</div>
-<div class="btnrow"><a class="btn" href="phones/infinix-note-10-pro.html">Full Specs</a>
-<a class="btn alt" href="compare.html?a=infinix-note-10-pro">Compare</a></div>
-</div></div><div class="card" data-name="infinix zero 8i infinix smartphones" data-brand="Infinix" data-price="34999" data-year="2020">
-<span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/infinix-zero-8i/main.webp"><img class="cardimg" src="img/infinix-zero-8i/main.jpg" alt="Infinix Zero 8i" loading="lazy"></picture>
-<div class="cbody">
-<span class="cat">Smartphones</span>
-<p class="ct"><a href="phones/infinix-zero-8i.html">Infinix Zero 8i</a></p>
-<div class="price"><span class="prc" data-pkr="34999"><b class="pkrv">Rs 34,999</b> <span class="usdv">$126</span></span><span class="plabel">Official price · Pakistan</span></div><div class="spec">6.85&quot; display</div><div class="spec">Mediatek MT6785 Helio G90T</div><div class="spec">8 GB RAM</div><div class="spec">4500 mAh</div>
-<div class="spec">6.85&quot; display · Mediatek MT6785 Helio G90T · 8 GB RAM · 4500 mAh</div>
-<div class="btnrow"><a class="btn" href="phones/infinix-zero-8i.html">Full Specs</a>
-<a class="btn alt" href="compare.html?a=infinix-zero-8i">Compare</a></div>
 </div></div>

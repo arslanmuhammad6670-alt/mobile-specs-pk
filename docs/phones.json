@@ -19302,11 +19302,11 @@
   "name": "Vivo V15 Pro",
   "brand": "Vivo",
   "cat": "Smartphones",
-  "price": 405,
-  "price_pkr": 111999,
+  "price": 217,
+  "price_pkr": 59999,
   "path": "phones/vivo-v15-pro.html",
   "sb": 18,
-  "pl": "Estimated price"
+  "pl": "Official price"
  },
  {
   "slug": "vivo-v15",
@@ -19335,11 +19335,11 @@
   "name": "Vivo Y19",
   "brand": "Vivo",
   "cat": "Smartphones",
-  "price": 235,
-  "price_pkr": 64999,
+  "price": 108,
+  "price_pkr": 29999,
   "path": "phones/vivo-y19.html",
   "sb": 14,
-  "pl": "Estimated price"
+  "pl": "Official price"
  },
  {
   "slug": "vivo-y31s",
@@ -19368,11 +19368,11 @@
   "name": "Vivo Y27s",
   "brand": "Vivo",
   "cat": "Smartphones",
-  "price": 155,
-  "price_pkr": 42999,
+  "price": 170,
+  "price_pkr": 46999,
   "path": "phones/vivo-y27s.html",
   "sb": 8,
-  "pl": "Estimated price"
+  "pl": "Official price"
  },
  {
   "slug": "alcatel-3t-10",
@@ -19489,11 +19489,12 @@
   "name": "Tecno Pop 2f",
   "brand": "Tecno",
   "cat": "Smartphones",
-  "price": null,
-  "price_pkr": null,
+  "price": 27,
+  "price_pkr": 7499,
   "path": "phones/tecno-pop-2f.html",
   "sb": 14,
-  "unv": 1
+  "unv": 1,
+  "pl": "Official price"
  },
  {
   "slug": "tecno-spark-go-2023-pop-7-pro",
@@ -19632,11 +19633,12 @@
   "name": "Motorola Edge 70 Fusion",
   "brand": "Motorola",
   "cat": "Smartphones",
-  "price": null,
-  "price_pkr": null,
+  "price": 524,
+  "price_pkr": 144999,
   "path": "phones/motorola-edge-70-fusion.html",
   "sb": 14,
-  "unv": 1
+  "unv": 1,
+  "pl": "Official price"
  },
  {
   "slug": "xiaomi-a1+",
@@ -19841,11 +19843,11 @@
   "name": "Xiaomi Mi 10t",
   "brand": "Xiaomi",
   "cat": "Smartphones",
-  "price": 278,
-  "price_pkr": 76999,
+  "price": 235,
+  "price_pkr": 64999,
   "path": "phones/xiaomi-mi-10t.html",
   "sb": 2,
-  "pl": "Estimated price"
+  "pl": "Official price"
  },
  {
   "slug": "xiaomi-mi-10s",
@@ -19874,11 +19876,11 @@
   "name": "Xiaomi 13t Pro",
   "brand": "Xiaomi",
   "cat": "Smartphones",
-  "price": 517,
-  "price_pkr": 142999,
+  "price": 849,
+  "price_pkr": 234999,
   "path": "phones/xiaomi-13t-pro.html",
   "sb": 23,
-  "pl": "Estimated price"
+  "pl": "Official price"
  },
  {
   "slug": "huawei-ascend-p7",

@@ -3364,6 +3364,18 @@
   "pl": "Expected price"
  },
  {
+  "slug": "techlife-pad-x",
+  "name": "TechLife Pad X",
+  "brand": "TechLife",
+  "cat": "Tablets",
+  "price": 202,
+  "price_pkr": 55999,
+  "path": "tablets/techlife-pad-x.html",
+  "sb": 10,
+  "exp": 1,
+  "pl": "Expected price"
+ },
+ {
   "slug": "samsung-galaxy-tab-s8",
   "name": "Samsung Galaxy Tab S8",
   "brand": "Samsung",

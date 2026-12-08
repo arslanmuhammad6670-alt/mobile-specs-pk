@@ -301,7 +301,14 @@ EXPECTED_SLUGS = {"samsung-galaxy-z-fold8-ultra-5g", "samsung-galaxy-z-fold-wide
     # verified official PHP 12,999 -> Expected at site PHP rate
     # (12999 / 0.230757 = 56,332), floor to ...999 = Rs 55,999);
     # not officially in Pakistan.
-    "techlife-pad-x"}
+    "techlife-pad-x",
+    # watch 2026-12-08: iQOO 16 + 16s Malaysia launch 8 Dec 2026, verified
+    # official RM 3,199 -> Expected at site MYR rate; iQOO 16 keeps its
+    # verified China CNY 5,999 price (Rs 244,999 in prices-fix.json).
+    # (
+    #  3199 / 0.014909 = 214,568, floor ...999 = Rs 213,999);
+    # neither officially in Pakistan.
+    "vivo-iqoo-16-5g", "vivo-iqoo-16s-5g"}
 for _d in ALL:
     _d["price_expected"] = _d["slug"] in EXPECTED_SLUGS
 

@@ -437,12 +437,16 @@
    "8400 mAh"
   ],
   "name": "vivo iQOO 16",
-  "price": null,
+  "price": 244999,
   "price_src": "approx",
   "rows": [
    [
     "Launch Year",
-    "2026 (announced 2026, September 29, released 2026, September 29)"
+    "2026 (announced 2026, September 29, released 2026, September 29 in China; global launch in Malaysia 8 December 2026)"
+   ],
+   [
+    "Region",
+    "China (8,400 mAh battery); Malaysia / global (8,300 mAh battery); India confirmed"
    ],
    [
     "Network",
@@ -527,6 +531,10 @@
    [
     "Colors",
     "Dark Blue, Silver, Chasing the Light"
+   ],
+   [
+    "Variants",
+    "RM 5,799 (Malaysia, 12 GB / 256 GB); RM 6,199 (Malaysia, 12 GB / 512 GB); RM 6,599 (Malaysia, 16 GB / 512 GB)"
    ]
   ],
   "slug": "vivo-iqoo-16-5g",

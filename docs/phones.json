@@ -20087,11 +20087,11 @@
   "name": "Tecno Camon 16",
   "brand": "Tecno",
   "cat": "Smartphones",
-  "price": 145,
-  "price_pkr": 39999,
+  "price": 123,
+  "price_pkr": 33999,
   "path": "phones/tecno-camon-16.html",
   "sb": 10,
-  "pl": "Estimated price"
+  "pl": "Official price"
  },
  {
   "slug": "tecno-camon-17p",
@@ -20153,11 +20153,11 @@
   "name": "Vivo V17 Pro",
   "brand": "Vivo",
   "cat": "Smartphones",
-  "price": 224,
-  "price_pkr": 61999,
+  "price": 242,
+  "price_pkr": 66999,
   "path": "phones/vivo-v17-pro.html",
   "sb": 10,
-  "pl": "Estimated price"
+  "pl": "Official price"
  },
  {
   "slug": "vivo-y3-standard",
@@ -20197,11 +20197,11 @@
   "name": "Vivo Y73",
   "brand": "Vivo",
   "cat": "Smartphones",
-  "price": 267,
-  "price_pkr": 73999,
+  "price": 325,
+  "price_pkr": 89999,
   "path": "phones/vivo-y73.html",
   "sb": 6,
-  "pl": "Estimated price"
+  "pl": "Official price"
  },
  {
   "slug": "vivo-y33t",

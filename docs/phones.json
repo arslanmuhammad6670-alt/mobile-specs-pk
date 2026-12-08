@@ -1636,7 +1636,8 @@
   "price_pkr": 244999,
   "path": "phones/vivo-iqoo-16-5g.html",
   "sb": 2,
-  "pl": "Estimated price"
+  "exp": 1,
+  "pl": "Expected price"
  },
  {
   "slug": "infinix-zero-flip",
@@ -3312,10 +3313,12 @@
   "name": "vivo iQOO 16s",
   "brand": "Vivo",
   "cat": "Smartphones",
-  "price": null,
-  "price_pkr": null,
+  "price": 773,
+  "price_pkr": 213999,
   "path": "phones/vivo-iqoo-16s-5g.html",
-  "sb": 21
+  "sb": 21,
+  "exp": 1,
+  "pl": "Expected price"
  },
  {
   "slug": "itel-nano-pro",
@@ -3374,6 +3377,16 @@
   "sb": 10,
   "exp": 1,
   "pl": "Expected price"
+ },
+ {
+  "slug": "oneplus-pad-go-2r",
+  "name": "OnePlus Pad Go 2r",
+  "brand": "OnePlus",
+  "cat": "Tablets",
+  "price": null,
+  "price_pkr": null,
+  "path": "tablets/oneplus-pad-go-2r.html",
+  "sb": 16
  },
  {
   "slug": "samsung-galaxy-tab-s8",

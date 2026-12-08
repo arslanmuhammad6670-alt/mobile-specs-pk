@@ -3379,7 +3379,8 @@
   "Colors": "Aurora Cloud, Azure Sky, Midnight Shadow"
  },
  "vivo-iqoo-16-5g": {
-  "Launch Year": "2026 (announced 2026, September 29, released 2026, September 29)",
+  "Launch Year": "2026 (announced 2026, September 29, released 2026, September 29 in China; global launch in Malaysia 8 December 2026)",
+  "Region": "China (8,400 mAh battery); Malaysia / global (8,300 mAh battery); India confirmed",
   "Network": "GSM / HSPA / LTE / 5G",
   "Body": "163.8 x 76.9 x 8.3 mm or 8.6 mm; 222.5/ 227.9/ 229.8 g (8.11 oz); Glass front, aluminum frame, glass-fiber reinforced plastic back or glass back; Nano-SIM + Nano-SIM + eSIM (max 2 at a time) - International Nano-SIM + Nano-SIM - China",
   "Display": "AMOLED, 1B colors, 165Hz, 3300Hz PWM, Dolby Vision, HDR10+, HDR Vivid, 2800 nits (HBM), 10000 nits (peak)*; 6.85 inches, 114.0 cm2 (~90.5% screen-to-body ratio); 1440 x 3168 pixels (~508 ppi density)",
@@ -3400,7 +3401,8 @@
   "USB": "USB Type-C 3.2, OTG",
   "Battery": "Si/C Li-Ion 8400 mAh",
   "Charging": "100W wired, PPS, PD 40W wireless Bypass charging",
-  "Colors": "Dark Blue, Silver, Chasing the Light"
+  "Colors": "Dark Blue, Silver, Chasing the Light",
+  "Variants": "RM 5,799 (Malaysia, 12 GB / 256 GB); RM 6,199 (Malaysia, 12 GB / 512 GB); RM 6,599 (Malaysia, 16 GB / 512 GB)"
  },
  "infinix-zero-flip": {
   "Launch Year": "2024 (announced 2024, September 27, released 2024, October)",
@@ -6594,7 +6596,8 @@
   "Colors": "Frost Silver"
  },
  "vivo-iqoo-16s-5g": {
-  "Launch Year": "2026 (announced 2026, December 8, Malaysia; pre-orders open)",
+  "Launch Year": "2026 (launched in Malaysia 8 December 2026; India launch confirmed, date to be announced)",
+  "Region": "Malaysia (global debut); India confirmed",
   "Network": "GSM / HSPA / LTE / 5G",
   "Body": "157.4 x 74.9 x 8 mm (6.20 x 2.95 x 0.31 in); 206 g (7.27 oz); Glass front, aluminum frame, glass back; Nano-SIM + Nano-SIM + eSIM (max 2 at a time); IP68/IP69 dust tight and water resistant (high pressure water jets; immersible up to 1.5m for 30 min)",
   "Display": "AMOLED, 1B colors, 144Hz, HDR, 1800 nits (HBM), 5000 nits (peak); 6.59 inches, 106.1 cm2 (~90.0% screen-to-body ratio); 1260 x 2750 pixels (~459 ppi density)",
@@ -6615,7 +6618,8 @@
   "USB": "USB Type-C 2.0, OTG",
   "Battery": "Si/C Li-Ion 7650 mAh",
   "Charging": "90W wired, Reverse wired, Bypass charging",
-  "Colors": "Vector Grey, Shadow Black"
+  "Colors": "Vector Grey, Shadow Black",
+  "Variants": "RM 3,199 (Malaysia, 8 GB / 256 GB); RM 3,499 (Malaysia, 12 GB / 256 GB)"
  },
  "itel-nano-pro": {
   "Launch Year": "2026 (announced 2026, December 04; launched in India)",
@@ -6712,6 +6716,22 @@
   "Charging": "18W wired; 5W reverse wired",
   "Colors": "Twilight Red, Lunar Silver, Eclipse Grey",
   "Variants": "PHP 12,999 (Philippines, 6 GB / 128 GB)"
+ },
+ "oneplus-pad-go-2r": {
+  "Launch Year": "2026 (announced December 2026; India launch 9 December 2026, open sales from 16 December 2026)",
+  "Region": "India",
+  "Network": "GSM / HSPA / LTE",
+  "Body": "6.52 mm thick, under 600 g; metal body; Smart Stylus included in the box (4,096 pressure levels)",
+  "Display": "LCD, 90Hz, 700 nits (HBM), TUV Rheinland flicker-free and hardware low blue light; 12.61 inches, 3:2 aspect ratio; 2400 x 1600 pixels (~226 ppi)",
+  "Operating System": "Android 17, ColorOS 17",
+  "Chipset": "Mediatek Helio G200 Ultra",
+  "RAM": "6 GB",
+  "Storage": "128 GB; microSDXC (expandable)",
+  "Loudspeaker": "Yes, with quad speakers",
+  "Battery": "11000 mAh",
+  "Charging": "45W wired; 27W reverse wired",
+  "Colors": "Shadow Gray, Frost Silver",
+  "Variants": "Price to be announced at the India launch on 9 December 2026 (6 GB / 128 GB)"
  },
  "samsung-galaxy-tab-s8": {
   "Launch Year": "2022 (announced 2022, February 09)",

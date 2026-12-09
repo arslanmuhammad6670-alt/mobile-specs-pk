@@ -352,7 +352,7 @@
  "tecno-spark-50-4g": 64999,
  "tecno-spark-50-5g": 64999,
  "tecno-spark-50-pro": 74999,
- "tecno-spark-50c": 49999,
+ "tecno-spark-50c": 54999,
  "tecno-spark-50s-5g": 58999,
  "tecno-spark-go-1s": 21999,
  "tecno-spark-go-3-pro": 49999,
@@ -651,5 +651,10 @@
  "xiaomi-13t-pro": 234999,
  "tecno-camon-16": 33999,
  "vivo-v17-pro": 66999,
- "vivo-y73": 89999
+ "vivo-y73": 89999,
+ "xiaomi-mix-flip": 399999,
+ "nokia-g10": 20999,
+ "tecno-camon-i4": 20000,
+ "tecno-pova-neo-2": 47999,
+ "vivo-y90": 15999
 }

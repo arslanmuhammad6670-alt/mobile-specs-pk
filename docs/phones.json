@@ -994,11 +994,11 @@
   "name": "Tecno Spark 50c",
   "brand": "Tecno",
   "cat": "Smartphones",
-  "price": 181,
-  "price_pkr": 49999,
+  "price": 199,
+  "price_pkr": 54999,
   "path": "phones/tecno-spark-50c.html",
   "sb": 10,
-  "pl": "Estimated price"
+  "pl": "Market price"
  },
  {
   "slug": "tecno-spark-40c",
@@ -20685,11 +20685,11 @@
   "name": "Xiaomi Mix Flip",
   "brand": "Xiaomi",
   "cat": "Smartphones",
-  "price": 1999,
-  "price_pkr": 552999,
+  "price": 1446,
+  "price_pkr": 399999,
   "path": "phones/xiaomi-mix-flip.html",
   "sb": 18,
-  "pl": "Estimated price"
+  "pl": "Official price"
  },
  {
   "slug": "huawei-mate-30-lite",
@@ -20927,11 +20927,11 @@
   "name": "Nokia G10",
   "brand": "Nokia",
   "cat": "Smartphones",
-  "price": 116,
-  "price_pkr": 31999,
+  "price": 76,
+  "price_pkr": 20999,
   "path": "phones/nokia-g10.html",
   "sb": 23,
-  "pl": "Estimated price"
+  "pl": "Official price"
  },
  {
   "slug": "panasonic-g50",
@@ -21081,11 +21081,11 @@
   "name": "Tecno Camon I4",
   "brand": "Tecno",
   "cat": "Smartphones",
-  "price": 166,
-  "price_pkr": 45999,
+  "price": 72,
+  "price_pkr": 20000,
   "path": "phones/tecno-camon-i4.html",
   "sb": 10,
-  "pl": "Estimated price"
+  "pl": "Official price"
  },
  {
   "slug": "tecno-spark-5",
@@ -21125,11 +21125,11 @@
   "name": "Tecno Pova Neo 2",
   "brand": "Tecno",
   "cat": "Smartphones",
-  "price": 267,
-  "price_pkr": 73999,
+  "price": 173,
+  "price_pkr": 47999,
   "path": "phones/tecno-pova-neo-2.html",
   "sb": 2,
-  "pl": "Estimated price"
+  "pl": "Official price"
  },
  {
   "slug": "vivo-y15",
@@ -21147,11 +21147,11 @@
   "name": "Vivo Y90",
   "brand": "Vivo",
   "cat": "Smartphones",
-  "price": 101,
-  "price_pkr": 27999,
+  "price": 58,
+  "price_pkr": 15999,
   "path": "phones/vivo-y90.html",
   "sb": 2,
-  "pl": "Estimated price"
+  "pl": "Official price"
  },
  {
   "slug": "vivo-y11s",

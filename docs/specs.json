@@ -6718,20 +6718,20 @@
   "Variants": "PHP 12,999 (Philippines, 6 GB / 128 GB)"
  },
  "oneplus-pad-go-2r": {
-  "Launch Year": "2026 (announced December 2026; India launch 9 December 2026, open sales from 16 December 2026)",
+  "Launch Year": "2026 (launched in India 9 December 2026; open sales from 16 December 2026)",
   "Region": "India",
   "Network": "GSM / HSPA / LTE",
   "Body": "6.52 mm thick, under 600 g; metal body; Smart Stylus included in the box (4,096 pressure levels)",
   "Display": "LCD, 90Hz, 700 nits (HBM), TUV Rheinland flicker-free and hardware low blue light; 12.61 inches, 3:2 aspect ratio; 2400 x 1600 pixels (~226 ppi)",
   "Operating System": "Android 17, ColorOS 17",
   "Chipset": "Mediatek Helio G200 Ultra",
-  "RAM": "6 GB",
-  "Storage": "128 GB; microSDXC (expandable)",
+  "RAM": "6 GB (Lite Edition: 4 GB)",
+  "Storage": "128 GB (Lite Edition: 64 GB); microSDXC (expandable)",
   "Loudspeaker": "Yes, with quad speakers",
   "Battery": "11000 mAh",
   "Charging": "45W wired; 27W reverse wired",
   "Colors": "Shadow Gray, Frost Silver",
-  "Variants": "Price to be announced at the India launch on 9 December 2026 (6 GB / 128 GB)"
+  "Variants": "India: Lite Edition 4 GB / 64 GB Wi-Fi INR 29,999; 6 GB / 128 GB Wi-Fi INR 36,999; 6 GB / 128 GB LTE INR 39,999"
  },
  "samsung-galaxy-tab-s8": {
   "Launch Year": "2022 (announced 2022, February 09)",

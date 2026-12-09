@@ -3383,10 +3383,12 @@
   "name": "OnePlus Pad Go 2r",
   "brand": "OnePlus",
   "cat": "Tablets",
-  "price": null,
-  "price_pkr": null,
+  "price": 398,
+  "price_pkr": 109999,
   "path": "tablets/oneplus-pad-go-2r.html",
-  "sb": 16
+  "sb": 16,
+  "exp": 1,
+  "pl": "Expected price"
  },
  {
   "slug": "samsung-galaxy-tab-s8",

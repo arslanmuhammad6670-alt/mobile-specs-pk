@@ -3,22 +3,22 @@
   "slug": "oneplus-pad-go-2r",
   "name": "OnePlus Pad Go 2r",
   "brand": "OnePlus",
-  "price": null,
+  "price": 109999,
   "price_src": "approx",
   "year": 2026,
   "cat": "Tablets",
-  "tag": "Upcoming — expected Dec 9, 2026: 12.61\" 2.4K display, Helio G200 Ultra aur 11,000 mAh battery wala tablet, stylus box mein",
+  "tag": "India mein launch ho gaya: 12.61\" 2.4K display, Helio G200 Ultra aur 11,000 mAh battery wala tablet, stylus box mein",
   "hl": [
    "12.61\" 2.4K 90Hz",
    "Helio G200 Ultra",
    "6 GB RAM",
    "11000 mAh"
   ],
-  "source": "https://www.notebookcheck.net/OnePlus-officially-announces-12-61-inch-2-4K-tablet-with-11-000-mAh-battery-and-bundled-stylus.1470585.0.html",
+  "source": "https://www.fonearena.com/blog/498412/oneplus-pad-go-2r-price-india-specifications.html",
   "rows": [
    [
     "Launch Year",
-    "2026 (announced December 2026; India launch 9 December 2026, open sales from 16 December 2026)"
+    "2026 (launched in India 9 December 2026; open sales from 16 December 2026)"
    ],
    [
     "Region",
@@ -46,11 +46,11 @@
    ],
    [
     "RAM",
-    "6 GB"
+    "6 GB (Lite Edition: 4 GB)"
    ],
    [
     "Storage",
-    "128 GB; microSDXC (expandable)"
+    "128 GB (Lite Edition: 64 GB); microSDXC (expandable)"
    ],
    [
     "Loudspeaker",
@@ -70,7 +70,7 @@
    ],
    [
     "Variants",
-    "Price to be announced at the India launch on 9 December 2026 (6 GB / 128 GB)"
+    "India: Lite Edition 4 GB / 64 GB Wi-Fi INR 29,999; 6 GB / 128 GB Wi-Fi INR 36,999; 6 GB / 128 GB LTE INR 39,999"
    ]
   ]
  }

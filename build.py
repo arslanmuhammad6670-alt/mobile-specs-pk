@@ -308,7 +308,11 @@ EXPECTED_SLUGS = {"samsung-galaxy-z-fold8-ultra-5g", "samsung-galaxy-z-fold-wide
     # (
     #  3199 / 0.014909 = 214,568, floor ...999 = Rs 213,999);
     # neither officially in Pakistan.
-    "vivo-iqoo-16-5g", "vivo-iqoo-16s-5g"}
+    "vivo-iqoo-16-5g", "vivo-iqoo-16s-5g",
+    # watch 2026-12-09: OnePlus Pad Go 2r India launch 9 Dec 2026,
+    # verified official INR 36,999 (6/128 Wi-Fi) -> Expected at INR x 3
+    # = 110,997, floor ...999 = Rs 109,999; not officially in Pakistan.
+    "oneplus-pad-go-2r"}
 for _d in ALL:
     _d["price_expected"] = _d["slug"] in EXPECTED_SLUGS
 

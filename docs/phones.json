@@ -3431,11 +3431,24 @@
   "name": "Xiaomi 18",
   "brand": "Xiaomi",
   "cat": "Smartphones",
-  "price": null,
-  "price_pkr": null,
+  "price": 820,
+  "price_pkr": 226999,
   "path": "phones/xiaomi-18-5g.html",
   "sb": 1,
-  "exp": 1
+  "exp": 1,
+  "pl": "Expected price"
+ },
+ {
+  "slug": "xiaomi-watch-6",
+  "name": "Xiaomi Watch 6",
+  "brand": "Xiaomi",
+  "cat": "Smartwatches",
+  "price": 372,
+  "price_pkr": 102999,
+  "path": "smartwatches/xiaomi-watch-6.html",
+  "sb": 5,
+  "exp": 1,
+  "pl": "Expected price"
  },
  {
   "slug": "samsung-galaxy-tab-s8",
@@ -21425,44 +21438,44 @@
   "name": "Oppo Find X2 Pro",
   "brand": "Oppo",
   "cat": "Smartphones",
-  "price": 336,
-  "price_pkr": 92999,
+  "price": 651,
+  "price_pkr": 180000,
   "path": "phones/oppo-find-x2-pro.html",
   "sb": 2,
-  "pl": "Estimated price"
+  "pl": "Official price"
  },
  {
   "slug": "oppo-a92",
   "name": "Oppo A92",
   "brand": "Oppo",
   "cat": "Smartphones",
-  "price": 282,
-  "price_pkr": 77999,
+  "price": 145,
+  "price_pkr": 40000,
   "path": "phones/oppo-a92.html",
   "sb": 6,
-  "pl": "Estimated price"
+  "pl": "Official price"
  },
  {
   "slug": "oppo-f17-pro",
   "name": "Oppo F17 Pro",
   "brand": "Oppo",
   "cat": "Smartphones",
-  "price": 304,
-  "price_pkr": 83999,
+  "price": 163,
+  "price_pkr": 44999,
   "path": "phones/oppo-f17-pro.html",
   "sb": 0,
-  "pl": "Estimated price"
+  "pl": "Official price"
  },
  {
   "slug": "oppo-f19-pro",
   "name": "Oppo F19 Pro",
   "brand": "Oppo",
   "cat": "Smartphones",
-  "price": 282,
-  "price_pkr": 77999,
+  "price": 181,
+  "price_pkr": 49999,
   "path": "phones/oppo-f19-pro.html",
   "sb": 9,
-  "pl": "Estimated price"
+  "pl": "Official price"
  },
  {
   "slug": "huawei-honor",
@@ -21491,11 +21504,11 @@
   "name": "Oppo A16e",
   "brand": "Oppo",
   "cat": "Smartphones",
-  "price": 134,
-  "price_pkr": 36999,
+  "price": 177,
+  "price_pkr": 48999,
   "path": "phones/oppo-a16e.html",
   "sb": 17,
-  "pl": "Estimated price"
+  "pl": "Official price"
  },
  {
   "slug": "oppo-k10-5g",

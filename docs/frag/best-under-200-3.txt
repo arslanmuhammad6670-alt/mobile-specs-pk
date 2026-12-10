@@ -1,4 +1,44 @@
-<div class="card" data-name="htc windows phone 8s htc smartphones" data-brand="HTC" data-price="45999" data-year="2012">
+<div class="card" data-name="sony xperia z5 sony smartphones" data-brand="Sony" data-price="45999" data-year="2015">
+<span class="badge disc">Discontinued</span>
+<picture><source type="image/webp" srcset="img/sony-xperia-z5/main.webp"><img class="cardimg" src="img/sony-xperia-z5/main.jpg" alt="Sony Xperia Z5" loading="lazy"></picture>
+<div class="cbody">
+<span class="cat">Smartphones</span>
+<p class="ct"><a href="phones/sony-xperia-z5.html">Sony Xperia Z5</a></p>
+<div class="price"><span class="prc" data-pkr="45999"><b class="pkrv">Rs 45,999</b> <span class="usdv">$166</span></span><span class="plabel">Estimated price</span></div><div class="spec">5.2&quot; display</div><div class="spec">Qualcomm MSM8994 Snapdragon 810</div><div class="spec">3 GB RAM</div><div class="spec">2900 mAh</div>
+<div class="spec">5.2&quot; display · Qualcomm MSM8994 Snapdragon 810 · 3 GB RAM · 2900 mAh</div>
+<div class="btnrow"><a class="btn" href="phones/sony-xperia-z5.html">Full Specs</a>
+<a class="btn alt" href="compare.html?a=sony-xperia-z5">Compare</a></div>
+</div></div><div class="card" data-name="tcl 20 se tcl smartphones" data-brand="TCL" data-price="45999" data-year="2021">
+<span class="badge disc">Discontinued</span>
+<picture><source type="image/webp" srcset="img/tcl-20-se/main.webp"><img class="cardimg" src="img/tcl-20-se/main.jpg" alt="TCL 20 SE" loading="lazy"></picture>
+<div class="cbody">
+<span class="cat">Smartphones</span>
+<p class="ct"><a href="phones/tcl-20-se.html">TCL 20 SE</a></p>
+<div class="price"><span class="prc" data-pkr="45999"><b class="pkrv">Rs 45,999</b> <span class="usdv">$166</span></span><span class="plabel">Estimated price</span></div><div class="spec">6.82&quot; display</div><div class="spec">Qualcomm SM4250 Snapdragon 460</div><div class="spec">4 GB RAM</div><div class="spec">5000 mAh</div>
+<div class="spec">6.82&quot; display · Qualcomm SM4250 Snapdragon 460 · 4 GB RAM · 5000 mAh</div>
+<div class="btnrow"><a class="btn" href="phones/tcl-20-se.html">Full Specs</a>
+<a class="btn alt" href="compare.html?a=tcl-20-se">Compare</a></div>
+</div></div><div class="card" data-name="vivo y3s vivo smartphones" data-brand="Vivo" data-price="45999" data-year="2020">
+<span class="badge disc">Discontinued</span>
+<picture><source type="image/webp" srcset="img/vivo-y3s/main.webp"><img class="cardimg" src="img/vivo-y3s/main.jpg" alt="Vivo Y3s" loading="lazy"></picture>
+<div class="cbody">
+<span class="cat">Smartphones</span>
+<p class="ct"><a href="phones/vivo-y3s.html">Vivo Y3s</a></p>
+<div class="price"><span class="prc" data-pkr="45999"><b class="pkrv">Rs 45,999</b> <span class="usdv">$166</span></span><span class="plabel">Estimated price</span></div><div class="spec">6.35&quot; display</div><div class="spec">Mediatek MT6765 Helio P35</div><div class="spec">3 / 4 GB RAM</div><div class="spec">5000 mAh</div>
+<div class="spec">6.35&quot; display · Mediatek MT6765 Helio P35 · 3 / 4 GB RAM · 5000 mAh</div>
+<div class="btnrow"><a class="btn" href="phones/vivo-y3s.html">Full Specs</a>
+<a class="btn alt" href="compare.html?a=vivo-y3s">Compare</a></div>
+</div></div><div class="card" data-name="vivo y21e vivo smartphones" data-brand="Vivo" data-price="45999" data-year="2022">
+<span class="badge disc">Discontinued</span>
+<picture><source type="image/webp" srcset="img/vivo-y21e/main.webp"><img class="cardimg" src="img/vivo-y21e/main.jpg" alt="Vivo Y21e" loading="lazy"></picture>
+<div class="cbody">
+<span class="cat">Smartphones</span>
+<p class="ct"><a href="phones/vivo-y21e.html">Vivo Y21e</a></p>
+<div class="price"><span class="prc" data-pkr="45999"><b class="pkrv">Rs 45,999</b> <span class="usdv">$166</span></span><span class="plabel">Estimated price</span></div><div class="spec">6.51&quot; display</div><div class="spec">Qualcomm SM6225 Snapdragon 680 4G</div><div class="spec">3 GB RAM</div><div class="spec">5000 mAh</div>
+<div class="spec">6.51&quot; display · Qualcomm SM6225 Snapdragon 680 4G · 3 GB RAM · 5000 mAh</div>
+<div class="btnrow"><a class="btn" href="phones/vivo-y21e.html">Full Specs</a>
+<a class="btn alt" href="compare.html?a=vivo-y21e">Compare</a></div>
+</div></div><div class="card" data-name="htc windows phone 8s htc smartphones" data-brand="HTC" data-price="45999" data-year="2012">
 <span class="badge disc">Discontinued</span>
 <picture><source type="image/webp" srcset="img/htc-windows-phone-8s/main.webp"><img class="cardimg" src="img/htc-windows-phone-8s/main.jpg" alt="HTC Windows Phone 8s" loading="lazy"></picture>
 <div class="cbody">
@@ -788,6 +828,16 @@
 <div class="spec">6.67&quot; display · Qualcomm SM8250-AC Snapdragon 870 5G · 6 / 8 GB RAM · 4520 mAh</div>
 <div class="btnrow"><a class="btn" href="phones/xiaomi-mi-11x-5g.html">Full Specs</a>
 <a class="btn alt" href="compare.html?a=xiaomi-mi-11x-5g">Compare</a></div>
+</div></div><div class="card" data-name="vivo y27s vivo smartphones" data-brand="Vivo" data-price="46999" data-year="2023">
+<span class="badge disc">Discontinued</span>
+<picture><source type="image/webp" srcset="img/vivo-y27s/main.webp"><img class="cardimg" src="img/vivo-y27s/main.jpg" alt="Vivo Y27s" loading="lazy"></picture>
+<div class="cbody">
+<span class="cat">Smartphones</span>
+<p class="ct"><a href="phones/vivo-y27s.html">Vivo Y27s</a></p>
+<div class="price"><span class="prc" data-pkr="46999"><b class="pkrv">Rs 46,999</b> <span class="usdv">$170</span></span><span class="plabel">Official price · Pakistan</span></div><div class="spec">6.64&quot; display</div><div class="spec">Qualcomm SM6225 Snapdragon 680 4G</div><div class="spec">8 GB RAM</div><div class="spec">5000 mAh</div>
+<div class="spec">6.64&quot; display · Qualcomm SM6225 Snapdragon 680 4G · 8 GB RAM · 5000 mAh</div>
+<div class="btnrow"><a class="btn" href="phones/vivo-y27s.html">Full Specs</a>
+<a class="btn alt" href="compare.html?a=vivo-y27s">Compare</a></div>
 </div></div><div class="card" data-name="vivo y56 5g vivo smartphones" data-brand="Vivo" data-price="46999" data-year="2023">
 <span class="badge disc">Discontinued</span>
 <picture><source type="image/webp" srcset="img/vivo-y56-5g/main.webp"><img class="cardimg" src="img/vivo-y56-5g/main.jpg" alt="Vivo Y56 5G" loading="lazy"></picture>
@@ -998,6 +1048,16 @@
 <div class="spec">6.56&quot; display · Qualcomm SM6225 Snapdragon 680 4G · 4 / 6 GB RAM · 5000 mAh</div>
 <div class="btnrow"><a class="btn" href="phones/oppo-a76.html">Full Specs</a>
 <a class="btn alt" href="compare.html?a=oppo-a76">Compare</a></div>
+</div></div><div class="card" data-name="tecno pova neo 2 tecno smartphones" data-brand="Tecno" data-price="47999" data-year="2022">
+<span class="badge disc">Discontinued</span>
+<picture><source type="image/webp" srcset="img/tecno-pova-neo-2/main.webp"><img class="cardimg" src="img/tecno-pova-neo-2/main.jpg" alt="Tecno Pova Neo 2" loading="lazy"></picture>
+<div class="cbody">
+<span class="cat">Smartphones</span>
+<p class="ct"><a href="phones/tecno-pova-neo-2.html">Tecno Pova Neo 2</a></p>
+<div class="price"><span class="prc" data-pkr="47999"><b class="pkrv">Rs 47,999</b> <span class="usdv">$173</span></span><span class="plabel">Official price · Pakistan</span></div><div class="spec">6.82&quot; display</div><div class="spec">Mediatek MT6769Z Helio G85</div><div class="spec">4 / 6 GB RAM</div><div class="spec">7000 mAh</div>
+<div class="spec">6.82&quot; display · Mediatek MT6769Z Helio G85 · 4 / 6 GB RAM · 7000 mAh</div>
+<div class="btnrow"><a class="btn" href="phones/tecno-pova-neo-2.html">Full Specs</a>
+<a class="btn alt" href="compare.html?a=tecno-pova-neo-2">Compare</a></div>
 </div></div><div class="card" data-name="oneplus nord ce 2 5g oneplus smartphones" data-brand="OnePlus" data-price="47999" data-year="2022">
 <span class="badge disc">Discontinued</span>
 <picture><source type="image/webp" srcset="img/oneplus-nord-ce-2-5g/main.webp"><img class="cardimg" src="img/oneplus-nord-ce-2-5g/main.jpg" alt="OnePlus Nord Ce 2 5G" loading="lazy"></picture>
@@ -1038,6 +1098,16 @@
 <div class="spec">6.4&quot; display · Exynos 9820 · 6 / 8 / 12 GB RAM · 4100 mAh</div>
 <div class="btnrow"><a class="btn" href="phones/samsung-galaxy-s10+.html">Full Specs</a>
 <a class="btn alt" href="compare.html?a=samsung-galaxy-s10+">Compare</a></div>
+</div></div><div class="card" data-name="oppo a16e oppo smartphones" data-brand="Oppo" data-price="48999" data-year="2022">
+<span class="badge disc">Discontinued</span>
+<picture><source type="image/webp" srcset="img/oppo-a16e/main.webp"><img class="cardimg" src="img/oppo-a16e/main.jpg" alt="Oppo A16e" loading="lazy"></picture>
+<div class="cbody">
+<span class="cat">Smartphones</span>
+<p class="ct"><a href="phones/oppo-a16e.html">Oppo A16e</a></p>
+<div class="price"><span class="prc" data-pkr="48999"><b class="pkrv">Rs 48,999</b> <span class="usdv">$177</span></span><span class="plabel">Official price · Pakistan</span></div><div class="spec">6.52&quot; display</div><div class="spec">Mediatek MT6762D Helio P22</div><div class="spec">3 / 4 GB RAM</div><div class="spec">4230 mAh</div>
+<div class="spec">6.52&quot; display · Mediatek MT6762D Helio P22 · 3 / 4 GB RAM · 4230 mAh</div>
+<div class="btnrow"><a class="btn" href="phones/oppo-a16e.html">Full Specs</a>
+<a class="btn alt" href="compare.html?a=oppo-a16e">Compare</a></div>
 </div></div><div class="card" data-name="poco x5 5g poco smartphones" data-brand="Poco" data-price="48999" data-year="2023">
 <span class="badge disc">Discontinued</span>
 <picture><source type="image/webp" srcset="img/poco-x5-5g/main.webp"><img class="cardimg" src="img/poco-x5-5g/main.jpg" alt="Poco X5 5G" loading="lazy"></picture>
@@ -1478,6 +1548,16 @@
 <div class="spec">Mediatek Dimensity 6300 · 6 GB RAM · 5000 mAh</div>
 <div class="btnrow"><a class="btn" href="phones/realme-v60s.html">Full Specs</a>
 <a class="btn alt" href="compare.html?a=realme-v60s">Compare</a></div>
+</div></div><div class="card" data-name="oppo f19 pro oppo smartphones" data-brand="Oppo" data-price="49999" data-year="2021">
+<span class="badge disc">Discontinued</span>
+<picture><source type="image/webp" srcset="img/oppo-f19-pro/main.webp"><img class="cardimg" src="img/oppo-f19-pro/main.jpg" alt="Oppo F19 Pro" loading="lazy"></picture>
+<div class="cbody">
+<span class="cat">Smartphones</span>
+<p class="ct"><a href="phones/oppo-f19-pro.html">Oppo F19 Pro</a></p>
+<div class="price"><span class="prc" data-pkr="49999"><b class="pkrv">Rs 49,999</b> <span class="usdv">$181</span></span><span class="plabel">Official price · Pakistan</span></div><div class="spec">6.43&quot; display</div><div class="spec">Mediatek MT6779V Helio P95</div><div class="spec">8 GB RAM</div><div class="spec">4310 mAh</div>
+<div class="spec">6.43&quot; display · Mediatek MT6779V Helio P95 · 8 GB RAM · 4310 mAh</div>
+<div class="btnrow"><a class="btn" href="phones/oppo-f19-pro.html">Full Specs</a>
+<a class="btn alt" href="compare.html?a=oppo-f19-pro">Compare</a></div>
 </div></div><div class="card" data-name="motorola moto e30 motorola smartphones" data-brand="Motorola" data-price="49999" data-year="2021">
 <span class="badge disc">Discontinued</span>
 <picture><source type="image/webp" srcset="img/motorola-moto-e30/main.webp"><img class="cardimg" src="img/motorola-moto-e30/main.jpg" alt="Motorola Moto E30" loading="lazy"></picture>

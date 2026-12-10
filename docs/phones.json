@@ -3391,6 +3391,53 @@
   "pl": "Expected price"
  },
  {
+  "slug": "lava-bold-n4-5g",
+  "name": "Lava Bold N4 5G",
+  "brand": "Lava",
+  "cat": "Smartphones",
+  "price": 148,
+  "price_pkr": 40999,
+  "path": "phones/lava-bold-n4-5g.html",
+  "sb": 23,
+  "exp": 1,
+  "pl": "Expected price"
+ },
+ {
+  "slug": "lava-bold-n4-pro-4g",
+  "name": "Lava Bold N4 Pro (4G)",
+  "brand": "Lava",
+  "cat": "Smartphones",
+  "price": 112,
+  "price_pkr": 30999,
+  "path": "phones/lava-bold-n4-pro-4g.html",
+  "sb": 7,
+  "exp": 1,
+  "pl": "Expected price"
+ },
+ {
+  "slug": "motorola-moto-watch-ultra",
+  "name": "Motorola Moto Watch Ultra",
+  "brand": "Motorola",
+  "cat": "Smartwatches",
+  "price": 347,
+  "price_pkr": 95999,
+  "path": "smartwatches/motorola-moto-watch-ultra.html",
+  "sb": 7,
+  "exp": 1,
+  "pl": "Expected price"
+ },
+ {
+  "slug": "xiaomi-18-5g",
+  "name": "Xiaomi 18",
+  "brand": "Xiaomi",
+  "cat": "Smartphones",
+  "price": null,
+  "price_pkr": null,
+  "path": "phones/xiaomi-18-5g.html",
+  "sb": 1,
+  "exp": 1
+ },
+ {
   "slug": "samsung-galaxy-tab-s8",
   "name": "Samsung Galaxy Tab S8",
   "brand": "Samsung",

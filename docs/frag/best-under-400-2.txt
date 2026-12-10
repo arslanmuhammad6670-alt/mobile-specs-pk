@@ -1,4 +1,54 @@
-<div class="card" data-name="infinix hot 20s infinix smartphones" data-brand="Infinix" data-price="34999" data-year="2022">
+<div class="card" data-name="huawei ascend y511 huawei smartphones" data-brand="Huawei" data-price="33999" data-year="2013">
+<span class="badge disc">Discontinued</span>
+<picture><source type="image/webp" srcset="img/huawei-ascend-y511/main.webp"><img class="cardimg" src="img/huawei-ascend-y511/main.jpg" alt="Huawei Ascend Y511" loading="lazy"></picture>
+<div class="cbody">
+<span class="cat">Smartphones</span>
+<p class="ct"><a href="phones/huawei-ascend-y511.html">Huawei Ascend Y511</a></p>
+<div class="price"><span class="prc" data-pkr="33999"><b class="pkrv">Rs 33,999</b> <span class="usdv">$123</span></span><span class="plabel">Estimated price</span></div><div class="spec">4.5&quot; display</div><div class="spec">Mediatek MT6572</div><div class="spec">1730 mAh</div>
+<div class="spec">4.5&quot; display · Mediatek MT6572 · 1730 mAh</div>
+<div class="btnrow"><a class="btn" href="phones/huawei-ascend-y511.html">Full Specs</a>
+<a class="btn alt" href="compare.html?a=huawei-ascend-y511">Compare</a></div>
+</div></div><div class="card" data-name="nokia 6760 slide nokia smartphones" data-brand="Nokia" data-price="33999" data-year="2009">
+<span class="badge disc">Discontinued</span>
+<picture><source type="image/webp" srcset="img/nokia-6760-slide/main.webp"><img class="cardimg" src="img/nokia-6760-slide/main.jpg" alt="Nokia 6760 Slide" loading="lazy"></picture>
+<div class="cbody">
+<span class="cat">Smartphones</span>
+<p class="ct"><a href="phones/nokia-6760-slide.html">Nokia 6760 Slide</a></p>
+<div class="price"><span class="prc" data-pkr="33999"><b class="pkrv">Rs 33,999</b> <span class="usdv">$123</span></span><span class="plabel">Estimated price</span></div><div class="spec">2.4&quot; display</div><div class="spec">1500 mAh</div>
+<div class="spec">2.4&quot; display · 1500 mAh</div>
+<div class="btnrow"><a class="btn" href="phones/nokia-6760-slide.html">Full Specs</a>
+<a class="btn alt" href="compare.html?a=nokia-6760-slide">Compare</a></div>
+</div></div><div class="card" data-name="lg x charge lg smartphones" data-brand="LG" data-price="33999" data-year="2017">
+<span class="badge disc">Discontinued</span>
+<picture><source type="image/webp" srcset="img/lg-x-charge/main.webp"><img class="cardimg" src="img/lg-x-charge/main.jpg" alt="LG X Charge" loading="lazy"></picture>
+<div class="cbody">
+<span class="cat">Smartphones</span>
+<p class="ct"><a href="phones/lg-x-charge.html">LG X Charge</a></p>
+<div class="price"><span class="prc" data-pkr="33999"><b class="pkrv">Rs 33,999</b> <span class="usdv">$123</span></span><span class="plabel">Estimated price</span></div><div class="spec">Mediatek Helio MT6750</div><div class="spec">2 GB RAM</div><div class="spec">4500 mAh</div>
+<div class="spec">Mediatek Helio MT6750 · 2 GB RAM · 4500 mAh</div>
+<div class="btnrow"><a class="btn" href="phones/lg-x-charge.html">Full Specs</a>
+<a class="btn alt" href="compare.html?a=lg-x-charge">Compare</a></div>
+</div></div><div class="card" data-name="oneplus nord ce4 lite oneplus smartphones" data-brand="OnePlus" data-price="33999" data-year="2024">
+<span class="badge cont">Continued</span>
+<picture><source type="image/webp" srcset="img/oneplus-nord-ce4-lite/main.webp"><img class="cardimg" src="img/oneplus-nord-ce4-lite/main.jpg" alt="OnePlus Nord CE4 Lite" loading="lazy"></picture>
+<div class="cbody">
+<span class="cat">Smartphones</span>
+<p class="ct"><a href="phones/oneplus-nord-ce4-lite.html">OnePlus Nord CE4 Lite</a></p>
+<div class="price"><span class="prc" data-pkr="33999"><b class="pkrv">Rs 33,999</b> <span class="usdv">$123</span></span><span class="plabel">Estimated price</span></div><div class="spec">6.67&quot; display</div><div class="spec">Qualcomm SM6375 Snapdragon 695</div><div class="spec">8 GB RAM</div><div class="spec">5110 mAh</div>
+<div class="spec">6.67&quot; display · Qualcomm SM6375 Snapdragon 695 · 8 GB RAM · 5110 mAh</div>
+<div class="btnrow"><a class="btn" href="phones/oneplus-nord-ce4-lite.html">Full Specs</a>
+<a class="btn alt" href="compare.html?a=oneplus-nord-ce4-lite">Compare</a></div>
+</div></div><div class="card" data-name="tecno spark 20 tecno smartphones" data-brand="Tecno" data-price="34999" data-year="2023">
+<span class="badge cont">Continued</span>
+<picture><source type="image/webp" srcset="img/tecno-spark-20/main.webp"><img class="cardimg" src="img/tecno-spark-20/main.jpg" alt="Tecno Spark 20" loading="lazy"></picture>
+<div class="cbody">
+<span class="cat">Smartphones</span>
+<p class="ct"><a href="phones/tecno-spark-20.html">Tecno Spark 20</a></p>
+<div class="price"><span class="prc" data-pkr="34999"><b class="pkrv">Rs 34,999</b> <span class="usdv">$126</span></span><span class="plabel">Market price · Pakistan</span></div><div class="spec">IPS LCD</div><div class="spec">MediaTek Helio G85</div><div class="spec">4 GB / 8 GB RAM</div><div class="spec">5000 mAh</div>
+<div class="spec">8GB RAM sabse kam rate mein</div>
+<div class="btnrow"><a class="btn" href="phones/tecno-spark-20.html">Full Specs</a>
+<a class="btn alt" href="compare.html?a=tecno-spark-20">Compare</a></div>
+</div></div><div class="card" data-name="infinix hot 20s infinix smartphones" data-brand="Infinix" data-price="34999" data-year="2022">
 <span class="badge disc">Discontinued</span>
 <picture><source type="image/webp" srcset="img/infinix-hot-20s/main.webp"><img class="cardimg" src="img/infinix-hot-20s/main.jpg" alt="Infinix Hot 20S" loading="lazy"></picture>
 <div class="cbody">
@@ -1698,16 +1748,6 @@
 <div class="spec">6.57&quot; display · Qualcomm SM7250 Snapdragon 765G 5G · 6 / 8 GB RAM · 4160 mAh</div>
 <div class="btnrow"><a class="btn" href="phones/xiaomi-mi-10-lite-5g.html">Full Specs</a>
 <a class="btn alt" href="compare.html?a=xiaomi-mi-10-lite-5g">Compare</a></div>
-</div></div><div class="card" data-name="tecno camon 16 tecno smartphones" data-brand="Tecno" data-price="39999" data-year="2020">
-<span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/tecno-camon-16/main.webp"><img class="cardimg" src="img/tecno-camon-16/main.jpg" alt="Tecno Camon 16" loading="lazy"></picture>
-<div class="cbody">
-<span class="cat">Smartphones</span>
-<p class="ct"><a href="phones/tecno-camon-16.html">Tecno Camon 16</a></p>
-<div class="price"><span class="prc" data-pkr="39999"><b class="pkrv">Rs 39,999</b> <span class="usdv">$145</span></span><span class="plabel">Estimated price</span></div><div class="spec">6.8&quot; display</div><div class="spec">Mediatek MT6769V/CB Helio G70</div><div class="spec">4 / 6 GB RAM</div><div class="spec">5000 mAh</div>
-<div class="spec">6.8&quot; display · Mediatek MT6769V/CB Helio G70 · 4 / 6 GB RAM · 5000 mAh</div>
-<div class="btnrow"><a class="btn" href="phones/tecno-camon-16.html">Full Specs</a>
-<a class="btn alt" href="compare.html?a=tecno-camon-16">Compare</a></div>
 </div></div><div class="card" data-name="vivo y81i vivo smartphones" data-brand="Vivo" data-price="39999" data-year="2018">
 <span class="badge disc">Discontinued</span>
 <picture><source type="image/webp" srcset="img/vivo-y81i/main.webp"><img class="cardimg" src="img/vivo-y81i/main.jpg" alt="Vivo Y81i" loading="lazy"></picture>
@@ -2308,6 +2348,16 @@
 <div class="spec">108MP camera aur 120Hz screen kam qeemat mein</div>
 <div class="btnrow"><a class="btn" href="phones/tecno-spark-20-pro.html">Full Specs</a>
 <a class="btn alt" href="compare.html?a=tecno-spark-20-pro">Compare</a></div>
+</div></div><div class="card" data-name="lava bold n4 5g lava smartphones" data-brand="Lava" data-price="40999" data-year="2026">
+<span class="badge cont">Continued</span>
+<div class="cardph">📱</div>
+<div class="cbody">
+<span class="cat">Smartphones</span>
+<p class="ct"><a href="phones/lava-bold-n4-5g.html">Lava Bold N4 5G</a></p>
+<div class="price"><span class="prc" data-pkr="40999"><b class="pkrv">Rs 40,999</b> <span class="expw">(Expected)</span> <span class="usdv">$148</span></span><span class="plabel">Expected price · Pakistan (expected)</span></div><div class="spec">6.75&quot; HD+ 120Hz</div><div class="spec">Unisoc T8200</div><div class="spec">4 GB RAM</div><div class="spec">6000 mAh</div>
+<div class="spec">India mein launch ho gaya: 6.75&quot; 120Hz display, Unisoc T8200 aur 6,000 mAh battery wala budget 5G phone</div>
+<div class="btnrow"><a class="btn" href="phones/lava-bold-n4-5g.html">Full Specs</a>
+<a class="btn alt" href="compare.html?a=lava-bold-n4-5g">Compare</a></div>
 </div></div><div class="card" data-name="samsung galaxy s9 samsung smartphones" data-brand="Samsung" data-price="40999" data-year="2018">
 <span class="badge disc">Discontinued</span>
 <picture><source type="image/webp" srcset="img/samsung-galaxy-s9/main.webp"><img class="cardimg" src="img/samsung-galaxy-s9/main.jpg" alt="Samsung Galaxy S9" loading="lazy"></picture>
@@ -2808,16 +2858,6 @@
 <div class="spec">3.5&quot; display · 680 MHz ARM 11 · 1200 mAh</div>
 <div class="btnrow"><a class="btn" href="phones/nokia-n8.html">Full Specs</a>
 <a class="btn alt" href="compare.html?a=nokia-n8">Compare</a></div>
-</div></div><div class="card" data-name="vivo y27s vivo smartphones" data-brand="Vivo" data-price="46999" data-year="2023">
-<span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/vivo-y27s/main.webp"><img class="cardimg" src="img/vivo-y27s/main.jpg" alt="Vivo Y27s" loading="lazy"></picture>
-<div class="cbody">
-<span class="cat">Smartphones</span>
-<p class="ct"><a href="phones/vivo-y27s.html">Vivo Y27s</a></p>
-<div class="price"><span class="prc" data-pkr="46999"><b class="pkrv">Rs 46,999</b> <span class="usdv">$170</span></span><span class="plabel">Official price · Pakistan</span></div><div class="spec">6.64&quot; display</div><div class="spec">Qualcomm SM6225 Snapdragon 680 4G</div><div class="spec">8 GB RAM</div><div class="spec">5000 mAh</div>
-<div class="spec">6.64&quot; display · Qualcomm SM6225 Snapdragon 680 4G · 8 GB RAM · 5000 mAh</div>
-<div class="btnrow"><a class="btn" href="phones/vivo-y27s.html">Full Specs</a>
-<a class="btn alt" href="compare.html?a=vivo-y27s">Compare</a></div>
 </div></div><div class="card" data-name="huawei honor 7 huawei smartphones" data-brand="Huawei" data-price="42999" data-year="2015">
 <span class="badge disc">Discontinued</span>
 <picture><source type="image/webp" srcset="img/huawei-honor-7/main.webp"><img class="cardimg" src="img/huawei-honor-7/main.jpg" alt="Huawei Honor 7" loading="lazy"></picture>
@@ -3928,16 +3968,6 @@
 <div class="spec">2.4&quot; display · 369 MHz ARM 11 · 950 mAh</div>
 <div class="btnrow"><a class="btn" href="phones/nokia-6210-navigator.html">Full Specs</a>
 <a class="btn alt" href="compare.html?a=nokia-6210-navigator">Compare</a></div>
-</div></div><div class="card" data-name="tecno camon i4 tecno smartphones" data-brand="Tecno" data-price="45999" data-year="2019">
-<span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/tecno-camon-i4/main.webp"><img class="cardimg" src="img/tecno-camon-i4/main.jpg" alt="Tecno Camon I4" loading="lazy"></picture>
-<div class="cbody">
-<span class="cat">Smartphones</span>
-<p class="ct"><a href="phones/tecno-camon-i4.html">Tecno Camon I4</a></p>
-<div class="price"><span class="prc" data-pkr="45999"><b class="pkrv">Rs 45,999</b> <span class="usdv">$166</span></span><span class="plabel">Estimated price</span></div><div class="spec">6.2&quot; display</div><div class="spec">Mediatek MT6761 Helio A22</div><div class="spec">2 / 3 / 4 GB RAM</div><div class="spec">3500 mAh</div>
-<div class="spec">6.2&quot; display · Mediatek MT6761 Helio A22 · 2 / 3 / 4 GB RAM · 3500 mAh</div>
-<div class="btnrow"><a class="btn" href="phones/tecno-camon-i4.html">Full Specs</a>
-<a class="btn alt" href="compare.html?a=tecno-camon-i4">Compare</a></div>
 </div></div><div class="card" data-name="tecno spark 5 tecno smartphones" data-brand="Tecno" data-price="45999" data-year="2020">
 <span class="badge disc">Discontinued</span>
 <picture><source type="image/webp" srcset="img/tecno-spark-5/main.webp"><img class="cardimg" src="img/tecno-spark-5/main.jpg" alt="Tecno Spark 5" loading="lazy"></picture>
@@ -3968,34 +3998,4 @@
 <div class="spec">5.2&quot; display · Qualcomm MSM8994 Snapdragon 810 · 3 GB RAM · 2900 mAh</div>
 <div class="btnrow"><a class="btn" href="phones/sony-xperia-z5.html">Full Specs</a>
 <a class="btn alt" href="compare.html?a=sony-xperia-z5">Compare</a></div>
-</div></div><div class="card" data-name="tcl 20 se tcl smartphones" data-brand="TCL" data-price="45999" data-year="2021">
-<span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/tcl-20-se/main.webp"><img class="cardimg" src="img/tcl-20-se/main.jpg" alt="TCL 20 SE" loading="lazy"></picture>
-<div class="cbody">
-<span class="cat">Smartphones</span>
-<p class="ct"><a href="phones/tcl-20-se.html">TCL 20 SE</a></p>
-<div class="price"><span class="prc" data-pkr="45999"><b class="pkrv">Rs 45,999</b> <span class="usdv">$166</span></span><span class="plabel">Estimated price</span></div><div class="spec">6.82&quot; display</div><div class="spec">Qualcomm SM4250 Snapdragon 460</div><div class="spec">4 GB RAM</div><div class="spec">5000 mAh</div>
-<div class="spec">6.82&quot; display · Qualcomm SM4250 Snapdragon 460 · 4 GB RAM · 5000 mAh</div>
-<div class="btnrow"><a class="btn" href="phones/tcl-20-se.html">Full Specs</a>
-<a class="btn alt" href="compare.html?a=tcl-20-se">Compare</a></div>
-</div></div><div class="card" data-name="vivo y3s vivo smartphones" data-brand="Vivo" data-price="45999" data-year="2020">
-<span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/vivo-y3s/main.webp"><img class="cardimg" src="img/vivo-y3s/main.jpg" alt="Vivo Y3s" loading="lazy"></picture>
-<div class="cbody">
-<span class="cat">Smartphones</span>
-<p class="ct"><a href="phones/vivo-y3s.html">Vivo Y3s</a></p>
-<div class="price"><span class="prc" data-pkr="45999"><b class="pkrv">Rs 45,999</b> <span class="usdv">$166</span></span><span class="plabel">Estimated price</span></div><div class="spec">6.35&quot; display</div><div class="spec">Mediatek MT6765 Helio P35</div><div class="spec">3 / 4 GB RAM</div><div class="spec">5000 mAh</div>
-<div class="spec">6.35&quot; display · Mediatek MT6765 Helio P35 · 3 / 4 GB RAM · 5000 mAh</div>
-<div class="btnrow"><a class="btn" href="phones/vivo-y3s.html">Full Specs</a>
-<a class="btn alt" href="compare.html?a=vivo-y3s">Compare</a></div>
-</div></div><div class="card" data-name="vivo y21e vivo smartphones" data-brand="Vivo" data-price="45999" data-year="2022">
-<span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/vivo-y21e/main.webp"><img class="cardimg" src="img/vivo-y21e/main.jpg" alt="Vivo Y21e" loading="lazy"></picture>
-<div class="cbody">
-<span class="cat">Smartphones</span>
-<p class="ct"><a href="phones/vivo-y21e.html">Vivo Y21e</a></p>
-<div class="price"><span class="prc" data-pkr="45999"><b class="pkrv">Rs 45,999</b> <span class="usdv">$166</span></span><span class="plabel">Estimated price</span></div><div class="spec">6.51&quot; display</div><div class="spec">Qualcomm SM6225 Snapdragon 680 4G</div><div class="spec">3 GB RAM</div><div class="spec">5000 mAh</div>
-<div class="spec">6.51&quot; display · Qualcomm SM6225 Snapdragon 680 4G · 3 GB RAM · 5000 mAh</div>
-<div class="btnrow"><a class="btn" href="phones/vivo-y21e.html">Full Specs</a>
-<a class="btn alt" href="compare.html?a=vivo-y21e">Compare</a></div>
 </div></div>

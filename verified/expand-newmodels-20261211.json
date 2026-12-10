@@ -1,0 +1,81 @@
+[
+{
+"brand": "Xiaomi",
+"cat": "Smartwatches",
+"hl": [
+"1.54\" AMOLED 3000 nits",
+"Snapdragon W5 Gen 1",
+"ECG + EMG",
+"1200 mAh"
+],
+"name": "Xiaomi Watch 6",
+"price": 102999,
+"price_src": "approx",
+"rows": [
+[
+"Launch Year",
+"2026 (launched in China 10 December 2026 alongside Xiaomi 18; global / Pakistan launch not announced)"
+],
+[
+"Region",
+"China (first)"
+],
+[
+"Network",
+"eSIM (eSIM variant only)"
+],
+[
+"Body",
+"46 x 46 x 11.65 mm, 47 g (excluding strap); TC4 titanium alloy case, synthetic sapphire glass; 5ATM water resistant"
+],
+[
+"Display",
+"AMOLED, 1500 nits full-screen, 3000 nits local peak; 1.54 inches; 480 x 480 pixels"
+],
+[
+"OS",
+"HyperOS 4"
+],
+[
+"Chipset",
+"Qualcomm Snapdragon W5 Gen 1 + BES 2800 low-power chip"
+],
+[
+"Sensors",
+"Heart rate, SpO2, ECG, EMG (muscle gesture control), accelerometer, gyroscope, geomagnetic, barometer, ambient light; sleep and stress tracking; 150+ sports modes"
+],
+[
+"Wi-Fi",
+"Wi-Fi 2.4GHz"
+],
+[
+"Bluetooth",
+"5.4"
+],
+[
+"NFC",
+"Yes"
+],
+[
+"GPS",
+"GNSS (BeiDou, GPS, GLONASS, Galileo, QZSS)"
+],
+[
+"Battery",
+"1200 mAh; up to 7 days performance mode, up to 21 days power-saving mode"
+],
+[
+"Colors",
+"Vibrant Green, Gentian Blue (Bluetooth); Elephant Gray, Black (eSIM)"
+],
+[
+"Variants",
+"China: Bluetooth CNY 2,499; eSIM CNY 2,799"
+]
+],
+"slug": "xiaomi-watch-6",
+"source": "https://www.gsmarena.com/xiaomi_watch_6_unveiled_with_1200mah_battery_xiaomi_ai_glasses_also_launch-news-75861.php",
+"tag": "China mein launch ho gayi: 1.54\" AMOLED, titanium case, ECG/EMG sensors aur 1,200 mAh battery wali flagship smartwatch",
+"year": 2026
+}
+]

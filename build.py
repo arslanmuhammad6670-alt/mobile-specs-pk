@@ -317,11 +317,15 @@ EXPECTED_SLUGS = {"samsung-galaxy-z-fold8-ultra-5g", "samsung-galaxy-z-fold-wide
     # 9 Dec 2026, verified official INR 13,999 / 10,499 -> Expected at
     # INR x 3, floor ...999 = Rs 40,999 / 30,999; Motorola Moto Watch
     # Ultra (US USD 349.99 -> Expected at USD x 276.7, floor ...999 =
-    # Rs 95,999; India launch 9 Dec, India price pending); Xiaomi 18
-    # China launch 10 Dec 2026, price not announced yet (null). None
+    # Rs 95,999; India launch 9 Dec, India price pending). None
     # officially in Pakistan.
     "lava-bold-n4-5g", "lava-bold-n4-pro-4g", "motorola-moto-watch-ultra",
-    "xiaomi-18-5g"}
+    # nightly 2026-12-11: Xiaomi 18 finalised (China launch 10 Dec 2026,
+    # verified official CNY 5,499 -> Expected at CNY x 41.3907, floor
+    # ...999 = Rs 226,999) + Xiaomi Watch 6 added (China launch 10 Dec
+    # 2026, verified official CNY 2,499 -> Expected at CNY x 41.3907,
+    # floor ...999 = Rs 102,999); neither officially in Pakistan.
+    "xiaomi-18-5g", "xiaomi-watch-6"}
 for _d in ALL:
     _d["price_expected"] = _d["slug"] in EXPECTED_SLUGS
 

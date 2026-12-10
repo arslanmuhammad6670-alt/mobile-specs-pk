@@ -1,1 +1,354 @@
-[{"brand":"Lava","cat":"Smartphones","hl":["6.75\" HD+ 120Hz","Unisoc T8200","4 GB RAM","6000 mAh"],"name":"Lava Bold N4 5G","price":40999,"price_src":"approx","rows":[["Launch Year","2026 (launched in India 9 December 2026; sale from 18 December 2026 via Amazon)"],["Region","India"],["Network","GSM / HSPA / LTE / 5G"],["Body","IP64 dust and splash resistant; MIL-STD-810H drop and shock resistant; side-mounted fingerprint scanner"],["Display","LCD, 120Hz, 550 nits; 6.75 inches; HD+ resolution"],["OS","Android 16, Neo UI; 1 Android OS upgrade and 2 years of security updates promised; Vayu AI assistant"],["Chipset","Unisoc T8200"],["RAM","4 GB (+4 GB virtual RAM)"],["Storage","64 GB; microSDXC (expandable)"],["SIM","Dual SIM"],["Main Camera","13 MP"],["Selfie Camera","5 MP"],["Battery","6000 mAh"],["Charging","18W wired; charger in the box"],["Colors","Savage Black, Flex Silver"],["Variants","India: 4 GB / 64 GB INR 13,999 (launch offer INR 12,499)"]],"slug":"lava-bold-n4-5g","source":"https://www.gsmarena.com/lava_bold_n4_5g_and_bold_n4_pro_go_official-news-75827.php","tag":"India mein launch ho gaya: 6.75\" 120Hz display, Unisoc T8200 aur 6,000 mAh battery wala budget 5G phone","year":2026},{"brand":"Lava","cat":"Smartphones","hl":["6.75\" HD+ 90Hz","Unisoc T610","4 GB RAM","7000 mAh"],"name":"Lava Bold N4 Pro (4G)","price":30999,"price_src":"approx","rows":[["Launch Year","2026 (launched in India 9 December 2026; sale from 15 December 2026 via Amazon; 4G variant — not the Bold N4 Pro 5G launched in September 2026)"],["Region","India"],["Network","GSM / HSPA / LTE"],["Body","MIL-STD-810H drop and shock resistant; side-mounted fingerprint scanner"],["Display","LCD, 90Hz; 6.75 inches; HD+ resolution"],["OS","Android 16; 2 years of security updates promised"],["Chipset","Unisoc T610"],["RAM","4 GB (+4 GB virtual RAM)"],["Storage","64 GB; microSDXC (up to 512 GB)"],["SIM","Dual SIM"],["Main Camera","13 MP, LED flash"],["Selfie Camera","5 MP"],["Battery","7000 mAh"],["Charging","18W wired; charger in the box"],["Colors","Champagne Gold, Stardust Blue"],["Variants","India: 4 GB / 64 GB INR 10,499 (launch offer INR 9,499)"]],"slug":"lava-bold-n4-pro-4g","source":"https://www.gsmarena.com/lava_bold_n4_5g_and_bold_n4_pro_go_official-news-75827.php","tag":"India mein launch ho gaya: 7,000 mAh battery aur 6.75\" 90Hz display wala budget 4G phone (September wale 5G model se alag)","year":2026},{"brand":"Motorola","cat":"Smartwatches","hl":["1.5\" pOLED 2700 nits","Snapdragon W5+ Gen 1","LTE eSIM","2-day battery"],"name":"Motorola Moto Watch Ultra","price":95999,"price_src":"approx","rows":[["Launch Year","2026 (unveiled at IFA Berlin 3 September 2026, US sale from 10 September 2026; launched in India 9 December 2026, India price to be revealed later in December)"],["Region","Global (US, Europe, India)"],["Network","LTE (eSIM)"],["Body","46.26 x 12.1 mm, 51 g; stainless steel case; IP68 and 5ATM; Corning Gorilla Glass 3; microphone, speaker, physical crown button"],["Display","pOLED, 1-60Hz, 2700 nits peak, always-on; 1.5 inches; 466 x 466 pixels"],["OS","Wear OS 6; 2 OS upgrades promised"],["Chipset","Qualcomm Snapdragon W5+ Gen 1"],["RAM","2 GB"],["Storage","32 GB"],["Sensors","Heart rate, SpO2, sleep and activity tracking (Polar fitness platform)"],["Wi-Fi","Wi-Fi 802.11 a/b/g/n"],["Bluetooth","5.3, BLE"],["NFC","Yes"],["GPS","Dual-band GPS"],["Battery","550 mAh; up to 2 days active use (always-on display off)"],["Charging","Magnetic charging dock; 15-minute charge for up to 24 hours of active use (Motorola claim)"],["Colors","PANTONE Black Beauty (silicone and leather band variants)"],["Variants","US: USD 349.99; Europe: EUR 429; India price not announced yet"]],"slug":"motorola-moto-watch-ultra","source":"https://www.deccanherald.com/technology/motorola-signature-27-new-android-flagship-phone-and-moto-watch-ultra-launched-in-india-4247657","tag":"India mein bhi launch ho gaya: 1.5\" pOLED, LTE eSIM aur Polar health tracking wali premium smartwatch","year":2026},{"brand":"Xiaomi","cat":"Smartphones","hl":["6.4\" flat 4000 nits","Snapdragon 8 Elite Gen 6","Dual 200 MP Leica","7250 mAh"],"name":"Xiaomi 18","price":null,"price_src":"approx","rows":[["Launch Year","2026 (Upcoming — China launch 10 December 2026, 7 PM China time; global / Pakistan launch not announced)"],["Region","China (first)"],["Announced","Expected launch 10 December 2026 in China; pre-orders open in China"],["Body","Flat frame with curved edges; no rear display (unlike the 18 Pro models)"],["Display","Flat display, 4000 nits peak brightness, 0.99 mm equal bezels; 6.4 inches"],["Chipset","Qualcomm Snapdragon 8 Elite Gen 6"],["Main Camera","Triple rear camera with two 200 MP Leica sensors: 200 MP main + 200 MP periscope telephoto (1/1.56-inch, 75 mm, 3.2x optical zoom, 12.8x lossless zoom)"],["Battery","7250 mAh (28% silicon content, 928 Wh/L energy density)"],["Colors","White, Crushed Ice Purple"],["Variants","Price and memory configurations to be announced at the 10 December China launch (Xiaomi says it cannot be priced below CNY 5,699)"]],"slug":"xiaomi-18-5g","source":"https://www.techadvisor.com/article/3309530/xiaomi-18-launch-design-chipset-cameras-battery-confirmed.html","tag":"Upcoming — expected Dec 2026: China launch 10 December, dual 200MP Leica camera aur 7,250 mAh battery wala compact flagship","year":2026}]
+[
+{
+"brand": "Lava",
+"cat": "Smartphones",
+"hl": [
+"6.75\" HD+ 120Hz",
+"Unisoc T8200",
+"4 GB RAM",
+"6000 mAh"
+],
+"name": "Lava Bold N4 5G",
+"price": 40999,
+"price_src": "approx",
+"rows": [
+[
+"Launch Year",
+"2026 (launched in India 9 December 2026; sale from 18 December 2026 via Amazon)"
+],
+[
+"Region",
+"India"
+],
+[
+"Network",
+"GSM / HSPA / LTE / 5G"
+],
+[
+"Body",
+"IP64 dust and splash resistant; MIL-STD-810H drop and shock resistant; side-mounted fingerprint scanner"
+],
+[
+"Display",
+"LCD, 120Hz, 550 nits; 6.75 inches; HD+ resolution"
+],
+[
+"OS",
+"Android 16, Neo UI; 1 Android OS upgrade and 2 years of security updates promised; Vayu AI assistant"
+],
+[
+"Chipset",
+"Unisoc T8200"
+],
+[
+"RAM",
+"4 GB (+4 GB virtual RAM)"
+],
+[
+"Storage",
+"64 GB; microSDXC (expandable)"
+],
+[
+"SIM",
+"Dual SIM"
+],
+[
+"Main Camera",
+"13 MP"
+],
+[
+"Selfie Camera",
+"5 MP"
+],
+[
+"Battery",
+"6000 mAh"
+],
+[
+"Charging",
+"18W wired; charger in the box"
+],
+[
+"Colors",
+"Savage Black, Flex Silver"
+],
+[
+"Variants",
+"India: 4 GB / 64 GB INR 13,999 (launch offer INR 12,499)"
+]
+],
+"slug": "lava-bold-n4-5g",
+"source": "https://www.gsmarena.com/lava_bold_n4_5g_and_bold_n4_pro_go_official-news-75827.php",
+"tag": "India mein launch ho gaya: 6.75\" 120Hz display, Unisoc T8200 aur 6,000 mAh battery wala budget 5G phone",
+"year": 2026
+},
+{
+"brand": "Lava",
+"cat": "Smartphones",
+"hl": [
+"6.75\" HD+ 90Hz",
+"Unisoc T610",
+"4 GB RAM",
+"7000 mAh"
+],
+"name": "Lava Bold N4 Pro (4G)",
+"price": 30999,
+"price_src": "approx",
+"rows": [
+[
+"Launch Year",
+"2026 (launched in India 9 December 2026; sale from 15 December 2026 via Amazon; 4G variant — not the Bold N4 Pro 5G launched in September 2026)"
+],
+[
+"Region",
+"India"
+],
+[
+"Network",
+"GSM / HSPA / LTE"
+],
+[
+"Body",
+"MIL-STD-810H drop and shock resistant; side-mounted fingerprint scanner"
+],
+[
+"Display",
+"LCD, 90Hz; 6.75 inches; HD+ resolution"
+],
+[
+"OS",
+"Android 16; 2 years of security updates promised"
+],
+[
+"Chipset",
+"Unisoc T610"
+],
+[
+"RAM",
+"4 GB (+4 GB virtual RAM)"
+],
+[
+"Storage",
+"64 GB; microSDXC (up to 512 GB)"
+],
+[
+"SIM",
+"Dual SIM"
+],
+[
+"Main Camera",
+"13 MP, LED flash"
+],
+[
+"Selfie Camera",
+"5 MP"
+],
+[
+"Battery",
+"7000 mAh"
+],
+[
+"Charging",
+"18W wired; charger in the box"
+],
+[
+"Colors",
+"Champagne Gold, Stardust Blue"
+],
+[
+"Variants",
+"India: 4 GB / 64 GB INR 10,499 (launch offer INR 9,499)"
+]
+],
+"slug": "lava-bold-n4-pro-4g",
+"source": "https://www.gsmarena.com/lava_bold_n4_5g_and_bold_n4_pro_go_official-news-75827.php",
+"tag": "India mein launch ho gaya: 7,000 mAh battery aur 6.75\" 90Hz display wala budget 4G phone (September wale 5G model se alag)",
+"year": 2026
+},
+{
+"brand": "Motorola",
+"cat": "Smartwatches",
+"hl": [
+"1.5\" pOLED 2700 nits",
+"Snapdragon W5+ Gen 1",
+"LTE eSIM",
+"2-day battery"
+],
+"name": "Motorola Moto Watch Ultra",
+"price": 95999,
+"price_src": "approx",
+"rows": [
+[
+"Launch Year",
+"2026 (unveiled at IFA Berlin 3 September 2026, US sale from 10 September 2026; launched in India 9 December 2026, India price to be revealed later in December)"
+],
+[
+"Region",
+"Global (US, Europe, India)"
+],
+[
+"Network",
+"LTE (eSIM)"
+],
+[
+"Body",
+"46.26 x 12.1 mm, 51 g; stainless steel case; IP68 and 5ATM; Corning Gorilla Glass 3; microphone, speaker, physical crown button"
+],
+[
+"Display",
+"pOLED, 1-60Hz, 2700 nits peak, always-on; 1.5 inches; 466 x 466 pixels"
+],
+[
+"OS",
+"Wear OS 6; 2 OS upgrades promised"
+],
+[
+"Chipset",
+"Qualcomm Snapdragon W5+ Gen 1"
+],
+[
+"RAM",
+"2 GB"
+],
+[
+"Storage",
+"32 GB"
+],
+[
+"Sensors",
+"Heart rate, SpO2, sleep and activity tracking (Polar fitness platform)"
+],
+[
+"Wi-Fi",
+"Wi-Fi 802.11 a/b/g/n"
+],
+[
+"Bluetooth",
+"5.3, BLE"
+],
+[
+"NFC",
+"Yes"
+],
+[
+"GPS",
+"Dual-band GPS"
+],
+[
+"Battery",
+"550 mAh; up to 2 days active use (always-on display off)"
+],
+[
+"Charging",
+"Magnetic charging dock; 15-minute charge for up to 24 hours of active use (Motorola claim)"
+],
+[
+"Colors",
+"PANTONE Black Beauty (silicone and leather band variants)"
+],
+[
+"Variants",
+"US: USD 349.99; Europe: EUR 429; India price not announced yet"
+]
+],
+"slug": "motorola-moto-watch-ultra",
+"source": "https://www.deccanherald.com/technology/motorola-signature-27-new-android-flagship-phone-and-moto-watch-ultra-launched-in-india-4247657",
+"tag": "India mein bhi launch ho gaya: 1.5\" pOLED, LTE eSIM aur Polar health tracking wali premium smartwatch",
+"year": 2026
+},
+{
+"brand": "Xiaomi",
+"cat": "Smartphones",
+"hl": [
+"6.4\" AMOLED 120Hz 4000 nits",
+"Snapdragon 8 Elite Gen 6",
+"12/16 GB RAM",
+"7250 mAh"
+],
+"name": "Xiaomi 18",
+"price": 226999,
+"price_src": "approx",
+"rows": [
+[
+"Launch Year",
+"2026 (launched in China 10 December 2026; pre-orders open in China; global / Pakistan launch not announced)"
+],
+[
+"Region",
+"China (first)"
+],
+[
+"Network",
+"GSM / HSPA / LTE / 5G"
+],
+[
+"Body",
+"151.8 x 72 x 8.41 mm, 200 g; IP68 + IP69 dust and water resistant; under-display 3D ultrasonic fingerprint scanner"
+],
+[
+"Display",
+"AMOLED, 120Hz, 300Hz touch sampling, 4000 nits peak, HDR10+, Dolby Vision; 6.4 inches; 1120 x 2436 pixels"
+],
+[
+"OS",
+"Android 17, HyperOS 4"
+],
+[
+"Chipset",
+"Qualcomm Snapdragon 8 Elite Gen 6 (2 nm, up to 5 GHz)"
+],
+[
+"RAM",
+"12 / 16 GB LPDDR5X"
+],
+[
+"Storage",
+"256 / 512 GB / 1 TB UFS 4.1"
+],
+[
+"SIM",
+"Dual SIM"
+],
+[
+"Main Camera",
+"200 MP (f/1.67, 1/1.28-inch, OIS) + 200 MP periscope telephoto (f/2.6, 3.2x optical zoom, OIS) + 50 MP ultrawide (f/2.4, 102-degree FOV), Leica optics; 8K/30fps video"
+],
+[
+"Selfie Camera",
+"50 MP (f/2.2)"
+],
+[
+"Battery",
+"7250 mAh"
+],
+[
+"Charging",
+"100W wired; 50W wireless; 27W reverse wired charging"
+],
+[
+"Wi-Fi",
+"Wi-Fi 7"
+],
+[
+"Bluetooth",
+"6.0"
+],
+[
+"Sensors",
+"Ambient light (x2), proximity, accelerometer, gyroscope, e-compass, IR blaster"
+],
+[
+"Colors",
+"Black, Ice Purple, White"
+],
+[
+"Variants",
+"China: 12 GB / 256 GB CNY 5,499; 12 GB / 512 GB CNY 5,999; 16 GB / 512 GB CNY 6,499; 16 GB / 1 TB CNY 7,499"
+]
+],
+"slug": "xiaomi-18-5g",
+"source": "https://www.gadgets360.com/mobiles/news/xiaomi-18-price-launch-sale-date-specifications-features-12445224",
+"tag": "China mein launch ho gaya: 6.4\" AMOLED, Snapdragon 8 Elite Gen 6, dual 200MP Leica camera aur 7,250 mAh battery wala compact flagship",
+"year": 2026
+}
+]

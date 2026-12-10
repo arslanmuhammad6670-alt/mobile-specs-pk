@@ -312,7 +312,16 @@ EXPECTED_SLUGS = {"samsung-galaxy-z-fold8-ultra-5g", "samsung-galaxy-z-fold-wide
     # watch 2026-12-09: OnePlus Pad Go 2r India launch 9 Dec 2026,
     # verified official INR 36,999 (6/128 Wi-Fi) -> Expected at INR x 3
     # = 110,997, floor ...999 = Rs 109,999; not officially in Pakistan.
-    "oneplus-pad-go-2r"}
+    "oneplus-pad-go-2r",
+    # watch 2026-12-10: Lava Bold N4 5G + Bold N4 Pro (4G) India launch
+    # 9 Dec 2026, verified official INR 13,999 / 10,499 -> Expected at
+    # INR x 3, floor ...999 = Rs 40,999 / 30,999; Motorola Moto Watch
+    # Ultra (US USD 349.99 -> Expected at USD x 276.7, floor ...999 =
+    # Rs 95,999; India launch 9 Dec, India price pending); Xiaomi 18
+    # China launch 10 Dec 2026, price not announced yet (null). None
+    # officially in Pakistan.
+    "lava-bold-n4-5g", "lava-bold-n4-pro-4g", "motorola-moto-watch-ultra",
+    "xiaomi-18-5g"}
 for _d in ALL:
     _d["price_expected"] = _d["slug"] in EXPECTED_SLUGS
 

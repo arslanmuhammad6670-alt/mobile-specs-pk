@@ -1,14 +1,4 @@
-<div class="card" data-name="sony xperia z5 sony smartphones" data-brand="Sony" data-price="45999" data-year="2015">
-<span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/sony-xperia-z5/main.webp"><img class="cardimg" src="img/sony-xperia-z5/main.jpg" alt="Sony Xperia Z5" loading="lazy"></picture>
-<div class="cbody">
-<span class="cat">Smartphones</span>
-<p class="ct"><a href="phones/sony-xperia-z5.html">Sony Xperia Z5</a></p>
-<div class="price"><span class="prc" data-pkr="45999"><b class="pkrv">Rs 45,999</b> <span class="usdv">$166</span></span><span class="plabel">Estimated price</span></div><div class="spec">5.2&quot; display</div><div class="spec">Qualcomm MSM8994 Snapdragon 810</div><div class="spec">3 GB RAM</div><div class="spec">2900 mAh</div>
-<div class="spec">5.2&quot; display · Qualcomm MSM8994 Snapdragon 810 · 3 GB RAM · 2900 mAh</div>
-<div class="btnrow"><a class="btn" href="phones/sony-xperia-z5.html">Full Specs</a>
-<a class="btn alt" href="compare.html?a=sony-xperia-z5">Compare</a></div>
-</div></div><div class="card" data-name="tcl 20 se tcl smartphones" data-brand="TCL" data-price="45999" data-year="2021">
+<div class="card" data-name="tcl 20 se tcl smartphones" data-brand="TCL" data-price="45999" data-year="2021">
 <span class="badge disc">Discontinued</span>
 <picture><source type="image/webp" srcset="img/tcl-20-se/main.webp"><img class="cardimg" src="img/tcl-20-se/main.jpg" alt="TCL 20 SE" loading="lazy"></picture>
 <div class="cbody">
@@ -3038,6 +3028,16 @@
 <div class="spec">6.53&quot; display · Mediatek MT6771 Helio P70 · 4 / 6 GB RAM · 4000 mAh</div>
 <div class="btnrow"><a class="btn" href="phones/oppo-f11-pro.html">Full Specs</a>
 <a class="btn alt" href="compare.html?a=oppo-f11-pro">Compare</a></div>
+</div></div><div class="card" data-name="vivo y27 vivo smartphones" data-brand="Vivo" data-price="54999" data-year="2023">
+<span class="badge disc">Discontinued</span>
+<picture><source type="image/webp" srcset="img/vivo-y27/main.webp"><img class="cardimg" src="img/vivo-y27/main.jpg" alt="Vivo Y27" loading="lazy"></picture>
+<div class="cbody">
+<span class="cat">Smartphones</span>
+<p class="ct"><a href="phones/vivo-y27.html">Vivo Y27</a></p>
+<div class="price"><span class="prc" data-pkr="54999"><b class="pkrv">Rs 54,999</b> <span class="usdv">$199</span></span><span class="plabel">Official price · Pakistan</span></div><div class="spec">6.64&quot; display</div><div class="spec">Mediatek MT6769 Helio G85</div><div class="spec">6 / 8 GB RAM</div><div class="spec">5000 mAh</div>
+<div class="spec">6.64&quot; display · Mediatek MT6769 Helio G85 · 6 / 8 GB RAM · 5000 mAh</div>
+<div class="btnrow"><a class="btn" href="phones/vivo-y27.html">Full Specs</a>
+<a class="btn alt" href="compare.html?a=vivo-y27">Compare</a></div>
 </div></div><div class="card" data-name="samsung galaxy f36 samsung smartphones" data-brand="Samsung" data-price="54999" data-year="2025">
 <span class="badge cont">Continued</span>
 <picture><source type="image/webp" srcset="img/samsung-galaxy-f36-5g/main.webp"><img class="cardimg" src="img/samsung-galaxy-f36-5g/main.jpg" alt="Samsung Galaxy F36" loading="lazy"></picture>

@@ -5784,11 +5784,11 @@
   "name": "itel A300+",
   "brand": "itel",
   "cat": "Smartphones",
-  "price": 152,
-  "price_pkr": 41999,
+  "price": 155,
+  "price_pkr": 42999,
   "path": "phones/itel-a300-plus.html",
   "sb": 13,
-  "pl": "Estimated price"
+  "pl": "Market price"
  },
  {
   "slug": "honor-play20c",
@@ -22224,11 +22224,11 @@
   "name": "Vivo Y27",
   "brand": "Vivo",
   "cat": "Smartphones",
-  "price": 123,
-  "price_pkr": 33999,
+  "price": 199,
+  "price_pkr": 54999,
   "path": "phones/vivo-y27.html",
   "sb": 2,
-  "pl": "Estimated price"
+  "pl": "Official price"
  },
  {
   "slug": "honor-nic-an00",
@@ -22290,19 +22290,19 @@
   "name": "ZTE Blade A35e",
   "brand": "ZTE",
   "cat": "Smartphones",
-  "price": 90,
-  "price_pkr": 24999,
+  "price": 94,
+  "price_pkr": 25999,
   "path": "phones/zte-blade-a35e.html",
   "sb": 23,
-  "pl": "Estimated price"
+  "pl": "Official price"
  },
  {
   "slug": "motorola-edge-70-pro",
   "name": "Motorola Edge 70 Pro",
   "brand": "Motorola",
   "cat": "Smartphones",
-  "price": 632,
-  "price_pkr": 174999,
+  "price": 651,
+  "price_pkr": 179999,
   "path": "phones/motorola-edge-70-pro.html",
   "sb": 4,
   "pl": "Official price"
@@ -22400,33 +22400,33 @@
   "name": "Tecno Spark 6",
   "brand": "Tecno",
   "cat": "Smartphones",
-  "price": 123,
-  "price_pkr": 33999,
+  "price": 71,
+  "price_pkr": 19599,
   "path": "phones/tecno-spark-6.html",
   "sb": 18,
-  "pl": "Estimated price"
+  "pl": "Official price"
  },
  {
   "slug": "tecno-spark-7t",
   "name": "Tecno Spark 7t",
   "brand": "Tecno",
   "cat": "Smartphones",
-  "price": 112,
-  "price_pkr": 30999,
+  "price": 81,
+  "price_pkr": 22499,
   "path": "phones/tecno-spark-7t.html",
   "sb": 3,
-  "pl": "Estimated price"
+  "pl": "Official price"
  },
  {
   "slug": "tecno-pova-2",
   "name": "Tecno Pova 2",
   "brand": "Tecno",
   "cat": "Smartphones",
-  "price": 155,
-  "price_pkr": 42999,
+  "price": 105,
+  "price_pkr": 28999,
   "path": "phones/tecno-pova-2.html",
   "sb": 13,
-  "pl": "Estimated price"
+  "pl": "Official price"
  },
  {
   "slug": "tecno-phantom-x",
@@ -22466,11 +22466,11 @@
   "name": "Tecno Spark Go 2023",
   "brand": "Tecno",
   "cat": "Smartphones",
-  "price": 123,
-  "price_pkr": 33999,
+  "price": 112,
+  "price_pkr": 30999,
   "path": "phones/tecno-spark-go-2023.html",
   "sb": 14,
-  "pl": "Estimated price"
+  "pl": "Official price"
  },
  {
   "slug": "tecno-pova-5",
@@ -22554,11 +22554,11 @@
   "name": "Vivo V23 5G",
   "brand": "Vivo",
   "cat": "Smartphones",
-  "price": 672,
-  "price_pkr": 185999,
+  "price": 361,
+  "price_pkr": 99999,
   "path": "phones/vivo-v23-5g.html",
   "sb": 17,
-  "pl": "Estimated price"
+  "pl": "Official price"
  },
  {
   "slug": "vivo-x80-pro",

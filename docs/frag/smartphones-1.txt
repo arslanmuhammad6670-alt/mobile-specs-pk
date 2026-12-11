@@ -1,4 +1,14 @@
-<div class="card" data-name="honor win turbo honor smartphones" data-brand="Honor" data-price="105999" data-year="2026">
+<div class="card" data-name="honor turbo honor smartphones" data-brand="Honor" data-price="101999" data-year="2026">
+<span class="badge cont">Continued</span>
+<picture><source type="image/webp" srcset="img/honor-turbo-5g/main.webp"><img class="cardimg" src="img/honor-turbo-5g/main.jpg" alt="Honor Turbo" loading="lazy"></picture>
+<div class="cbody">
+<span class="cat">Smartphones</span>
+<p class="ct"><a href="phones/honor-turbo-5g.html">Honor Turbo</a></p>
+<div class="price"><span class="prc" data-pkr="101999"><b class="pkrv">Rs 101,999</b> <span class="usdv">$369</span></span><span class="plabel">Estimated price</span></div><div class="spec">6.79&quot; display</div><div class="spec">Qualcomm Snapdragon 6 Gen 4</div><div class="spec">8 GB RAM</div><div class="spec">8560 mAh</div>
+<div class="spec">6.79&quot; display · Qualcomm Snapdragon 6 Gen 4 · 8 GB RAM · 8560 mAh</div>
+<div class="btnrow"><a class="btn" href="phones/honor-turbo-5g.html">Full Specs</a>
+<a class="btn alt" href="compare.html?a=honor-turbo-5g">Compare</a></div>
+</div></div><div class="card" data-name="honor win turbo honor smartphones" data-brand="Honor" data-price="105999" data-year="2026">
 <span class="badge cont">Continued</span>
 <picture><source type="image/webp" srcset="img/honor-win-turbo-5g/main.webp"><img class="cardimg" src="img/honor-win-turbo-5g/main.jpg" alt="Honor Win Turbo" loading="lazy"></picture>
 <div class="cbody">
@@ -598,6 +608,16 @@
 <div class="spec">6.67&quot; display · Unisoc T7250 · 3 GB RAM · 5000 mAh</div>
 <div class="btnrow"><a class="btn" href="phones/infinix-smart-20-hd.html">Full Specs</a>
 <a class="btn alt" href="compare.html?a=infinix-smart-20-hd">Compare</a></div>
+</div></div><div class="card" data-name="itel a300x itel smartphones" data-brand="Itel" data-price="" data-year="2026">
+<span class="badge cont">Continued</span>
+<div class="cardph">📱</div>
+<div class="cbody">
+<span class="cat">Smartphones</span>
+<p class="ct"><a href="phones/itel-a300x.html">Itel A300x</a></p>
+<div class="price"><span class="usdv">Price not announced</span></div><div class="spec">6.6&quot; HD+ 90Hz</div><div class="spec">Unisoc S561</div><div class="spec">4/6 GB RAM</div><div class="spec">5000 mAh</div>
+<div class="spec">Upcoming — expected Dec 2026 (announced 9 Dec 2026 for global market; price not announced)</div>
+<div class="btnrow"><a class="btn" href="phones/itel-a300x.html">Full Specs</a>
+<a class="btn alt" href="compare.html?a=itel-a300x">Compare</a></div>
 </div></div><div class="card" data-name="lava bold n4 5g lava smartphones" data-brand="Lava" data-price="40999" data-year="2026">
 <span class="badge cont">Continued</span>
 <div class="cardph">📱</div>
@@ -1148,6 +1168,26 @@
 <div class="spec">6.72&quot; display · Mediatek Dimensity 7360 Super · 6 GB RAM · 7000 mAh</div>
 <div class="btnrow"><a class="btn" href="phones/oneplus-turbo-6xs-5g.html">Full Specs</a>
 <a class="btn alt" href="compare.html?a=oneplus-turbo-6xs-5g">Compare</a></div>
+</div></div><div class="card" data-name="oneplus turbo 7 oneplus smartphones" data-brand="OnePlus" data-price="" data-year="2026">
+<span class="badge cont">Continued</span>
+<div class="cardph">📱</div>
+<div class="cbody">
+<span class="cat">Smartphones</span>
+<p class="ct"><a href="phones/oneplus-turbo-7-5g.html">OnePlus Turbo 7</a></p>
+<div class="price"><span class="usdv">Price not announced</span></div><div class="spec">6.78&quot; 1.5K OLED</div><div class="spec">Dimensity 7500</div><div class="spec">50MP OIS</div><div class="spec">10000 mAh</div>
+<div class="spec">Upcoming — expected Dec 2026 (China launch confirmed; specs leaked, price not announced)</div>
+<div class="btnrow"><a class="btn" href="phones/oneplus-turbo-7-5g.html">Full Specs</a>
+<a class="btn alt" href="compare.html?a=oneplus-turbo-7-5g">Compare</a></div>
+</div></div><div class="card" data-name="oneplus turbo 7 pro oneplus smartphones" data-brand="OnePlus" data-price="" data-year="2026">
+<span class="badge cont">Continued</span>
+<div class="cardph">📱</div>
+<div class="cbody">
+<span class="cat">Smartphones</span>
+<p class="ct"><a href="phones/oneplus-turbo-7-pro-5g.html">OnePlus Turbo 7 Pro</a></p>
+<div class="price"><span class="usdv">Price not announced</span></div><div class="spec">6.78&quot; OLED 165/185Hz</div><div class="spec">Snapdragon 8 Gen 5</div><div class="spec">200MP camera</div><div class="spec">100W charging</div>
+<div class="spec">Upcoming — expected Dec 2026 (China launch confirmed, pre-orders open; price not announced)</div>
+<div class="btnrow"><a class="btn" href="phones/oneplus-turbo-7-pro-5g.html">Full Specs</a>
+<a class="btn alt" href="compare.html?a=oneplus-turbo-7-pro-5g">Compare</a></div>
 </div></div><div class="card" data-name="oppo a6 oppo smartphones" data-brand="Oppo" data-price="74999" data-year="2026">
 <span class="badge cont">Continued</span>
 <picture><source type="image/webp" srcset="img/oppo-a6-5g/main.webp"><img class="cardimg" src="img/oppo-a6-5g/main.jpg" alt="Oppo A6" loading="lazy"></picture>
@@ -2708,6 +2748,26 @@
 <div class="spec">6.9&quot; display · Mediatek Helio G81 · 4 GB RAM · 5200 mAh</div>
 <div class="btnrow"><a class="btn" href="phones/umidigi-g100x.html">Full Specs</a>
 <a class="btn alt" href="compare.html?a=umidigi-g100x">Compare</a></div>
+</div></div><div class="card" data-name="vivo s70 vivo smartphones" data-brand="Vivo" data-price="" data-year="2026">
+<span class="badge cont">Continued</span>
+<div class="cardph">📱</div>
+<div class="cbody">
+<span class="cat">Smartphones</span>
+<p class="ct"><a href="phones/vivo-s70-5g.html">Vivo S70</a></p>
+<div class="price"><span class="usdv">Price not announced</span></div><div class="spec">6.59&quot; AMOLED 144Hz</div><div class="spec">Dimensity 8450</div><div class="spec">12/16 GB RAM</div><div class="spec">7200 mAh</div>
+<div class="spec">Upcoming — expected 14 Dec 2026 (China launch confirmed; specs rumoured, price not announced)</div>
+<div class="btnrow"><a class="btn" href="phones/vivo-s70-5g.html">Full Specs</a>
+<a class="btn alt" href="compare.html?a=vivo-s70-5g">Compare</a></div>
+</div></div><div class="card" data-name="vivo s70 flagship edition vivo smartphones" data-brand="Vivo" data-price="" data-year="2026">
+<span class="badge cont">Continued</span>
+<div class="cardph">📱</div>
+<div class="cbody">
+<span class="cat">Smartphones</span>
+<p class="ct"><a href="phones/vivo-s70-flagship-edition-5g.html">Vivo S70 Flagship Edition</a></p>
+<div class="price"><span class="usdv">Price not announced</span></div><div class="spec">6.59&quot; 1.5K 144Hz</div><div class="spec">Snapdragon 8s Gen 4</div><div class="spec">64MP periscope</div><div class="spec">8000 mAh</div>
+<div class="spec">Upcoming — expected 14 Dec 2026 (China launch confirmed; specs leaked, price not announced)</div>
+<div class="btnrow"><a class="btn" href="phones/vivo-s70-flagship-edition-5g.html">Full Specs</a>
+<a class="btn alt" href="compare.html?a=vivo-s70-flagship-edition-5g">Compare</a></div>
 </div></div><div class="card" data-name="vivo x500 vivo smartphones" data-brand="Vivo" data-price="359999" data-year="2026">
 <span class="badge cont">Continued</span>
 <picture><source type="image/webp" srcset="img/vivo-x500/main.webp"><img class="cardimg" src="img/vivo-x500/main.jpg" alt="Vivo X500" loading="lazy"></picture>
@@ -3938,64 +3998,4 @@
 <div class="spec">6.83&quot; display · MediaTek Dimensity 9500M · 12 GB RAM · 9100 mAh</div>
 <div class="btnrow"><a class="btn" href="phones/vivo-iqoo-neo11-ultra-5g.html">Full Specs</a>
 <a class="btn alt" href="compare.html?a=vivo-iqoo-neo11-ultra-5g">Compare</a></div>
-</div></div><div class="card" data-name="vivo iqoo neo12 vivo smartphones" data-brand="Vivo" data-price="176999" data-year="2026">
-<span class="badge cont">Continued</span>
-<picture><source type="image/webp" srcset="img/vivo-iqoo-neo12-5g-(china)/main.webp"><img class="cardimg" src="img/vivo-iqoo-neo12-5g-(china)/main.jpg" alt="vivo iQOO Neo12" loading="lazy"></picture>
-<div class="cbody">
-<span class="cat">Smartphones</span>
-<p class="ct"><a href="phones/vivo-iqoo-neo12-5g-(china).html">vivo iQOO Neo12</a></p>
-<div class="price"><span class="prc" data-pkr="176999"><b class="pkrv">Rs 176,999</b> <span class="usdv">$640</span></span><span class="plabel">Estimated price</span></div><div class="spec">6.83&quot; display</div><div class="spec">Qualcomm SM8850-AC Snapdragon </div><div class="spec">12 GB RAM</div><div class="spec">9000 mAh</div>
-<div class="spec">6.83&quot; display · Qualcomm SM8850-AC Snapdragon  · 12 GB RAM · 9000 mAh</div>
-<div class="btnrow"><a class="btn" href="phones/vivo-iqoo-neo12-5g-(china).html">Full Specs</a>
-<a class="btn alt" href="compare.html?a=vivo-iqoo-neo12-5g-(china)">Compare</a></div>
-</div></div><div class="card" data-name="vivo iqoo z11 vivo smartphones" data-brand="Vivo" data-price="114999" data-year="2026">
-<span class="badge cont">Continued</span>
-<picture><source type="image/webp" srcset="img/vivo-iqoo-z11-5g/main.webp"><img class="cardimg" src="img/vivo-iqoo-z11-5g/main.jpg" alt="vivo iQOO Z11" loading="lazy"></picture>
-<div class="cbody">
-<span class="cat">Smartphones</span>
-<p class="ct"><a href="phones/vivo-iqoo-z11-5g.html">vivo iQOO Z11</a></p>
-<div class="price"><span class="prc" data-pkr="114999"><b class="pkrv">Rs 114,999</b> <span class="usdv">$416</span></span><span class="plabel">Estimated price</span></div><div class="spec">6.83&quot; display</div><div class="spec">Qualcomm Snapdragon 7s Gen 4</div><div class="spec">8 GB RAM</div><div class="spec">9020 mAh</div>
-<div class="spec">6.83&quot; display · Qualcomm Snapdragon 7s Gen 4 · 8 GB RAM · 9020 mAh</div>
-<div class="btnrow"><a class="btn" href="phones/vivo-iqoo-z11-5g.html">Full Specs</a>
-<a class="btn alt" href="compare.html?a=vivo-iqoo-z11-5g">Compare</a></div>
-</div></div><div class="card" data-name="vivo iqoo z11 (china) vivo smartphones" data-brand="Vivo" data-price="111999" data-year="2026">
-<span class="badge cont">Continued</span>
-<picture><source type="image/webp" srcset="img/vivo-iqoo-z11-5g-(china)/main-card.webp"><img class="cardimg" src="img/vivo-iqoo-z11-5g-(china)/main-card.jpg" alt="vivo iQOO Z11 (China)" loading="lazy"></picture>
-<div class="cbody">
-<span class="cat">Smartphones</span>
-<p class="ct"><a href="phones/vivo-iqoo-z11-5g-(china).html">vivo iQOO Z11 (China)</a></p>
-<div class="price"><span class="prc" data-pkr="111999"><b class="pkrv">Rs 111,999</b> <span class="expw">(Expected)</span> <span class="usdv">$405</span></span><span class="plabel">Expected price · Pakistan (expected)</span></div><div class="spec">6.83&quot; display</div><div class="spec">Dimensity 8500</div><div class="spec">16 GB RAM</div><div class="spec">9020 mAh</div>
-<div class="spec">6.83&quot; display · Dimensity 8500 · 16 GB RAM · 9020 mAh</div>
-<div class="btnrow"><a class="btn" href="phones/vivo-iqoo-z11-5g-(china).html">Full Specs</a>
-<a class="btn alt" href="compare.html?a=vivo-iqoo-z11-5g-(china)">Compare</a></div>
-</div></div><div class="card" data-name="vivo iqoo z11 (india) vivo smartphones" data-brand="Vivo" data-price="95999" data-year="2026">
-<span class="badge cont">Continued</span>
-<picture><source type="image/webp" srcset="img/vivo-iqoo-z11-5g-(india)/main.webp"><img class="cardimg" src="img/vivo-iqoo-z11-5g-(india)/main.jpg" alt="vivo iQOO Z11 (India)" loading="lazy"></picture>
-<div class="cbody">
-<span class="cat">Smartphones</span>
-<p class="ct"><a href="phones/vivo-iqoo-z11-5g-(india).html">vivo iQOO Z11 (India)</a></p>
-<div class="price"><span class="prc" data-pkr="95999"><b class="pkrv">Rs 95,999</b> <span class="usdv">$347</span></span><span class="plabel">Estimated price</span></div><div class="spec">6.83&quot; display</div><div class="spec">Mediatek Dimensity 7500 Turbo</div><div class="spec">6 GB RAM</div><div class="spec">7050 mAh</div>
-<div class="spec">6.83&quot; display · Mediatek Dimensity 7500 Turbo · 6 GB RAM · 7050 mAh</div>
-<div class="btnrow"><a class="btn" href="phones/vivo-iqoo-z11-5g-(india).html">Full Specs</a>
-<a class="btn alt" href="compare.html?a=vivo-iqoo-z11-5g-(india)">Compare</a></div>
-</div></div><div class="card" data-name="vivo iqoo z11 lite 44w vivo smartphones" data-brand="Vivo" data-price="60999" data-year="2026">
-<span class="badge cont">Continued</span>
-<picture><source type="image/webp" srcset="img/vivo-iqoo-z11-lite-5g/main.webp"><img class="cardimg" src="img/vivo-iqoo-z11-lite-5g/main.jpg" alt="vivo iQOO Z11 Lite 44W" loading="lazy"></picture>
-<div class="cbody">
-<span class="cat">Smartphones</span>
-<p class="ct"><a href="phones/vivo-iqoo-z11-lite-5g.html">vivo iQOO Z11 Lite 44W</a></p>
-<div class="price"><span class="prc" data-pkr="60999"><b class="pkrv">Rs 60,999</b> <span class="usdv">$220</span></span><span class="plabel">Estimated price</span></div><div class="spec">6.74&quot; display</div><div class="spec">Mediatek Dimensity 6300</div><div class="spec">4 GB RAM</div><div class="spec">6500 mAh</div>
-<div class="spec">6.74&quot; display · Mediatek Dimensity 6300 · 4 GB RAM · 6500 mAh</div>
-<div class="btnrow"><a class="btn" href="phones/vivo-iqoo-z11-lite-5g.html">Full Specs</a>
-<a class="btn alt" href="compare.html?a=vivo-iqoo-z11-lite-5g">Compare</a></div>
-</div></div><div class="card" data-name="vivo iqoo z11s vivo smartphones" data-brand="Vivo" data-price="70999" data-year="2026">
-<span class="badge cont">Continued</span>
-<picture><source type="image/webp" srcset="img/vivo-iqoo-z11s-5g-(china)/main-card.webp"><img class="cardimg" src="img/vivo-iqoo-z11s-5g-(china)/main-card.jpg" alt="vivo iQOO Z11S" loading="lazy"></picture>
-<div class="cbody">
-<span class="cat">Smartphones</span>
-<p class="ct"><a href="phones/vivo-iqoo-z11s-5g-(china).html">vivo iQOO Z11S</a></p>
-<div class="price"><span class="prc" data-pkr="70999"><b class="pkrv">Rs 70,999</b> <span class="usdv">$257</span></span><span class="plabel">Estimated price</span></div><div class="spec">6.83&quot; display</div><div class="spec">Mediatek Dimensity 7500</div><div class="spec">8 GB RAM</div><div class="spec">10000 mAh</div>
-<div class="spec">6.83&quot; display · Mediatek Dimensity 7500 · 8 GB RAM · 10000 mAh</div>
-<div class="btnrow"><a class="btn" href="phones/vivo-iqoo-z11s-5g-(china).html">Full Specs</a>
-<a class="btn alt" href="compare.html?a=vivo-iqoo-z11s-5g-(china)">Compare</a></div>
 </div></div>

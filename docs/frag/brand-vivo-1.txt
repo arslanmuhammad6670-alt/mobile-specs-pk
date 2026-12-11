@@ -1,4 +1,24 @@
-<div class="card" data-name="vivo y19s pro vivo smartphones" data-brand="Vivo" data-price="43999" data-year="2025">
+<div class="card" data-name="vivo s50 vivo smartphones" data-brand="Vivo" data-price="114999" data-year="2025">
+<span class="badge cont">Continued</span>
+<picture><source type="image/webp" srcset="../img/vivo-s50-5g/main.webp"><img class="cardimg" src="../img/vivo-s50-5g/main.jpg" alt="vivo S50" loading="lazy"></picture>
+<div class="cbody">
+<span class="cat">Smartphones</span>
+<p class="ct"><a href="../phones/vivo-s50-5g.html">vivo S50</a></p>
+<div class="price"><span class="prc" data-pkr="114999"><b class="pkrv">Rs 114,999</b> <span class="usdv">$416</span></span><span class="plabel">Estimated price</span></div><div class="spec">6.59&quot; display</div><div class="spec">Qualcomm SM8635 Snapdragon 8s </div><div class="spec">12 GB RAM</div><div class="spec">6500 mAh</div>
+<div class="spec">6.59&quot; display · Qualcomm SM8635 Snapdragon 8s  · 12 GB RAM · 6500 mAh</div>
+<div class="btnrow"><a class="btn" href="../phones/vivo-s50-5g.html">Full Specs</a>
+<a class="btn alt" href="../compare.html?a=vivo-s50-5g">Compare</a></div>
+</div></div><div class="card" data-name="vivo v40 lite 5g vivo smartphones" data-brand="Vivo" data-price="120999" data-year="2024">
+<span class="badge cont">Continued</span>
+<picture><source type="image/webp" srcset="../img/vivo-v40-lite-5g/main.webp"><img class="cardimg" src="../img/vivo-v40-lite-5g/main.jpg" alt="Vivo V40 Lite 5G" loading="lazy"></picture>
+<div class="cbody">
+<span class="cat">Smartphones</span>
+<p class="ct"><a href="../phones/vivo-v40-lite-5g.html">Vivo V40 Lite 5G</a></p>
+<div class="price"><span class="prc" data-pkr="120999"><b class="pkrv">Rs 120,999</b> <span class="usdv">$437</span></span><span class="plabel">Estimated price</span></div><div class="spec">6.78&quot; AMOLED 120Hz</div><div class="spec">Snapdragon 6 Gen 1</div><div class="spec">8 GB RAM</div><div class="spec">5500 mAh</div>
+<div class="spec">5500mAh battery aur Snapdragon 6 Gen 1 ke sath slim 5G mid-range</div>
+<div class="btnrow"><a class="btn" href="../phones/vivo-v40-lite-5g.html">Full Specs</a>
+<a class="btn alt" href="../compare.html?a=vivo-v40-lite-5g">Compare</a></div>
+</div></div><div class="card" data-name="vivo y19s pro vivo smartphones" data-brand="Vivo" data-price="43999" data-year="2025">
 <span class="badge cont">Continued</span>
 <picture><source type="image/webp" srcset="../img/vivo-y19s-pro/main.webp"><img class="cardimg" src="../img/vivo-y19s-pro/main.jpg" alt="Vivo Y19s Pro" loading="lazy"></picture>
 <div class="cbody">

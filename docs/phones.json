@@ -3439,6 +3439,66 @@
   "pl": "Expected price"
  },
  {
+  "slug": "vivo-s70-5g",
+  "name": "Vivo S70",
+  "brand": "Vivo",
+  "cat": "Smartphones",
+  "price": null,
+  "price_pkr": null,
+  "path": "phones/vivo-s70-5g.html",
+  "sb": 20
+ },
+ {
+  "slug": "vivo-s70-flagship-edition-5g",
+  "name": "Vivo S70 Flagship Edition",
+  "brand": "Vivo",
+  "cat": "Smartphones",
+  "price": null,
+  "price_pkr": null,
+  "path": "phones/vivo-s70-flagship-edition-5g.html",
+  "sb": 17
+ },
+ {
+  "slug": "oneplus-turbo-7-5g",
+  "name": "OnePlus Turbo 7",
+  "brand": "OnePlus",
+  "cat": "Smartphones",
+  "price": null,
+  "price_pkr": null,
+  "path": "phones/oneplus-turbo-7-5g.html",
+  "sb": 10
+ },
+ {
+  "slug": "oneplus-turbo-7-pro-5g",
+  "name": "OnePlus Turbo 7 Pro",
+  "brand": "OnePlus",
+  "cat": "Smartphones",
+  "price": null,
+  "price_pkr": null,
+  "path": "phones/oneplus-turbo-7-pro-5g.html",
+  "sb": 2
+ },
+ {
+  "slug": "realme-17-ultra-5g",
+  "name": "Realme 17 Ultra",
+  "brand": "Realme",
+  "cat": "Smartphones",
+  "price": null,
+  "price_pkr": null,
+  "path": "phones/realme-17-ultra-5g.html",
+  "sb": 8
+ },
+ {
+  "slug": "itel-a300x",
+  "name": "Itel A300x",
+  "brand": "Itel",
+  "cat": "Smartphones",
+  "price": null,
+  "price_pkr": null,
+  "path": "phones/itel-a300x.html",
+  "sb": 4
+ },
+ {
   "slug": "xiaomi-watch-6",
   "name": "Xiaomi Watch 6",
   "brand": "Xiaomi",

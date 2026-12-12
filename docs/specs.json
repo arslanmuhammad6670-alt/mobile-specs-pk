@@ -6929,6 +6929,26 @@
   "Colors": "Vibrant Green, Gentian Blue (Bluetooth); Elephant Gray, Black (eSIM)",
   "Variants": "China: Bluetooth CNY 2,499; eSIM CNY 2,799"
  },
+ "realme-17-5g": {
+  "Launch Year": "2027 (Upcoming — Realme 17 series officially teased by Realme India in December 2026; vanilla Realme 17 5G India launch tipped for January 2027, exact date not announced; Pakistan launch not announced; specs below are rumoured / tipped, final specs at launch)",
+  "Region": "India (tipped, model RMX6001 IN; also listed on Indonesia TKDN certification); other markets not announced",
+  "Network": "GSM / HSPA / LTE / 5G",
+  "Chipset": "MediaTek Dimensity 7400 or Dimensity 7500 (tipped, not confirmed)",
+  "RAM": "8 GB (tipped)",
+  "Storage": "128 GB (tipped)",
+  "Colors": "Frost Silver (tipped)",
+  "Variants": "Tipped: 8 GB / 128 GB, India price around INR 40,000; official price not announced"
+ },
+ "realme-17-pro-5g": {
+  "Launch Year": "2027 (Upcoming — Realme 17 series officially teased by Realme India in December 2026; Realme 17 Pro 5G India launch expected January 2027, exact date not announced; Pakistan launch not announced; specs below are rumoured / tipped, final specs at launch)",
+  "Region": "India (tipped, model RMX6680 IN, GCF certified); other markets not announced",
+  "Network": "GSM / HSPA / LTE / 5G",
+  "Chipset": "Qualcomm Snapdragon 7 Gen 4 (tipped, not confirmed)",
+  "RAM": "8 / 12 GB (tipped)",
+  "Storage": "256 GB (tipped; no 128 GB variant this time)",
+  "Colors": "Starship Silver, Starship Black (tipped)",
+  "Variants": "Tipped: 8 GB / 256 GB and 12 GB / 256 GB, India price around INR 60,000; official price not announced"
+ },
  "samsung-galaxy-tab-s8": {
   "Launch Year": "2022 (announced 2022, February 09)",
   "Region": "Global",

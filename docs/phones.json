@@ -3511,6 +3511,26 @@
   "pl": "Expected price"
  },
  {
+  "slug": "realme-17-5g",
+  "name": "Realme 17",
+  "brand": "Realme",
+  "cat": "Smartphones",
+  "price": null,
+  "price_pkr": null,
+  "path": "phones/realme-17-5g.html",
+  "sb": 0
+ },
+ {
+  "slug": "realme-17-pro-5g",
+  "name": "Realme 17 Pro",
+  "brand": "Realme",
+  "cat": "Smartphones",
+  "price": null,
+  "price_pkr": null,
+  "path": "phones/realme-17-pro-5g.html",
+  "sb": 5
+ },
+ {
   "slug": "samsung-galaxy-tab-s8",
   "name": "Samsung Galaxy Tab S8",
   "brand": "Samsung",

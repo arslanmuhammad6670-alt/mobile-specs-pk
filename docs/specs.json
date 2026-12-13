@@ -6949,6 +6949,41 @@
   "Colors": "Starship Silver, Starship Black (tipped)",
   "Variants": "Tipped: 8 GB / 256 GB and 12 GB / 256 GB, India price around INR 60,000; official price not announced"
  },
+ "oppo-reno17-5g": {
+  "Launch Year": "2026 (Upcoming — global launch tipped for 23 December 2026 from a countdown in leaked promotional material; Oppo has not officially confirmed the date, markets or price; Pakistan launch not announced; this is the global model CPH2975, separate from the Reno17 already on sale in China; specs below are rumoured / benchmark-listed, final specs at launch)",
+  "Region": "Global (model CPH2975; certified in Thailand NBTC, India BIS and Indonesia; India launch also tipped, possibly early January 2027)",
+  "Network": "GSM / HSPA / LTE / 5G",
+  "Display": "OLED, 120Hz; around 6.56 inches (rumoured; reports disagree on exact size)",
+  "Operating System": "Android 17, ColorOS (Geekbench listing)",
+  "Chipset": "Qualcomm Snapdragon 7 Gen 4 (Geekbench listing for CPH2975)",
+  "RAM": "12 GB (Geekbench listing; other variants rumoured)",
+  "Storage": "Up to 1 TB (rumoured)",
+  "Battery": "8,000 mAh (rumoured; reports disagree)",
+  "Charging": "80W wired (rumoured)",
+  "Variants": "Tipped India price around INR 80,000; official price not announced"
+ },
+ "oppo-reno17-f-5g": {
+  "Launch Year": "2026 (Upcoming — global launch tipped for 23 December 2026 alongside the Reno17, from a countdown in leaked promotional material; Oppo has not officially confirmed the date, markets or price; Pakistan launch not announced; specs below are rumoured, final specs at launch)",
+  "Region": "Global (model CPH3013; certified in India BIS, Thailand NBTC, Singapore IMDA and Indonesia; India naming not confirmed — one report tips it could arrive there as Reno17c)",
+  "Network": "GSM / HSPA / LTE / 5G",
+  "Display": "OLED; 6.57 inches (rumoured)",
+  "Chipset": "Not confirmed yet (reports conflict; Oppo has not announced it)",
+  "RAM": "Up to 12 GB (rumoured)",
+  "Storage": "Up to 512 GB (rumoured)",
+  "Colors": "Brown, White, Light Blue (leaked promotional images)",
+  "Variants": "Tipped India price around INR 50,000; official price not announced"
+ },
+ "honor-x90-pro-max-5g": {
+  "Launch Year": "2026 (Upcoming — China launch tentatively tipped for December 2026, possibly second half of the month; Honor has not officially confirmed the phone, date or price; global / Pakistan launch not announced; specs below are leaked, final specs at launch)",
+  "Region": "China (first; supports China 5G band n79; other markets not announced)",
+  "Network": "GSM / HSPA / LTE / 5G",
+  "Display": "6.96 inches, 1.5K resolution (leaked)",
+  "Chipset": "Mid-to-lower-range chipset, model not named in leaks",
+  "Battery": "About 13,500 mAh typical (13,300 mAh rated cell in China 3C certification; leaked)",
+  "Charging": "90W wired (leaked)",
+  "Colors": "Phantom Black, Moonlight White, festive red edition (leaked)",
+  "Variants": "Price not announced; predecessor Honor X80 Pro Max started at CNY 1,999 in China"
+ },
  "samsung-galaxy-tab-s8": {
   "Launch Year": "2022 (announced 2022, February 09)",
   "Region": "Global",

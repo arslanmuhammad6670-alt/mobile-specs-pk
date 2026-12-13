@@ -1,4 +1,34 @@
-<div class="card" data-name="htc wildfire htc smartphones" data-brand="HTC" data-price="27999" data-year="2010">
+<div class="card" data-name="htc gratia htc smartphones" data-brand="HTC" data-price="36999" data-year="2010">
+<span class="badge disc">Discontinued</span>
+<picture><source type="image/webp" srcset="img/htc-gratia/main-card.webp"><img class="cardimg" src="img/htc-gratia/main-card.jpg" alt="HTC Gratia" width="480" height="480" loading="lazy"></picture>
+<div class="cbody">
+<span class="cat">Smartphones</span>
+<p class="ct"><a href="phones/htc-gratia.html">HTC Gratia</a></p>
+<div class="price"><span class="prc" data-pkr="36999"><b class="pkrv">Rs 36,999</b> <span class="usdv">$134</span></span><span class="plabel">Estimated price</span></div><div class="spec">3.2&quot; display</div><div class="spec">Qualcomm MSM7227 Snapdragon S1</div><div class="spec">1200 mAh</div>
+<div class="spec">3.2&quot; display · Qualcomm MSM7227 Snapdragon S1 · 1200 mAh</div>
+<div class="btnrow"><a class="btn" href="phones/htc-gratia.html">Full Specs</a>
+<a class="btn alt" href="compare.html?a=htc-gratia">Compare</a></div>
+</div></div><div class="card" data-name="htc hd mini htc smartphones" data-brand="HTC" data-price="36999" data-year="2010">
+<span class="badge disc">Discontinued</span>
+<picture><source type="image/webp" srcset="img/htc-hd-mini/main-card.webp"><img class="cardimg" src="img/htc-hd-mini/main-card.jpg" alt="HTC Hd Mini" width="480" height="480" loading="lazy"></picture>
+<div class="cbody">
+<span class="cat">Smartphones</span>
+<p class="ct"><a href="phones/htc-hd-mini.html">HTC Hd Mini</a></p>
+<div class="price"><span class="prc" data-pkr="36999"><b class="pkrv">Rs 36,999</b> <span class="usdv">$134</span></span><span class="plabel">Estimated price</span></div><div class="spec">3.2&quot; display</div><div class="spec">Qualcomm MSM7227 Snapdragon S1</div><div class="spec">1200 mAh</div>
+<div class="spec">3.2&quot; display · Qualcomm MSM7227 Snapdragon S1 · 1200 mAh</div>
+<div class="btnrow"><a class="btn" href="phones/htc-hd-mini.html">Full Specs</a>
+<a class="btn alt" href="compare.html?a=htc-hd-mini">Compare</a></div>
+</div></div><div class="card" data-name="htc hd7 htc smartphones" data-brand="HTC" data-price="36999" data-year="2010">
+<span class="badge disc">Discontinued</span>
+<picture><source type="image/webp" srcset="img/htc-hd7/main-card.webp"><img class="cardimg" src="img/htc-hd7/main-card.jpg" alt="HTC Hd7" width="480" height="480" loading="lazy"></picture>
+<div class="cbody">
+<span class="cat">Smartphones</span>
+<p class="ct"><a href="phones/htc-hd7.html">HTC Hd7</a></p>
+<div class="price"><span class="prc" data-pkr="36999"><b class="pkrv">Rs 36,999</b> <span class="usdv">$134</span></span><span class="plabel">Estimated price</span></div><div class="spec">4.3&quot; display</div><div class="spec">Qualcomm QSD8250 Snapdragon S1</div><div class="spec">1230 mAh</div>
+<div class="spec">4.3&quot; display · Qualcomm QSD8250 Snapdragon S1 · 1230 mAh</div>
+<div class="btnrow"><a class="btn" href="phones/htc-hd7.html">Full Specs</a>
+<a class="btn alt" href="compare.html?a=htc-hd7">Compare</a></div>
+</div></div><div class="card" data-name="htc wildfire htc smartphones" data-brand="HTC" data-price="27999" data-year="2010">
 <span class="badge disc">Discontinued</span>
 <picture><source type="image/webp" srcset="img/htc-wildfire/main-card.webp"><img class="cardimg" src="img/htc-wildfire/main-card.jpg" alt="HTC Wildfire" width="480" height="480" loading="lazy"></picture>
 <div class="cbody">

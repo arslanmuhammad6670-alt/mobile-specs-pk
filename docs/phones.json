@@ -3531,6 +3531,36 @@
   "sb": 5
  },
  {
+  "slug": "oppo-reno17-5g",
+  "name": "Oppo Reno17",
+  "brand": "Oppo",
+  "cat": "Smartphones",
+  "price": null,
+  "price_pkr": null,
+  "path": "phones/oppo-reno17-5g.html",
+  "sb": 5
+ },
+ {
+  "slug": "oppo-reno17-f-5g",
+  "name": "Oppo Reno17 F",
+  "brand": "Oppo",
+  "cat": "Smartphones",
+  "price": null,
+  "price_pkr": null,
+  "path": "phones/oppo-reno17-f-5g.html",
+  "sb": 20
+ },
+ {
+  "slug": "honor-x90-pro-max-5g",
+  "name": "Honor X90 Pro Max",
+  "brand": "Honor",
+  "cat": "Smartphones",
+  "price": null,
+  "price_pkr": null,
+  "path": "phones/honor-x90-pro-max-5g.html",
+  "sb": 14
+ },
+ {
   "slug": "samsung-galaxy-tab-s8",
   "name": "Samsung Galaxy Tab S8",
   "brand": "Samsung",

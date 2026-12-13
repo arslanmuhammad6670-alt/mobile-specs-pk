@@ -23375,11 +23375,11 @@
   "name": "Xiaomi 11 Lite 5G Ne",
   "brand": "Xiaomi",
   "cat": "Smartphones",
-  "price": 217,
-  "price_pkr": 59999,
+  "price": 228,
+  "price_pkr": 62999,
   "path": "phones/xiaomi-11-lite-5g-ne.html",
   "sb": 12,
-  "pl": "Estimated price"
+  "pl": "Official price"
  },
  {
   "slug": "xiaomi-poco-x4-pro-5g",
@@ -23441,11 +23441,11 @@
   "name": "Huawei Y9a",
   "brand": "Huawei",
   "cat": "Smartphones",
-  "price": 224,
-  "price_pkr": 61999,
+  "price": 159,
+  "price_pkr": 44000,
   "path": "phones/huawei-y9a.html",
   "sb": 13,
-  "pl": "Estimated price"
+  "pl": "Official price"
  },
  {
   "slug": "huawei-mate-40-pro+",
@@ -23529,11 +23529,11 @@
   "name": "Nokia 5.3",
   "brand": "Nokia",
   "cat": "Smartphones",
-  "price": 325,
-  "price_pkr": 89999,
+  "price": 105,
+  "price_pkr": 28999,
   "path": "phones/nokia-5.3.html",
   "sb": 13,
-  "pl": "Estimated price"
+  "pl": "Official price"
  },
  {
   "slug": "nokia-6700-slide",
@@ -23683,11 +23683,11 @@
   "name": "Nokia 1.4",
   "brand": "Nokia",
   "cat": "Smartphones",
-  "price": 101,
-  "price_pkr": 27999,
+  "price": 61,
+  "price_pkr": 16900,
   "path": "phones/nokia-1.4.html",
   "sb": 10,
-  "pl": "Estimated price"
+  "pl": "Official price"
  },
  {
   "slug": "hmd-g11+",

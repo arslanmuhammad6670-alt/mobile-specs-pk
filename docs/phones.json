@@ -3561,6 +3561,16 @@
   "sb": 14
  },
  {
+  "slug": "honor-tablet-x10-note",
+  "name": "Honor Tablet X10 Note",
+  "brand": "Honor",
+  "cat": "Tablets",
+  "price": null,
+  "price_pkr": null,
+  "path": "tablets/honor-tablet-x10-note.html",
+  "sb": 1
+ },
+ {
   "slug": "samsung-galaxy-tab-s8",
   "name": "Samsung Galaxy Tab S8",
   "brand": "Samsung",

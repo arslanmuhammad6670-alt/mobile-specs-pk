@@ -3443,20 +3443,24 @@
   "name": "Vivo S70",
   "brand": "Vivo",
   "cat": "Smartphones",
-  "price": null,
-  "price_pkr": null,
+  "price": 510,
+  "price_pkr": 140999,
   "path": "phones/vivo-s70-5g.html",
-  "sb": 20
+  "sb": 20,
+  "exp": 1,
+  "pl": "Expected price"
  },
  {
   "slug": "vivo-s70-flagship-edition-5g",
   "name": "Vivo S70 Flagship Edition",
   "brand": "Vivo",
   "cat": "Smartphones",
-  "price": null,
-  "price_pkr": null,
+  "price": 596,
+  "price_pkr": 164999,
   "path": "phones/vivo-s70-flagship-edition-5g.html",
-  "sb": 17
+  "sb": 17,
+  "exp": 1,
+  "pl": "Expected price"
  },
  {
   "slug": "oneplus-turbo-7-5g",
@@ -23968,11 +23972,11 @@
   "name": "Tecno Camon 15",
   "brand": "Tecno",
   "cat": "Smartphones",
-  "price": 145,
-  "price_pkr": 39999,
+  "price": 78,
+  "price_pkr": 21499,
   "path": "phones/tecno-camon-15.html",
   "sb": 8,
-  "pl": "Estimated price"
+  "pl": "Official price"
  },
  {
   "slug": "tecno-camon-12-air",
@@ -23990,22 +23994,23 @@
   "name": "Tecno Pova",
   "brand": "Tecno",
   "cat": "Smartphones",
-  "price": 123,
-  "price_pkr": 33999,
+  "price": 86,
+  "price_pkr": 23799,
   "path": "phones/tecno-pova.html",
   "sb": 10,
-  "pl": "Estimated price"
+  "pl": "Official price"
  },
  {
   "slug": "tecno-spark-7-pro",
   "name": "Tecno Spark 7 Pro",
   "brand": "Tecno",
   "cat": "Smartphones",
-  "price": null,
-  "price_pkr": null,
+  "price": 82,
+  "price_pkr": 22699,
   "path": "phones/tecno-spark-7-pro.html",
   "sb": 17,
-  "unv": 1
+  "unv": 1,
+  "pl": "Official price"
  },
  {
   "slug": "tecno-camon-18",
@@ -24023,22 +24028,23 @@
   "name": "Tecno Spark 8 Pro",
   "brand": "Tecno",
   "cat": "Smartphones",
-  "price": 145,
-  "price_pkr": 39999,
+  "price": 159,
+  "price_pkr": 43999,
   "path": "phones/tecno-spark-8-pro.html",
   "sb": 0,
-  "pl": "Estimated price"
+  "pl": "Official price"
  },
  {
   "slug": "tecno-camon-19-neo",
   "name": "Tecno Camon 19 Neo",
   "brand": "Tecno",
   "cat": "Smartphones",
-  "price": null,
-  "price_pkr": null,
+  "price": 163,
+  "price_pkr": 44999,
   "path": "phones/tecno-camon-19-neo.html",
   "sb": 3,
-  "unv": 1
+  "unv": 1,
+  "pl": "Official price"
  },
  {
   "slug": "tecno-spark-9",
@@ -24089,11 +24095,11 @@
   "name": "Vivo V17",
   "brand": "Vivo",
   "cat": "Smartphones",
-  "price": 304,
-  "price_pkr": 83999,
+  "price": 199,
+  "price_pkr": 55000,
   "path": "phones/vivo-v17.html",
   "sb": 4,
-  "pl": "Estimated price"
+  "pl": "Official price"
  },
  {
   "slug": "honor-x6s",
@@ -24188,11 +24194,11 @@
   "name": "Vivo V21e",
   "brand": "Vivo",
   "cat": "Smartphones",
-  "price": 267,
-  "price_pkr": 73999,
+  "price": 170,
+  "price_pkr": 46999,
   "path": "phones/vivo-v21e.html",
   "sb": 17,
-  "pl": "Estimated price"
+  "pl": "Official price"
  },
  {
   "slug": "vivo-y12a",
@@ -24265,11 +24271,11 @@
   "name": "Vivo V27e",
   "brand": "Vivo",
   "cat": "Smartphones",
-  "price": 304,
-  "price_pkr": 83999,
+  "price": 361,
+  "price_pkr": 99999,
   "path": "phones/vivo-v27e.html",
   "sb": 7,
-  "pl": "Estimated price"
+  "pl": "Official price"
  },
  {
   "slug": "vivo-y78+",

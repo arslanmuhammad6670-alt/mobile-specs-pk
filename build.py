@@ -185,7 +185,11 @@ EXPECTED_SLUGS = {
     # nightly 2026-12-15: vivo S70 (China launch 14 Dec 2026, verified official
     # CNY 3,399) + S70 Flagship Edition (CNY 3,999) -> Expected at CNY x 41.49,
     # floor to ...999; neither officially in Pakistan.
-    "vivo-s70-5g", "vivo-s70-flagship-edition-5g","samsung-galaxy-z-fold8-ultra-5g", "samsung-galaxy-z-fold-wide-5g", "huawei-enjoy-100", "huawei-enjoy-100-pro", "huawei-enjoy-100-pro-max", "oneplus-15t-5g", "redmi-15-5g",
+    "vivo-s70-5g", "vivo-s70-flagship-edition-5g",
+    # watch 2026-12-15: Honor Magic9 Lite+ (Europe, early Italian retail
+    # EUR 699.90 / approx $765 -> Expected at USD x 276.7 = Rs 211,999);
+    # not officially in Pakistan.
+    "honor-magic9-lite-plus-5g","samsung-galaxy-z-fold8-ultra-5g", "samsung-galaxy-z-fold-wide-5g", "huawei-enjoy-100", "huawei-enjoy-100-pro", "huawei-enjoy-100-pro-max", "oneplus-15t-5g", "redmi-15-5g",
     # nightly 2026-11-09 (24 agent-flagged Expected + 3 Tab S8-series, never
     # officially launched in Pakistan; S8/S8+ now carry MobileInto PK expected
     # prices, S8 Ultra keeps its EUR conversion — see memory 2026-11-09)

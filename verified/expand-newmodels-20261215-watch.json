@@ -1,0 +1,152 @@
+[
+ {
+  "slug": "motorola-razr-flex-27-5g",
+  "name": "Motorola Razr Flex 27",
+  "brand": "Motorola",
+  "price": null,
+  "price_src": "approx",
+  "year": 2027,
+  "cat": "Smartphones",
+  "tag": "Upcoming — expected 6 Jan 2027 (CES 2027 unveiling officially teased by Motorola; name and specs rumoured, price not announced)",
+  "hl": [
+   "6.92\" foldable OLED (rumoured)",
+   "Snapdragon 8 Gen 5 (rumoured)",
+   "5,000 mAh (rumoured)",
+   "6 Jan 2027 (CES)"
+  ],
+  "source": "https://www.gsmarena.com/motorola_razr_flex_27_set_for_ces_2027_debut_new_leaked_images_compare_it_with_iphone_duo-news-75912.php",
+  "rows": [
+   [
+    "Launch Year",
+    "2027 (Upcoming — Motorola officially teased 'a whole new way to flex, coming soon. January 6, 2027' for CES 2027 on 14 December 2026; the Razr Flex 27 name is rumoured and not confirmed by Motorola; price and Pakistan launch not announced; specs below are leaked/rumoured, final specs at launch)"
+   ],
+   [
+    "Region",
+    "Global (CES 2027 unveiling; model XT2761 in certification filings; markets not announced)"
+   ],
+   [
+    "Network",
+    "GSM / HSPA / LTE / 5G (rumoured)"
+   ],
+   [
+    "Display",
+    "6.92 inches foldable OLED inner display, 1728 x 2364 pixels, 165Hz (rumoured); 4.97 inches OLED cover display, 1140 x 1736 pixels (rumoured)"
+   ],
+   [
+    "OS",
+    "Android 17 (certification filings)"
+   ],
+   [
+    "Chipset",
+    "Qualcomm Snapdragon 8 Gen 5 (rumoured; certification filings name SM8845)"
+   ],
+   [
+    "RAM",
+    "12 GB (rumoured)"
+   ],
+   [
+    "Storage",
+    "256 / 512 GB (rumoured)"
+   ],
+   [
+    "Main Camera",
+    "50 MP wide (OIS) + 50 MP ultrawide (rumoured)"
+   ],
+   [
+    "Selfie Camera",
+    "32 MP (rumoured)"
+   ],
+   [
+    "Battery",
+    "5,000 mAh (rumoured)"
+   ],
+   [
+    "Charging",
+    "25W wired, 15W wireless (rumoured)"
+   ],
+   [
+    "Variants",
+    "Price not announced; a Portuguese retailer listing around EUR 1,511 is reported as a likely placeholder, not an official price"
+   ]
+  ]
+ },
+ {
+  "slug": "honor-magic9-lite-plus-5g",
+  "name": "Honor Magic9 Lite+",
+  "brand": "Honor",
+  "price": null,
+  "price_src": "approx",
+  "year": 2027,
+  "cat": "Smartphones",
+  "tag": "Upcoming — expected Jan 2027 (official Honor UK page live; early sale in Italy at EUR 699.90; Pakistan launch not announced)",
+  "hl": [
+   "6.8\" OLED 120Hz",
+   "Snapdragon 6 Gen 5",
+   "9,530 mAh",
+   "108 MP OIS"
+  ],
+  "source": "https://www.honor.com/uk/phones/honor-magic9-lite-plus/",
+  "rows": [
+   [
+    "Launch Year",
+    "2027 (Upcoming — official launch expected January 2027; Honor's official UK product page is already live and the phone appeared on sale early at an Italian retailer in late November 2026; Pakistan launch not announced)"
+   ],
+   [
+    "Region",
+    "Europe / global (model BSN-NX1; official Honor UK page; early Italian retail listing; other markets not announced)"
+   ],
+   [
+    "Network",
+    "GSM / HSPA / LTE / 5G"
+   ],
+   [
+    "Display",
+    "6.8 inches OLED, 1280 x 2788 pixels, 120Hz, 1.5K resolution, up to 10,000 nits peak brightness (official Honor page; retailer listing)"
+   ],
+   [
+    "OS",
+    "Android 16 (retailer listing)"
+   ],
+   [
+    "Chipset",
+    "Qualcomm Snapdragon 6 Gen 5 (retailer listing; Honor official page says new Snapdragon 6 series)"
+   ],
+   [
+    "RAM",
+    "8 GB (retailer listing)"
+   ],
+   [
+    "Storage",
+    "256 GB (retailer listing; 512 GB variant also listed)"
+   ],
+   [
+    "Main Camera",
+    "108 MP wide, OIS, 1/1.67-inch sensor, 4K video (official Honor page) + 5 MP ultrawide (retailer listing)"
+   ],
+   [
+    "Selfie Camera",
+    "16 MP (retailer listing)"
+   ],
+   [
+    "Battery",
+    "9,530 mAh silicon-carbon (typical; rated 9,330 mAh, official Honor page)"
+   ],
+   [
+    "Charging",
+    "80W wired HONOR SuperCharge, 27W reverse charging (official Honor page)"
+   ],
+   [
+    "Body",
+    "162.2 x 77 x 8.1 mm, 203 g, IP68 / IP69 / IP69K (retailer listing; official Honor page)"
+   ],
+   [
+    "Colors",
+    "Reddish Brown, Dawn Gold, Midnight Black (official Honor page)"
+   ],
+   [
+    "Variants",
+    "8 GB / 256 GB EUR 699.90 at Italian retailer MediaWorld (early listing, approx $765); official price not announced; Pakistan price is Expected (converted)"
+   ]
+  ]
+ }
+]

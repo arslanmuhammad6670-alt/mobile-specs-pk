@@ -3575,6 +3575,28 @@
   "sb": 1
  },
  {
+  "slug": "motorola-razr-flex-27-5g",
+  "name": "Motorola Razr Flex 27",
+  "brand": "Motorola",
+  "cat": "Smartphones",
+  "price": null,
+  "price_pkr": null,
+  "path": "phones/motorola-razr-flex-27-5g.html",
+  "sb": 9
+ },
+ {
+  "slug": "honor-magic9-lite-plus-5g",
+  "name": "Honor Magic9 Lite+",
+  "brand": "Honor",
+  "cat": "Smartphones",
+  "price": 766,
+  "price_pkr": 211999,
+  "path": "phones/honor-magic9-lite-plus-5g.html",
+  "sb": 21,
+  "exp": 1,
+  "pl": "Expected price"
+ },
+ {
   "slug": "samsung-galaxy-tab-s8",
   "name": "Samsung Galaxy Tab S8",
   "brand": "Samsung",

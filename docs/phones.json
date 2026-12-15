@@ -24788,11 +24788,11 @@
   "name": "Motorola Edge 50 Ultra",
   "brand": "Motorola",
   "cat": "Smartphones",
-  "price": 925,
-  "price_pkr": 255999,
+  "price": 904,
+  "price_pkr": 249999,
   "path": "phones/motorola-edge-50-ultra.html",
   "sb": 23,
-  "pl": "Estimated price"
+  "pl": "Official price"
  },
  {
   "slug": "motorola-edge-50-neo",
@@ -24876,22 +24876,22 @@
   "name": "Xiaomi Poco F3",
   "brand": "Xiaomi",
   "cat": "Smartphones",
-  "price": 206,
-  "price_pkr": 56999,
+  "price": 217,
+  "price_pkr": 60000,
   "path": "phones/xiaomi-poco-f3.html",
   "sb": 19,
-  "pl": "Estimated price"
+  "pl": "Official price"
  },
  {
   "slug": "xiaomi-11t",
   "name": "Xiaomi 11t",
   "brand": "Xiaomi",
   "cat": "Smartphones",
-  "price": 202,
-  "price_pkr": 55999,
+  "price": 271,
+  "price_pkr": 74999,
   "path": "phones/xiaomi-11t.html",
   "sb": 23,
-  "pl": "Estimated price"
+  "pl": "Official price"
  },
  {
   "slug": "xiaomi-civi",
@@ -24997,11 +24997,11 @@
   "name": "Huawei Y9 (2019)",
   "brand": "Huawei",
   "cat": "Smartphones",
-  "price": 202,
-  "price_pkr": 55999,
+  "price": 116,
+  "price_pkr": 31999,
   "path": "phones/huawei-y9-(2019).html",
   "sb": 5,
-  "pl": "Estimated price"
+  "pl": "Official price"
  },
  {
   "slug": "huawei-mate-x",

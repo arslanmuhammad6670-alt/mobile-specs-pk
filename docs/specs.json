@@ -7033,6 +7033,37 @@
   "Colors": "Reddish Brown, Dawn Gold, Midnight Black (official Honor page)",
   "Variants": "8 GB / 256 GB EUR 699.90 at Italian retailer MediaWorld (early listing, approx $765); official price not announced; Pakistan price is Expected (converted)"
  },
+ "xiaomi-redmi-note-18-5g-(china)": {
+  "Launch Year": "2026 (Upcoming — Xiaomi officially confirmed the Redmi Note 18 series China launch on 22 December 2026, with pre-reservations open; price and Pakistan launch not announced; specs below are leaked/rumoured unless noted, final specs at launch)",
+  "Region": "China (model M077CE in China 3C certification; a global version with a smaller 8,100 mAh battery is rumoured but not announced)",
+  "Network": "GSM / HSPA / LTE / 5G (rumoured)",
+  "Display": "6.99 inches AMOLED, FHD+ resolution, 120Hz refresh rate (rumoured)",
+  "Chipset": "Qualcomm Snapdragon 4 Gen 4 (rumoured)",
+  "Main Camera": "50 MP main camera (50MP marking visible in Xiaomi's official teaser; dual-camera module)",
+  "Battery": "8,888 mAh (rumoured, China version; global version rumoured at 8,100 mAh)",
+  "Charging": "45W wired (China 3C certification)",
+  "Colors": "White, blue gradient (official teaser)",
+  "Variants": "Price not announced"
+ },
+ "xiaomi-redmi-note-18-pro-5g-(china)": {
+  "Launch Year": "2026 (Upcoming — Xiaomi officially confirmed the Redmi Note 18 series China launch on 22 December 2026, with pre-reservations open; price and Pakistan launch not announced; most specs not yet revealed, final specs at launch)",
+  "Region": "China (device M841EE in China 3C certification is believed to be this model; other markets not announced)",
+  "Network": "GSM / HSPA / LTE / 5G (rumoured)",
+  "Main Camera": "50 MP main camera (50MP marking visible in Xiaomi's official teaser)",
+  "Charging": "67W wired (China 3C certification listing believed to be this model)",
+  "Body": "Improved drop resistance and water resistance vs previous generation (Xiaomi's official teaser promise; exact ratings not announced)",
+  "Variants": "Price not announced"
+ },
+ "xiaomi-redmi-note-18-pro-max-5g-(china)": {
+  "Launch Year": "2026 (Upcoming — Xiaomi officially confirmed the Redmi Note 18 series China launch on 22 December 2026, including the first Pro Max in the Chinese Note line, with pre-reservations open; price and Pakistan launch not announced; specs below are leaked/rumoured unless noted, final specs at launch)",
+  "Region": "China (other markets not announced)",
+  "Network": "GSM / HSPA / LTE / 5G (rumoured)",
+  "Main Camera": "50 MP main camera (50MP marking visible in Xiaomi's official teaser; dual-camera module)",
+  "Battery": "Around 10,000 mAh (rumoured)",
+  "Colors": "Warm Clouds photochromic finish — cloudy white indoors, pink/orange patterns in sunlight (officially showcased by Xiaomi)",
+  "Body": "Improved drop resistance and water resistance vs previous generation (Xiaomi's official teaser promise; exact ratings not announced)",
+  "Variants": "Price not announced"
+ },
  "samsung-galaxy-tab-s8": {
   "Launch Year": "2022 (announced 2022, February 09)",
   "Region": "Global",

@@ -3597,6 +3597,36 @@
   "pl": "Expected price"
  },
  {
+  "slug": "xiaomi-redmi-note-18-5g-(china)",
+  "name": "Xiaomi Redmi Note 18 (China)",
+  "brand": "Xiaomi",
+  "cat": "Smartphones",
+  "price": null,
+  "price_pkr": null,
+  "path": "phones/xiaomi-redmi-note-18-5g-(china).html",
+  "sb": 15
+ },
+ {
+  "slug": "xiaomi-redmi-note-18-pro-5g-(china)",
+  "name": "Xiaomi Redmi Note 18 Pro (China)",
+  "brand": "Xiaomi",
+  "cat": "Smartphones",
+  "price": null,
+  "price_pkr": null,
+  "path": "phones/xiaomi-redmi-note-18-pro-5g-(china).html",
+  "sb": 5
+ },
+ {
+  "slug": "xiaomi-redmi-note-18-pro-max-5g-(china)",
+  "name": "Xiaomi Redmi Note 18 Pro Max (China)",
+  "brand": "Xiaomi",
+  "cat": "Smartphones",
+  "price": null,
+  "price_pkr": null,
+  "path": "phones/xiaomi-redmi-note-18-pro-max-5g-(china).html",
+  "sb": 17
+ },
+ {
   "slug": "samsung-galaxy-tab-s8",
   "name": "Samsung Galaxy Tab S8",
   "brand": "Samsung",

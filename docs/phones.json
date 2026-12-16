@@ -25478,11 +25478,11 @@
   "name": "Oppo R17 Pro",
   "brand": "Oppo",
   "cat": "Smartphones",
-  "price": 239,
-  "price_pkr": 65999,
+  "price": 289,
+  "price_pkr": 79999,
   "path": "phones/oppo-r17-pro.html",
   "sb": 13,
-  "pl": "Estimated price"
+  "pl": "Official price"
  },
  {
   "slug": "asus-zenfone-zoom",
@@ -25533,11 +25533,12 @@
   "name": "Tecno Pouvoir 4 Pro",
   "brand": "Tecno",
   "cat": "Smartphones",
-  "price": null,
-  "price_pkr": null,
+  "price": 80,
+  "price_pkr": 21999,
   "path": "phones/tecno-pouvoir-4-pro.html",
   "sb": 3,
-  "unv": 1
+  "unv": 1,
+  "pl": "Official price"
  },
  {
   "slug": "tecno-camon-11",
@@ -25577,11 +25578,11 @@
   "name": "Tecno Camon 15 Pro",
   "brand": "Tecno",
   "cat": "Smartphones",
-  "price": 246,
-  "price_pkr": 67999,
+  "price": 101,
+  "price_pkr": 27999,
   "path": "phones/tecno-camon-15-pro.html",
   "sb": 14,
-  "pl": "Estimated price"
+  "pl": "Official price"
  },
  {
   "slug": "tecno-spark-7p",
@@ -25742,11 +25743,11 @@
   "name": "Vivo X70 Pro",
   "brand": "Vivo",
   "cat": "Smartphones",
-  "price": 1164,
-  "price_pkr": 321999,
+  "price": 506,
+  "price_pkr": 139999,
   "path": "phones/vivo-x70-pro.html",
   "sb": 2,
-  "pl": "Estimated price"
+  "pl": "Official price"
  },
  {
   "slug": "vivo-iqoo-z5x",

@@ -3627,6 +3627,26 @@
   "sb": 17
  },
  {
+  "slug": "xiaomi-redmi-pad-3",
+  "name": "Xiaomi Redmi Pad 3",
+  "brand": "Xiaomi",
+  "cat": "Tablets",
+  "price": null,
+  "price_pkr": null,
+  "path": "tablets/xiaomi-redmi-pad-3.html",
+  "sb": 6
+ },
+ {
+  "slug": "honor-power3",
+  "name": "Honor Power3",
+  "brand": "Honor",
+  "cat": "Smartphones",
+  "price": null,
+  "price_pkr": null,
+  "path": "phones/honor-power3.html",
+  "sb": 9
+ },
+ {
   "slug": "samsung-galaxy-tab-s8",
   "name": "Samsung Galaxy Tab S8",
   "brand": "Samsung",

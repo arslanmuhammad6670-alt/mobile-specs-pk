@@ -7064,6 +7064,31 @@
   "Body": "Improved drop resistance and water resistance vs previous generation (Xiaomi's official teaser promise; exact ratings not announced)",
   "Variants": "Price not announced"
  },
+ "xiaomi-redmi-pad-3": {
+  "Launch Year": "2026 (Upcoming — Redmi has confirmed the China debut on 18 December 2026 and pre-orders are open through Xiaomi's official online store in China; price and Pakistan launch not announced; specs below are confirmed by Redmi unless marked rumoured, final specs at launch)",
+  "Region": "China (first; other markets not announced)",
+  "Network": "Wi-Fi and 4G versions reported in certification listings (rumoured)",
+  "Body": "Metal unibody construction, flat frame with rounded edges; pill-shaped rear camera module with a single sensor; IP52 dust and splash resistance (rumoured)",
+  "Display": "11 inches LCD, 2.5K resolution (2560 x 1600 pixels reported), 276 ppi, 600 nits peak brightness, TÜV Rheinland eye-care features (confirmed by Redmi; refresh rate not confirmed)",
+  "Chipset": "Not confirmed by Redmi yet (leaks point to MediaTek Helio G100)",
+  "RAM": "Up to 8 GB (rumoured)",
+  "Storage": "Up to 256 GB (rumoured)",
+  "Battery": "10000 mAh typical (confirmed by Redmi; up to 13 hours continuous video playback and up to 70 days standby claimed)",
+  "Colors": "Pink, dark grey, silver (official teaser posters)",
+  "Variants": "Price not announced; pricing expected at the 18 December 2026 China launch"
+ },
+ "honor-power3": {
+  "Launch Year": "2027 (Upcoming — Honor officially confirmed the Power3 at its Global Creator Festival in Shenzhen on 16 December 2026 and says reservations open on 14 January 2027; exact launch/sale date, price and Pakistan launch not announced; specs below are rumoured unless noted, final specs at launch)",
+  "Region": "China (first; other markets not announced)",
+  "Network": "GSM / HSPA / LTE / 5G (expected; not confirmed by Honor)",
+  "Body": "Horizontal rear camera module with three lenses and dual flashes, gold Power badge (shown by Honor); burgundy finish with matching frame",
+  "Display": "7 inches, 1.5K resolution (rumoured; not confirmed by Honor)",
+  "Chipset": "MediaTek Dimensity 8500 series (rumoured; not confirmed by Honor)",
+  "Battery": "Around 14000 mAh (rumoured; not confirmed by Honor — predecessor Honor Power2 has a 10080 mAh battery)",
+  "Charging": "90W wired (rumoured; not confirmed by Honor)",
+  "Colors": "Burgundy (shown by Honor)",
+  "Variants": "Price not announced"
+ },
  "samsung-galaxy-tab-s8": {
   "Launch Year": "2022 (announced 2022, February 09)",
   "Region": "Global",

@@ -6215,7 +6215,7 @@
 ],
 "name": "ZTE Nubia Neo 2 5G",
 "price": null,
-"price_src": "approx",
+"price_src": "https://priceoye.pk/mobiles/zte/zte-nubia-neo-2-5g",
 "price_unverified": true,
 "rows": [
 [
@@ -8160,7 +8160,7 @@
 ],
 "name": "OnePlus Nord",
 "price": 49999,
-"price_src": "approx",
+"price_src": "https://priceoye.pk/mobiles/oneplus/oneplus-nord",
 "rows": [
 [
 "Launch Year",
@@ -8251,7 +8251,7 @@
 ],
 "name": "OnePlus Nord Ce 5G",
 "price": 70999,
-"price_src": "approx",
+"price_src": "https://priceoye.pk/mobiles/oneplus/oneplus-nord-ce-5g",
 "rows": [
 [
 "Launch Year",

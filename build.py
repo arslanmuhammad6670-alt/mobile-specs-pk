@@ -182,6 +182,7 @@ if os.path.exists(_pf):
 # for the Enjoy 100 series + OnePlus 15T: CNY x 41.48); display it
 # labelled "Expected" everywhere the PKR price appears. ----
 EXPECTED_SLUGS = {
+    "oneplus-turbo-7-5g", "oneplus-turbo-7-pro-5g",  # nightly 2026-12-18: China launch 17 Dec, CNY 2,999/4,299 x41.3 Expected
     # nightly 2026-12-15: vivo S70 (China launch 14 Dec 2026, verified official
     # CNY 3,399) + S70 Flagship Edition (CNY 3,999) -> Expected at CNY x 41.49,
     # floor to ...999; neither officially in Pakistan.

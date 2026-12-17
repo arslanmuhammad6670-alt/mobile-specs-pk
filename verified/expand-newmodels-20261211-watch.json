@@ -193,22 +193,22 @@
   "brand": "OnePlus",
   "cat": "Smartphones",
   "hl": [
-   "6.78\" 1.5K OLED",
-   "Dimensity 7500",
+   "6.78\" 1.5K OLED 165Hz",
+   "Dimensity 7550 Super",
    "50MP OIS",
-   "10000 mAh"
+   "10000 mAh 80W"
   ],
   "name": "OnePlus Turbo 7",
-  "price": null,
+  "price": 123999,
   "price_src": "approx",
   "rows": [
    [
     "Launch Year",
-    "2026 (Upcoming — OnePlus has confirmed a China launch in December 2026, exact date not announced; global / Pakistan launch not announced; specs below are leaked)"
+    "2026 (launched in China 17 December 2026; sales from 18 December 2026; global / Pakistan launch not announced)"
    ],
    [
     "Region",
-    "China (first); India launch rumoured under a Nord name (not confirmed)"
+    "China only (so far)"
    ],
    [
     "Network",
@@ -216,62 +216,66 @@
    ],
    [
     "Body",
-    "IP69 dust and water resistant (leaked)"
+    "Plastic frame, fiberglass back"
    ],
    [
     "Display",
-    "OLED, 144Hz; 6.78 inches; 1.5K resolution (leaked)"
+    "LTPS OLED, 165Hz, 1800 nits HBM; 6.78 inches; 1.5K resolution"
    ],
    [
     "Chipset",
-    "MediaTek Dimensity 7500 (Geekbench listing)"
+    "MediaTek Dimensity 7550 Super"
    ],
    [
     "RAM",
-    "12 GB (Geekbench listing)"
+    "8 / 12 GB"
+   ],
+   [
+    "Storage",
+    "256 / 512 GB"
    ],
    [
     "Main Camera",
-    "50 MP (OIS) (leaked)"
+    "50 MP (OIS)"
    ],
    [
     "Battery",
-    "10000 mAh single-cell with Oppo Glacier Battery power management chip (latest leak; earlier leaks said around 9000 mAh)"
+    "10000 mAh silicon-anode (Glacier Battery)"
    ],
    [
     "Charging",
-    "80W wired (certification listing)"
+    "80W wired, bypass charging"
    ],
    [
     "Variants",
-    "Not announced; price not announced"
+    "8GB+256GB CNY 2,999 (China list price); up to 12GB+512GB"
    ]
   ],
   "slug": "oneplus-turbo-7-5g",
-  "source": "https://www.gadgets360.com/mobiles/news/oneplus-turbo-7-10000mah-battery-capacity-oppo-power-chip-details-12443452",
-  "tag": "Upcoming — expected Dec 2026 (China launch confirmed; specs leaked, price not announced)",
+  "source": "https://www.notebookcheck.net/OnePlus-launches-smartphone-with-200-MP-camera-large-9-000-mAh-battery-and-185-Hz-display.1481754.0.html",
+  "tag": "China launch 17 Dec 2026 — not officially launched in Pakistan",
   "year": 2026
  },
  {
   "brand": "OnePlus",
   "cat": "Smartphones",
   "hl": [
-   "6.78\" OLED 165/185Hz",
+   "6.78\" LTPO OLED 165/185Hz",
    "Snapdragon 8 Gen 5",
-   "200MP camera",
-   "100W charging"
+   "200MP OIS",
+   "9000 mAh 100W"
   ],
   "name": "OnePlus Turbo 7 Pro",
-  "price": null,
+  "price": 177999,
   "price_src": "approx",
   "rows": [
    [
     "Launch Year",
-    "2026 (Upcoming — OnePlus has confirmed a China launch in December 2026 and pre-orders are open in China, exact date not announced; global / Pakistan launch not announced)"
+    "2026 (launched in China 17 December 2026; sales from 18 December 2026; global / Pakistan launch not announced)"
    ],
    [
     "Region",
-    "China (first)"
+    "China only (so far)"
    ],
    [
     "Network",
@@ -279,52 +283,60 @@
    ],
    [
     "Body",
-    "Metal frame, Crystal Shield Glass protection, square rear camera module, 50:50 weight distribution (confirmed by OnePlus); optional Wind God Armor cooling case with fan powered via rear pogo pins; IP68/IP69 (leaked)"
+    "Metal frame, Crystal Shield Glass; IP69K; bundled Wind God Armor cooling-fan case (32g, pogo-pin powered)"
    ],
    [
     "Display",
-    "Flat OLED, 165Hz system-wide and up to 185Hz in supported games (confirmed); 6.78 inches; 1.5K resolution (leaked)"
+    "LTPO OLED, 165Hz system-wide / 185Hz in supported games, 2000 nits HBM; 6.78 inches; 2772 x 1272 pixels"
    ],
    [
     "OS",
-    "Android 17 (Geekbench listing)"
+    "Android 17, ColorOS 17"
    ],
    [
     "Chipset",
-    "Qualcomm Snapdragon 8 Gen 5 (Geekbench listing)"
+    "Qualcomm Snapdragon 8 Gen 5"
    ],
    [
     "RAM",
-    "12 GB (Geekbench listing)"
+    "12 / 16 GB LPDDR5X"
+   ],
+   [
+    "Storage",
+    "256 / 512 GB UFS 4.1"
    ],
    [
     "Main Camera",
-    "200 MP (OIS) + ultrawide (leaked)"
+    "200 MP (OIS) + 8 MP ultrawide"
+   ],
+   [
+    "Selfie Camera",
+    "16 MP"
    ],
    [
     "Battery",
-    "Around 10000 mAh (leaked; not confirmed by OnePlus)"
+    "9000 mAh (Glacier Battery)"
    ],
    [
     "Charging",
-    "100W wired (China 3C certification, model PYP110)"
+    "100W wired, bypass charging"
    ],
    [
     "Sensors",
-    "Fingerprint (under display, ultrasonic) (leaked)"
+    "Fingerprint (under display, ultrasonic)"
    ],
    [
     "Colors",
-    "Obsidian Gray, Victory Purple, Light Chaser White (confirmed by OnePlus)"
+    "Decisive Purple, Obsidian Gray, Chasing Light White"
    ],
    [
     "Variants",
-    "Not announced; price not announced"
+    "12GB+256GB CNY 4,299; 16GB+256GB CNY 4,699; 12GB+512GB CNY 5,099; 16GB+512GB CNY 5,499 (China list prices)"
    ]
   ],
   "slug": "oneplus-turbo-7-pro-5g",
-  "source": "https://www.gsmarena.com/oneplus_turbo_7_pros_design_and_colors_revealed_to_offer_a_pin_connected_fan-news-75855.php",
-  "tag": "Upcoming — expected Dec 2026 (China launch confirmed, pre-orders open; price not announced)",
+  "source": "https://www.notebookcheck.net/OnePlus-launches-smartphone-with-200-MP-camera-large-9-000-mAh-battery-and-185-Hz-display.1481754.0.html",
+  "tag": "China launch 17 Dec 2026 — not officially launched in Pakistan",
   "year": 2026
  },
  {

@@ -3467,20 +3467,24 @@
   "name": "OnePlus Turbo 7",
   "brand": "OnePlus",
   "cat": "Smartphones",
-  "price": null,
-  "price_pkr": null,
+  "price": 448,
+  "price_pkr": 123999,
   "path": "phones/oneplus-turbo-7-5g.html",
-  "sb": 10
+  "sb": 10,
+  "exp": 1,
+  "pl": "Expected price"
  },
  {
   "slug": "oneplus-turbo-7-pro-5g",
   "name": "OnePlus Turbo 7 Pro",
   "brand": "OnePlus",
   "cat": "Smartphones",
-  "price": null,
-  "price_pkr": null,
+  "price": 643,
+  "price_pkr": 177999,
   "path": "phones/oneplus-turbo-7-pro-5g.html",
-  "sb": 2
+  "sb": 2,
+  "exp": 1,
+  "pl": "Expected price"
  },
  {
   "slug": "realme-17-ultra-5g",
@@ -25983,11 +25987,12 @@
   "name": "ZTE Nubia Neo 2 5G",
   "brand": "ZTE",
   "cat": "Smartphones",
-  "price": null,
-  "price_pkr": null,
+  "price": 199,
+  "price_pkr": 54999,
   "path": "phones/zte-nubia-neo-2-5g.html",
   "sb": 6,
-  "unv": 1
+  "unv": 1,
+  "pl": "Official price"
  },
  {
   "slug": "honor-play-4t-pro",
@@ -26215,22 +26220,22 @@
   "name": "OnePlus Nord",
   "brand": "OnePlus",
   "cat": "Smartphones",
-  "price": 181,
-  "price_pkr": 49999,
+  "price": 325,
+  "price_pkr": 90000,
   "path": "phones/oneplus-nord.html",
   "sb": 19,
-  "pl": "Estimated price"
+  "pl": "Official price"
  },
  {
   "slug": "oneplus-nord-ce-5g",
   "name": "OnePlus Nord Ce 5G",
   "brand": "OnePlus",
   "cat": "Smartphones",
-  "price": 257,
-  "price_pkr": 70999,
+  "price": 253,
+  "price_pkr": 69999,
   "path": "phones/oneplus-nord-ce-5g.html",
   "sb": 0,
-  "pl": "Estimated price"
+  "pl": "Official price"
  },
  {
   "slug": "oneplus-nord-2-5g",

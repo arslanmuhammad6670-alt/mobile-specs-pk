@@ -27103,11 +27103,11 @@
   "name": "Nokia C12 Pro",
   "brand": "Nokia",
   "cat": "Smartphones",
-  "price": 90,
-  "price_pkr": 24999,
+  "price": 83,
+  "price_pkr": 22999,
   "path": "phones/nokia-c12-pro.html",
   "sb": 11,
-  "pl": "Estimated price"
+  "pl": "Official price"
  },
  {
   "slug": "sony-xperia-5",

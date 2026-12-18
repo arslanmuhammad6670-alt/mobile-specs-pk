@@ -3635,10 +3635,12 @@
   "name": "Xiaomi Redmi Pad 3",
   "brand": "Xiaomi",
   "cat": "Tablets",
-  "price": null,
-  "price_pkr": null,
+  "price": 267,
+  "price_pkr": 73999,
   "path": "tablets/xiaomi-redmi-pad-3.html",
-  "sb": 6
+  "sb": 6,
+  "exp": 1,
+  "pl": "Expected price"
  },
  {
   "slug": "honor-power3",

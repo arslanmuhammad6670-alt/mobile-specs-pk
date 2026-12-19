@@ -27553,11 +27553,11 @@
   "name": "Tecno Camon 16 Premier",
   "brand": "Tecno",
   "cat": "Smartphones",
-  "price": 257,
-  "price_pkr": 70999,
+  "price": 145,
+  "price_pkr": 39999,
   "path": "phones/tecno-camon-16-premier.html",
   "sb": 3,
-  "pl": "Estimated price"
+  "pl": "Official price"
  },
  {
   "slug": "tecno-pop-5-pro",
@@ -27619,11 +27619,11 @@
   "name": "Tecno Phantom V Flip",
   "brand": "Tecno",
   "cat": "Smartphones",
-  "price": 528,
-  "price_pkr": 145999,
+  "price": 723,
+  "price_pkr": 199999,
   "path": "phones/tecno-phantom-v-flip.html",
   "sb": 1,
-  "pl": "Estimated price"
+  "pl": "Official price"
  },
  {
   "slug": "vivo-x5pro",

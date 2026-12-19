@@ -7058,13 +7058,15 @@
   "Variants": "Price not announced"
  },
  "xiaomi-redmi-note-18-pro-max-5g-(china)": {
-  "Launch Year": "2026 (Upcoming — Xiaomi officially confirmed the Redmi Note 18 series China launch on 22 December 2026, including the first Pro Max in the Chinese Note line, with pre-reservations open; price and Pakistan launch not announced; specs below are leaked/rumoured unless noted, final specs at launch)",
+  "Launch Year": "2026 (Upcoming — Xiaomi officially confirmed the Redmi Note 18 series China launch on 22 December 2026, including the first Pro Max in the Chinese Note line, with pre-reservations open; price and Pakistan launch not announced; battery, charging, display protection and IP ratings officially confirmed by Redmi on 19 December 2026, remaining specs leaked/rumoured unless noted, final specs at launch)",
   "Region": "China (other markets not announced)",
   "Network": "GSM / HSPA / LTE / 5G (rumoured)",
+  "Display": "AMOLED, 1.5K resolution, Gorilla Glass Victus 2 protection (officially confirmed by Redmi; size/refresh rate not yet confirmed)",
   "Main Camera": "50 MP main camera (50MP marking visible in Xiaomi's official teaser; dual-camera module)",
-  "Battery": "Around 10,000 mAh (rumoured)",
-  "Colors": "Warm Clouds photochromic finish — cloudy white indoors, pink/orange patterns in sunlight (officially showcased by Xiaomi)",
-  "Body": "Improved drop resistance and water resistance vs previous generation (Xiaomi's official teaser promise; exact ratings not announced)",
+  "Battery": "10,080 mAh (officially confirmed by Redmi — largest battery in a Redmi smartphone; rated to keep at least 80% capacity after 1,600 charge cycles)",
+  "Charging": "67W wired, 22.5W reverse wired (officially confirmed by Redmi)",
+  "Colors": "Crystal Red (deep red with star-like texture), Sunny Sky (photochromic clouds that appear in sunlight; earlier showcased as Warm Clouds), among other colour options (officially confirmed by Redmi)",
+  "Body": "IP66, IP68, IP69 and IP69K dust/water resistance (officially confirmed by Redmi); improved drop resistance vs previous generation (Xiaomi)",
   "Variants": "Price not announced"
  },
  "xiaomi-redmi-pad-3": {
@@ -7097,6 +7099,15 @@
   "Charging": "90W wired (rumoured; not confirmed by Honor)",
   "Colors": "Burgundy (shown by Honor)",
   "Variants": "Price not announced"
+ },
+ "oppo-a7-ultra": {
+  "Launch Year": "2026 (Upcoming — Oppo officially confirmed the A7 Ultra China launch on 24 December 2026, with reservations open in China and a two-year battery warranty for reserving buyers; price and Pakistan / global launch not announced; specs below are reported unless noted, final specs at launch)",
+  "Region": "China (model PNC110 in China MIIT certification; other markets not announced)",
+  "Battery": "12,000 mAh-class (about 11,900 mAh typical, 11,640 mAh rated in certification data; Glacier battery management chip reported)",
+  "Charging": "80W wired (reported)",
+  "Body": "Extreme drop resistance / reinforced shock-resistant structure (Oppo teaser theme); horizontal pill-shaped rear camera module (certification images)",
+  "Colors": "Purple (certification images; full colour list not announced)",
+  "Variants": "Price not announced; chipset, display and camera details not yet revealed by Oppo"
  },
  "samsung-galaxy-tab-s8": {
   "Launch Year": "2022 (announced 2022, February 09)",

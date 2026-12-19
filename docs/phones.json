@@ -3653,6 +3653,16 @@
   "sb": 9
  },
  {
+  "slug": "oppo-a7-ultra",
+  "name": "Oppo A7 Ultra (China)",
+  "brand": "Oppo",
+  "cat": "Smartphones",
+  "price": null,
+  "price_pkr": null,
+  "path": "phones/oppo-a7-ultra.html",
+  "sb": 12
+ },
+ {
   "slug": "samsung-galaxy-tab-s8",
   "name": "Samsung Galaxy Tab S8",
   "brand": "Samsung",

@@ -1,4 +1,14 @@
-<div class="card" data-name="vivo v21e 5g vivo smartphones" data-brand="Vivo" data-price="95999" data-year="2021">
+<div class="card" data-name="vivo v21e vivo smartphones" data-brand="Vivo" data-price="46999" data-year="2021">
+<span class="badge disc">Discontinued</span>
+<picture><source type="image/webp" srcset="img/vivo-v21e/main-card.webp"><img class="cardimg" src="img/vivo-v21e/main-card.jpg" alt="Vivo V21e" width="480" height="480" loading="lazy"></picture>
+<div class="cbody">
+<span class="cat">Smartphones</span>
+<p class="ct"><a href="phones/vivo-v21e.html">Vivo V21e</a></p>
+<div class="price"><span class="prc" data-pkr="46999"><b class="pkrv">Rs 46,999</b> <span class="usdv">$170</span></span><span class="plabel">Official price · Pakistan</span></div><div class="spec">6.44&quot; display</div><div class="spec">Qualcomm SM7125 Snapdragon 720G</div><div class="spec">8 GB RAM</div><div class="spec">4000 mAh</div>
+<div class="spec">6.44&quot; display · Qualcomm SM7125 Snapdragon 720G · 8 GB RAM · 4000 mAh</div>
+<div class="btnrow"><a class="btn" href="phones/vivo-v21e.html">Full Specs</a>
+<a class="btn alt" href="compare.html?a=vivo-v21e">Compare</a></div>
+</div></div><div class="card" data-name="vivo v21e 5g vivo smartphones" data-brand="Vivo" data-price="95999" data-year="2021">
 <span class="badge disc">Discontinued</span>
 <picture><source type="image/webp" srcset="img/vivo-v21e-5g/main-card.webp"><img class="cardimg" src="img/vivo-v21e-5g/main-card.jpg" alt="Vivo V21e 5G" width="480" height="480" loading="lazy"></picture>
 <div class="cbody">
@@ -3988,14 +3998,4 @@
 <div class="spec">6.57&quot; display · Qualcomm SM7250 Snapdragon 765G 5G · 6 / 8 GB RAM · 4160 mAh</div>
 <div class="btnrow"><a class="btn" href="phones/xiaomi-mi-10-youth-5g.html">Full Specs</a>
 <a class="btn alt" href="compare.html?a=xiaomi-mi-10-youth-5g">Compare</a></div>
-</div></div><div class="card" data-name="xiaomi mi 10t xiaomi smartphones" data-brand="Xiaomi" data-price="64999" data-year="2020">
-<span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/xiaomi-mi-10t/main-card.webp"><img class="cardimg" src="img/xiaomi-mi-10t/main-card.jpg" alt="Xiaomi Mi 10t" width="480" height="480" loading="lazy"></picture>
-<div class="cbody">
-<span class="cat">Smartphones</span>
-<p class="ct"><a href="phones/xiaomi-mi-10t.html">Xiaomi Mi 10t</a></p>
-<div class="price"><span class="prc" data-pkr="64999"><b class="pkrv">Rs 64,999</b> <span class="usdv">$235</span></span><span class="plabel">Official price · Pakistan</span></div><div class="spec">6.67&quot; display</div><div class="spec">Qualcomm SM8250 Snapdragon 865 5G</div><div class="spec">6 / 8 GB RAM</div><div class="spec">5000 mAh</div>
-<div class="spec">6.67&quot; display · Qualcomm SM8250 Snapdragon 865 5G · 6 / 8 GB RAM · 5000 mAh</div>
-<div class="btnrow"><a class="btn" href="phones/xiaomi-mi-10t.html">Full Specs</a>
-<a class="btn alt" href="compare.html?a=xiaomi-mi-10t">Compare</a></div>
 </div></div>

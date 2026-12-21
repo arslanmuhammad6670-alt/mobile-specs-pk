@@ -3663,6 +3663,16 @@
   "sb": 12
  },
  {
+  "slug": "honor-play11m-5g",
+  "name": "Honor Play11m (China)",
+  "brand": "Honor",
+  "cat": "Smartphones",
+  "price": null,
+  "price_pkr": null,
+  "path": "phones/honor-play11m-5g.html",
+  "sb": 9
+ },
+ {
   "slug": "samsung-galaxy-tab-s8",
   "name": "Samsung Galaxy Tab S8",
   "brand": "Samsung",

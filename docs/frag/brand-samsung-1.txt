@@ -460,7 +460,7 @@
 <a class="btn alt" href="../compare.html?a=samsung-galaxy-a32-5g">Compare</a></div>
 </div></div><div class="card" data-name="samsung galaxy a13 5g samsung smartphones" data-brand="Samsung" data-price="56999" data-year="2021">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="../img/samsung-galaxy-a13-5g/main-card.webp"><img class="cardimg" src="../img/samsung-galaxy-a13-5g/main-card.jpg" alt="Samsung Galaxy A13 5G" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/samsung-galaxy-a13-5g/main.webp"><img class="cardimg" src="../img/samsung-galaxy-a13-5g/main.jpg" alt="Samsung Galaxy A13 5G" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/samsung-galaxy-a13-5g.html">Samsung Galaxy A13 5G</a></p>
@@ -710,7 +710,7 @@
 <a class="btn alt" href="../compare.html?a=samsung-galaxy-a02s">Compare</a></div>
 </div></div><div class="card" data-name="samsung galaxy note 5 samsung smartphones" data-brand="Samsung" data-price="46999" data-year="0">
 
-<picture><source type="image/webp" srcset="../img/samsung-galaxy-note-5/main-card.webp"><img class="cardimg" src="../img/samsung-galaxy-note-5/main-card.jpg" alt="Samsung Galaxy Note 5" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/samsung-galaxy-note-5/main.webp"><img class="cardimg" src="../img/samsung-galaxy-note-5/main.jpg" alt="Samsung Galaxy Note 5" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/samsung-galaxy-note-5.html">Samsung Galaxy Note 5</a></p>
@@ -730,7 +730,7 @@
 <a class="btn alt" href="../compare.html?a=samsung-galaxy-s3-mini">Compare</a></div>
 </div></div><div class="card" data-name="samsung galaxy grand 2 samsung smartphones" data-brand="Samsung" data-price="55999" data-year="2013">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="../img/samsung-galaxy-grand-2/main-card.webp"><img class="cardimg" src="../img/samsung-galaxy-grand-2/main-card.jpg" alt="Samsung Galaxy Grand 2" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/samsung-galaxy-grand-2/main.webp"><img class="cardimg" src="../img/samsung-galaxy-grand-2/main.jpg" alt="Samsung Galaxy Grand 2" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/samsung-galaxy-grand-2.html">Samsung Galaxy Grand 2</a></p>
@@ -780,7 +780,7 @@
 <a class="btn alt" href="../compare.html?a=samsung-galaxy-a73-5g">Compare</a></div>
 </div></div><div class="card" data-name="samsung galaxy a70 samsung smartphones" data-brand="Samsung" data-price="27999" data-year="2019">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="../img/samsung-galaxy-a70/main-card.webp"><img class="cardimg" src="../img/samsung-galaxy-a70/main-card.jpg" alt="Samsung Galaxy A70" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/samsung-galaxy-a70/main.webp"><img class="cardimg" src="../img/samsung-galaxy-a70/main.jpg" alt="Samsung Galaxy A70" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/samsung-galaxy-a70.html">Samsung Galaxy A70</a></p>
@@ -900,7 +900,7 @@
 <a class="btn alt" href="../compare.html?a=samsung-galaxy-a04">Compare</a></div>
 </div></div><div class="card" data-name="samsung galaxy j3 (2017) samsung smartphones" data-brand="Samsung" data-price="33999" data-year="2017">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="../img/samsung-galaxy-j3-(2017)/main-card.webp"><img class="cardimg" src="../img/samsung-galaxy-j3-(2017)/main-card.jpg" alt="Samsung Galaxy J3 (2017)" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/samsung-galaxy-j3-(2017)/main.webp"><img class="cardimg" src="../img/samsung-galaxy-j3-(2017)/main.jpg" alt="Samsung Galaxy J3 (2017)" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/samsung-galaxy-j3-(2017).html">Samsung Galaxy J3 (2017)</a></p>
@@ -1090,7 +1090,7 @@
 <a class="btn alt" href="../compare.html?a=samsung-galaxy-j7-nxt">Compare</a></div>
 </div></div><div class="card" data-name="samsung galaxy s5 mini samsung smartphones" data-brand="Samsung" data-price="67999" data-year="2014">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="../img/samsung-galaxy-s5-mini/main-card.webp"><img class="cardimg" src="../img/samsung-galaxy-s5-mini/main-card.jpg" alt="Samsung Galaxy S5 Mini" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/samsung-galaxy-s5-mini/main.webp"><img class="cardimg" src="../img/samsung-galaxy-s5-mini/main.jpg" alt="Samsung Galaxy S5 Mini" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/samsung-galaxy-s5-mini.html">Samsung Galaxy S5 Mini</a></p>
@@ -1340,7 +1340,7 @@
 <a class="btn alt" href="../compare.html?a=samsung-galaxy-m52-5g">Compare</a></div>
 </div></div><div class="card" data-name="samsung galaxy m15 5g samsung smartphones" data-brand="Samsung" data-price="45999" data-year="2024">
 <span class="badge cont">Continued</span>
-<picture><source type="image/webp" srcset="../img/samsung-galaxy-m15-5g/main-card.webp"><img class="cardimg" src="../img/samsung-galaxy-m15-5g/main-card.jpg" alt="Samsung Galaxy M15 5G" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/samsung-galaxy-m15-5g/main.webp"><img class="cardimg" src="../img/samsung-galaxy-m15-5g/main.jpg" alt="Samsung Galaxy M15 5G" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/samsung-galaxy-m15-5g.html">Samsung Galaxy M15 5G</a></p>
@@ -1370,7 +1370,7 @@
 <a class="btn alt" href="../compare.html?a=samsung-galaxy-a50s">Compare</a></div>
 </div></div><div class="card" data-name="samsung galaxy m31 samsung smartphones" data-brand="Samsung" data-price="45000" data-year="2020">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="../img/samsung-galaxy-m31/main-card.webp"><img class="cardimg" src="../img/samsung-galaxy-m31/main-card.jpg" alt="Samsung Galaxy M31" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/samsung-galaxy-m31/main.webp"><img class="cardimg" src="../img/samsung-galaxy-m31/main.jpg" alt="Samsung Galaxy M31" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/samsung-galaxy-m31.html">Samsung Galaxy M31</a></p>
@@ -1390,7 +1390,7 @@
 <a class="btn alt" href="../compare.html?a=samsung-galaxy-z-fold2-5g">Compare</a></div>
 </div></div><div class="card" data-name="samsung galaxy m02 samsung smartphones" data-brand="Samsung" data-price="24999" data-year="2021">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="../img/samsung-galaxy-m02/main-card.webp"><img class="cardimg" src="../img/samsung-galaxy-m02/main-card.jpg" alt="Samsung Galaxy M02" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/samsung-galaxy-m02/main.webp"><img class="cardimg" src="../img/samsung-galaxy-m02/main.jpg" alt="Samsung Galaxy M02" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/samsung-galaxy-m02.html">Samsung Galaxy M02</a></p>
@@ -1440,7 +1440,7 @@
 <a class="btn alt" href="../compare.html?a=samsung-galaxy-j1-mini-(2016)">Compare</a></div>
 </div></div><div class="card" data-name="samsung galaxy s4 lte samsung smartphones" data-brand="Samsung" data-price="" data-year="2013">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="../img/samsung-galaxy-s4-lte/main-card.webp"><img class="cardimg" src="../img/samsung-galaxy-s4-lte/main-card.jpg" alt="Samsung Galaxy S4 LTE" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/samsung-galaxy-s4-lte/main.webp"><img class="cardimg" src="../img/samsung-galaxy-s4-lte/main.jpg" alt="Samsung Galaxy S4 LTE" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/samsung-galaxy-s4-lte.html">Samsung Galaxy S4 LTE</a></p>
@@ -1830,7 +1830,7 @@
 <a class="btn alt" href="../compare.html?a=samsung-galaxy-m35-5g">Compare</a></div>
 </div></div><div class="card" data-name="samsung galaxy m54 samsung smartphones" data-brand="Samsung" data-price="58999" data-year="2023">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="../img/samsung-galaxy-m54/main-card.webp"><img class="cardimg" src="../img/samsung-galaxy-m54/main-card.jpg" alt="Samsung Galaxy M54" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/samsung-galaxy-m54/main.webp"><img class="cardimg" src="../img/samsung-galaxy-m54/main.jpg" alt="Samsung Galaxy M54" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/samsung-galaxy-m54.html">Samsung Galaxy M54</a></p>
@@ -1920,7 +1920,7 @@
 <a class="btn alt" href="../compare.html?a=samsung-galaxy-folder-2">Compare</a></div>
 </div></div><div class="card" data-name="samsung galaxy mini samsung smartphones" data-brand="Samsung" data-price="" data-year="2011">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="../img/samsung-galaxy-mini/main-card.webp"><img class="cardimg" src="../img/samsung-galaxy-mini/main-card.jpg" alt="Samsung Galaxy Mini" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/samsung-galaxy-mini/main.webp"><img class="cardimg" src="../img/samsung-galaxy-mini/main.jpg" alt="Samsung Galaxy Mini" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/samsung-galaxy-mini.html">Samsung Galaxy Mini</a></p>
@@ -2040,7 +2040,7 @@
 <a class="btn alt" href="../compare.html?a=samsung-galaxy-c9-pro">Compare</a></div>
 </div></div><div class="card" data-name="samsung galaxy f14 5g samsung smartphones" data-brand="Samsung" data-price="41999" data-year="2023">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="../img/samsung-galaxy-f14-5g/main-card.webp"><img class="cardimg" src="../img/samsung-galaxy-f14-5g/main-card.jpg" alt="Samsung Galaxy F14 5G" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/samsung-galaxy-f14-5g/main.webp"><img class="cardimg" src="../img/samsung-galaxy-f14-5g/main.jpg" alt="Samsung Galaxy F14 5G" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/samsung-galaxy-f14-5g.html">Samsung Galaxy F14 5G</a></p>
@@ -2050,7 +2050,7 @@
 <a class="btn alt" href="../compare.html?a=samsung-galaxy-f14-5g">Compare</a></div>
 </div></div><div class="card" data-name="samsung galaxy f55 5g samsung smartphones" data-brand="Samsung" data-price="58999" data-year="2024">
 <span class="badge cont">Continued</span>
-<picture><source type="image/webp" srcset="../img/samsung-galaxy-f55-5g/main-card.webp"><img class="cardimg" src="../img/samsung-galaxy-f55-5g/main-card.jpg" alt="Samsung Galaxy F55 5G" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/samsung-galaxy-f55-5g/main.webp"><img class="cardimg" src="../img/samsung-galaxy-f55-5g/main.jpg" alt="Samsung Galaxy F55 5G" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/samsung-galaxy-f55-5g.html">Samsung Galaxy F55 5G</a></p>
@@ -2090,7 +2090,7 @@
 <a class="btn alt" href="../compare.html?a=samsung-galaxy-f06-5g">Compare</a></div>
 </div></div><div class="card" data-name="samsung galaxy s5 active samsung smartphones" data-brand="Samsung" data-price="123999" data-year="2014">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="../img/samsung-galaxy-s5-active/main-card.webp"><img class="cardimg" src="../img/samsung-galaxy-s5-active/main-card.jpg" alt="Samsung Galaxy S5 Active" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/samsung-galaxy-s5-active/main.webp"><img class="cardimg" src="../img/samsung-galaxy-s5-active/main.jpg" alt="Samsung Galaxy S5 Active" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/samsung-galaxy-s5-active.html">Samsung Galaxy S5 Active</a></p>
@@ -2120,7 +2120,7 @@
 <a class="btn alt" href="../compare.html?a=samsung-galaxy-xcover-4">Compare</a></div>
 </div></div><div class="card" data-name="samsung galaxy note fe samsung smartphones" data-brand="Samsung" data-price="154999" data-year="2017">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="../img/samsung-galaxy-note-fe/main-card.webp"><img class="cardimg" src="../img/samsung-galaxy-note-fe/main-card.jpg" alt="Samsung Galaxy Note FE" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/samsung-galaxy-note-fe/main.webp"><img class="cardimg" src="../img/samsung-galaxy-note-fe/main.jpg" alt="Samsung Galaxy Note FE" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/samsung-galaxy-note-fe.html">Samsung Galaxy Note FE</a></p>
@@ -2130,7 +2130,7 @@
 <a class="btn alt" href="../compare.html?a=samsung-galaxy-note-fe">Compare</a></div>
 </div></div><div class="card" data-name="samsung galaxy a8 star samsung smartphones" data-brand="Samsung" data-price="" data-year="2018">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="../img/samsung-galaxy-a8-star/main-card.webp"><img class="cardimg" src="../img/samsung-galaxy-a8-star/main-card.jpg" alt="Samsung Galaxy A8 Star" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/samsung-galaxy-a8-star/main.webp"><img class="cardimg" src="../img/samsung-galaxy-a8-star/main.jpg" alt="Samsung Galaxy A8 Star" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/samsung-galaxy-a8-star.html">Samsung Galaxy A8 Star</a></p>
@@ -2170,7 +2170,7 @@
 <a class="btn alt" href="../compare.html?a=samsung-galaxy-xcover-fieldpro">Compare</a></div>
 </div></div><div class="card" data-name="samsung galaxy c7 pro samsung smartphones" data-brand="Samsung" data-price="92999" data-year="2017">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="../img/samsung-galaxy-c7-pro/main-card.webp"><img class="cardimg" src="../img/samsung-galaxy-c7-pro/main-card.jpg" alt="Samsung Galaxy C7 Pro" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/samsung-galaxy-c7-pro/main.webp"><img class="cardimg" src="../img/samsung-galaxy-c7-pro/main.jpg" alt="Samsung Galaxy C7 Pro" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/samsung-galaxy-c7-pro.html">Samsung Galaxy C7 Pro</a></p>
@@ -2490,7 +2490,7 @@
 <a class="btn alt" href="../compare.html?a=samsung-i607-blackjack">Compare</a></div>
 </div></div><div class="card" data-name="samsung galaxy s5 mini duos samsung smartphones" data-brand="Samsung" data-price="77999" data-year="2014">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="../img/samsung-galaxy-s5-mini-duos/main-card.webp"><img class="cardimg" src="../img/samsung-galaxy-s5-mini-duos/main-card.jpg" alt="Samsung Galaxy S5 Mini Duos" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/samsung-galaxy-s5-mini-duos/main.webp"><img class="cardimg" src="../img/samsung-galaxy-s5-mini-duos/main.jpg" alt="Samsung Galaxy S5 Mini Duos" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/samsung-galaxy-s5-mini-duos.html">Samsung Galaxy S5 Mini Duos</a></p>
@@ -2590,7 +2590,7 @@
 <a class="btn alt" href="../compare.html?a=samsung-galaxy-j7-sky-pro">Compare</a></div>
 </div></div><div class="card" data-name="samsung galaxy light samsung smartphones" data-brand="Samsung" data-price="55999" data-year="2013">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="../img/samsung-galaxy-light/main-card.webp"><img class="cardimg" src="../img/samsung-galaxy-light/main-card.jpg" alt="Samsung Galaxy Light" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/samsung-galaxy-light/main.webp"><img class="cardimg" src="../img/samsung-galaxy-light/main.jpg" alt="Samsung Galaxy Light" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/samsung-galaxy-light.html">Samsung Galaxy Light</a></p>
@@ -2670,7 +2670,7 @@
 <a class="btn alt" href="../compare.html?a=samsung-galaxy-c55">Compare</a></div>
 </div></div><div class="card" data-name="samsung w2018 samsung smartphones" data-brand="Samsung" data-price="401999" data-year="0">
 
-<picture><source type="image/webp" srcset="../img/samsung-w2018/main-card.webp"><img class="cardimg" src="../img/samsung-w2018/main-card.jpg" alt="Samsung W2018" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/samsung-w2018/main.webp"><img class="cardimg" src="../img/samsung-w2018/main.jpg" alt="Samsung W2018" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/samsung-w2018.html">Samsung W2018</a></p>
@@ -2750,7 +2750,7 @@
 <a class="btn alt" href="../compare.html?a=samsung-s400i">Compare</a></div>
 </div></div><div class="card" data-name="samsung s410i samsung keypad phones" data-brand="Samsung" data-price="" data-year="2005">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="../img/samsung-s410i/main-card.webp"><img class="cardimg" src="../img/samsung-s410i/main-card.jpg" alt="Samsung S410i" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/samsung-s410i/main.webp"><img class="cardimg" src="../img/samsung-s410i/main.jpg" alt="Samsung S410i" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Keypad Phones</span>
 <p class="ct"><a href="../keypad/samsung-s410i.html">Samsung S410i</a></p>
@@ -2840,7 +2840,7 @@
 <a class="btn alt" href="../compare.html?a=samsung-m3510-beat-b">Compare</a></div>
 </div></div><div class="card" data-name="samsung m7500 emporio armani samsung keypad phones" data-brand="Samsung" data-price="39999" data-year="2008">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="../img/samsung-m7500-emporio-armani/main-card.webp"><img class="cardimg" src="../img/samsung-m7500-emporio-armani/main-card.jpg" alt="Samsung M7500 Emporio Armani" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/samsung-m7500-emporio-armani/main.webp"><img class="cardimg" src="../img/samsung-m7500-emporio-armani/main.jpg" alt="Samsung M7500 Emporio Armani" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Keypad Phones</span>
 <p class="ct"><a href="../keypad/samsung-m7500-emporio-armani.html">Samsung M7500 Emporio Armani</a></p>
@@ -2990,7 +2990,7 @@
 <a class="btn alt" href="../compare.html?a=samsung-galaxy-a5-3g">Compare</a></div>
 </div></div><div class="card" data-name="samsung galaxy tab active5 pro samsung tablets" data-brand="Samsung" data-price="" data-year="0">
 
-<picture><source type="image/webp" srcset="../img/samsung-galaxy-tab-active5-pro/main-card.webp"><img class="cardimg" src="../img/samsung-galaxy-tab-active5-pro/main-card.jpg" alt="Samsung Galaxy Tab Active5 Pro" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/samsung-galaxy-tab-active5-pro/main.webp"><img class="cardimg" src="../img/samsung-galaxy-tab-active5-pro/main.jpg" alt="Samsung Galaxy Tab Active5 Pro" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Tablets</span>
 <p class="ct"><a href="../tablets/samsung-galaxy-tab-active5-pro.html">Samsung Galaxy Tab Active5 Pro</a></p>
@@ -3250,7 +3250,7 @@
 <a class="btn alt" href="../compare.html?a=samsung-galaxy-a57-5g">Compare</a></div>
 </div></div><div class="card" data-name="samsung galaxy a37 samsung smartphones" data-brand="Samsung" data-price="154999" data-year="2026">
 <span class="badge cont">Continued</span>
-<picture><source type="image/webp" srcset="../img/samsung-galaxy-a37-5g/main-card.webp"><img class="cardimg" src="../img/samsung-galaxy-a37-5g/main-card.jpg" alt="Samsung Galaxy A37" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/samsung-galaxy-a37-5g/main.webp"><img class="cardimg" src="../img/samsung-galaxy-a37-5g/main.jpg" alt="Samsung Galaxy A37" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/samsung-galaxy-a37-5g.html">Samsung Galaxy A37</a></p>
@@ -3520,7 +3520,7 @@
 <a class="btn alt" href="../compare.html?a=samsung-galaxy-s25-edge">Compare</a></div>
 </div></div><div class="card" data-name="samsung galaxy f56 samsung smartphones" data-brand="Samsung" data-price="83999" data-year="2025">
 <span class="badge cont">Continued</span>
-<picture><source type="image/webp" srcset="../img/samsung-galaxy-f56-5g/main-card.webp"><img class="cardimg" src="../img/samsung-galaxy-f56-5g/main-card.jpg" alt="Samsung Galaxy F56" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/samsung-galaxy-f56-5g/main.webp"><img class="cardimg" src="../img/samsung-galaxy-f56-5g/main.jpg" alt="Samsung Galaxy F56" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/samsung-galaxy-f56-5g.html">Samsung Galaxy F56</a></p>

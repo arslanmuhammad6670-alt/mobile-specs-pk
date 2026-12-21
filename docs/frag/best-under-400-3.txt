@@ -1,4 +1,14 @@
-<div class="card" data-name="motorola moto e32 motorola smartphones" data-brand="Motorola" data-price="45999" data-year="2022">
+<div class="card" data-name="honor x6a honor smartphones" data-brand="Honor" data-price="45999" data-year="2023">
+<span class="badge disc">Discontinued</span>
+<picture><source type="image/webp" srcset="img/honor-x6a/main.webp"><img class="cardimg" src="img/honor-x6a/main.jpg" alt="Honor X6a" loading="lazy"></picture>
+<div class="cbody">
+<span class="cat">Smartphones</span>
+<p class="ct"><a href="phones/honor-x6a.html">Honor X6a</a></p>
+<div class="price"><span class="prc" data-pkr="45999"><b class="pkrv">Rs 45,999</b> <span class="usdv">$166</span></span><span class="plabel">Estimated price</span></div><div class="spec">6.56&quot; display</div><div class="spec">Mediatek Helio G36</div><div class="spec">4 / 6 GB RAM</div><div class="spec">5200 mAh</div>
+<div class="spec">6.56&quot; display · Mediatek Helio G36 · 4 / 6 GB RAM · 5200 mAh</div>
+<div class="btnrow"><a class="btn" href="phones/honor-x6a.html">Full Specs</a>
+<a class="btn alt" href="compare.html?a=honor-x6a">Compare</a></div>
+</div></div><div class="card" data-name="motorola moto e32 motorola smartphones" data-brand="Motorola" data-price="45999" data-year="2022">
 <span class="badge disc">Discontinued</span>
 <picture><source type="image/webp" srcset="img/motorola-moto-e32/main.webp"><img class="cardimg" src="img/motorola-moto-e32/main.jpg" alt="Motorola Moto E32" loading="lazy"></picture>
 <div class="cbody">
@@ -690,7 +700,7 @@
 <a class="btn alt" href="compare.html?a=sony-xperia-neo-l">Compare</a></div>
 </div></div><div class="card" data-name="sony xperia e4g dual sony smartphones" data-brand="Sony" data-price="45999" data-year="2015">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/sony-xperia-e4g-dual/main-card.webp"><img class="cardimg" src="img/sony-xperia-e4g-dual/main-card.jpg" alt="Sony Xperia E4g Dual" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/sony-xperia-e4g-dual/main.webp"><img class="cardimg" src="img/sony-xperia-e4g-dual/main.jpg" alt="Sony Xperia E4g Dual" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/sony-xperia-e4g-dual.html">Sony Xperia E4g Dual</a></p>
@@ -810,7 +820,7 @@
 <a class="btn alt" href="compare.html?a=infinix-note-30-5g">Compare</a></div>
 </div></div><div class="card" data-name="samsung galaxy note 5 samsung smartphones" data-brand="Samsung" data-price="46999" data-year="0">
 
-<picture><source type="image/webp" srcset="img/samsung-galaxy-note-5/main-card.webp"><img class="cardimg" src="img/samsung-galaxy-note-5/main-card.jpg" alt="Samsung Galaxy Note 5" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/samsung-galaxy-note-5/main.webp"><img class="cardimg" src="img/samsung-galaxy-note-5/main.jpg" alt="Samsung Galaxy Note 5" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/samsung-galaxy-note-5.html">Samsung Galaxy Note 5</a></p>
@@ -870,7 +880,7 @@
 <a class="btn alt" href="compare.html?a=google-pixel-4">Compare</a></div>
 </div></div><div class="card" data-name="motorola moto g30 motorola smartphones" data-brand="Motorola" data-price="46999" data-year="2021">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/motorola-moto-g30/main-card.webp"><img class="cardimg" src="img/motorola-moto-g30/main-card.jpg" alt="Motorola Moto G30" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/motorola-moto-g30/main.webp"><img class="cardimg" src="img/motorola-moto-g30/main.jpg" alt="Motorola Moto G30" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/motorola-moto-g30.html">Motorola Moto G30</a></p>
@@ -970,7 +980,7 @@
 <a class="btn alt" href="compare.html?a=asus-zenfone-3s-max">Compare</a></div>
 </div></div><div class="card" data-name="tcl t626k tcl smartphones" data-brand="TCL" data-price="46999" data-year="2025">
 <span class="badge cont">Continued</span>
-<picture><source type="image/webp" srcset="img/tcl-t626k/main-card.webp"><img class="cardimg" src="img/tcl-t626k/main-card.jpg" alt="TCL T626k" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/tcl-t626k/main.webp"><img class="cardimg" src="img/tcl-t626k/main.jpg" alt="TCL T626k" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/tcl-t626k.html">TCL T626k</a></p>
@@ -1490,7 +1500,7 @@
 <a class="btn alt" href="compare.html?a=motorola-moto-g5s+">Compare</a></div>
 </div></div><div class="card" data-name="motorola moto g8 power lite motorola smartphones" data-brand="Motorola" data-price="49999" data-year="2020">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/motorola-moto-g8-power-lite/main-card.webp"><img class="cardimg" src="img/motorola-moto-g8-power-lite/main-card.jpg" alt="Motorola Moto G8 Power Lite" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/motorola-moto-g8-power-lite/main.webp"><img class="cardimg" src="img/motorola-moto-g8-power-lite/main.jpg" alt="Motorola Moto G8 Power Lite" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/motorola-moto-g8-power-lite.html">Motorola Moto G8 Power Lite</a></p>
@@ -1710,7 +1720,7 @@
 <a class="btn alt" href="compare.html?a=motorola-edge-20-lite">Compare</a></div>
 </div></div><div class="card" data-name="lg k40s lg smartphones" data-brand="LG" data-price="49999" data-year="2019">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/lg-k40s/main-card.webp"><img class="cardimg" src="img/lg-k40s/main-card.jpg" alt="LG K40s" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/lg-k40s/main.webp"><img class="cardimg" src="img/lg-k40s/main.jpg" alt="LG K40s" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/lg-k40s.html">LG K40s</a></p>
@@ -2120,7 +2130,7 @@
 <a class="btn alt" href="compare.html?a=realme-p4x">Compare</a></div>
 </div></div><div class="card" data-name="motorola moto g37 power motorola smartphones" data-brand="Motorola" data-price="50999" data-year="2026">
 <span class="badge cont">Continued</span>
-<picture><source type="image/webp" srcset="img/motorola-moto-g37-power/main-card.webp"><img class="cardimg" src="img/motorola-moto-g37-power/main-card.jpg" alt="Motorola Moto G37 Power" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/motorola-moto-g37-power/main.webp"><img class="cardimg" src="img/motorola-moto-g37-power/main.jpg" alt="Motorola Moto G37 Power" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/motorola-moto-g37-power.html">Motorola Moto G37 Power</a></p>
@@ -2620,7 +2630,7 @@
 <a class="btn alt" href="compare.html?a=nokia-lumia-820">Compare</a></div>
 </div></div><div class="card" data-name="motorola moto g turbo edition motorola smartphones" data-brand="Motorola" data-price="52999" data-year="0">
 
-<picture><source type="image/webp" srcset="img/motorola-moto-g-turbo-edition/main-card.webp"><img class="cardimg" src="img/motorola-moto-g-turbo-edition/main-card.jpg" alt="Motorola Moto G Turbo Edition" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/motorola-moto-g-turbo-edition/main.webp"><img class="cardimg" src="img/motorola-moto-g-turbo-edition/main.jpg" alt="Motorola Moto G Turbo Edition" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/motorola-moto-g-turbo-edition.html">Motorola Moto G Turbo Edition</a></p>
@@ -2870,7 +2880,7 @@
 <a class="btn alt" href="compare.html?a=zte-nubia-z17-mini">Compare</a></div>
 </div></div><div class="card" data-name="motorola milestone 2 motorola smartphones" data-brand="Motorola" data-price="52999" data-year="2010">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/motorola-milestone-2/main-card.webp"><img class="cardimg" src="img/motorola-milestone-2/main-card.jpg" alt="Motorola Milestone 2" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/motorola-milestone-2/main.webp"><img class="cardimg" src="img/motorola-milestone-2/main.jpg" alt="Motorola Milestone 2" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/motorola-milestone-2.html">Motorola Milestone 2</a></p>
@@ -2900,7 +2910,7 @@
 <a class="btn alt" href="compare.html?a=sony-xperia-z5-dual">Compare</a></div>
 </div></div><div class="card" data-name="nokia g310 5g nokia smartphones" data-brand="Nokia" data-price="52999" data-year="2023">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/nokia-g310-5g/main-card.webp"><img class="cardimg" src="img/nokia-g310-5g/main-card.jpg" alt="Nokia G310 5G" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/nokia-g310-5g/main.webp"><img class="cardimg" src="img/nokia-g310-5g/main.jpg" alt="Nokia G310 5G" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/nokia-g310-5g.html">Nokia G310 5G</a></p>
@@ -3160,7 +3170,7 @@
 <a class="btn alt" href="compare.html?a=samsung-galaxy-j6">Compare</a></div>
 </div></div><div class="card" data-name="samsung galaxy grand 2 samsung smartphones" data-brand="Samsung" data-price="55999" data-year="2013">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/samsung-galaxy-grand-2/main-card.webp"><img class="cardimg" src="img/samsung-galaxy-grand-2/main-card.jpg" alt="Samsung Galaxy Grand 2" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/samsung-galaxy-grand-2/main.webp"><img class="cardimg" src="img/samsung-galaxy-grand-2/main.jpg" alt="Samsung Galaxy Grand 2" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/samsung-galaxy-grand-2.html">Samsung Galaxy Grand 2</a></p>
@@ -3320,7 +3330,7 @@
 <a class="btn alt" href="compare.html?a=htc-desire-626">Compare</a></div>
 </div></div><div class="card" data-name="lg x power2 lg smartphones" data-brand="LG" data-price="55999" data-year="2017">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/lg-x-power2/main-card.webp"><img class="cardimg" src="img/lg-x-power2/main-card.jpg" alt="LG X Power2" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/lg-x-power2/main.webp"><img class="cardimg" src="img/lg-x-power2/main.jpg" alt="LG X Power2" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/lg-x-power2.html">LG X Power2</a></p>
@@ -3400,7 +3410,7 @@
 <a class="btn alt" href="compare.html?a=huawei-y7-prime">Compare</a></div>
 </div></div><div class="card" data-name="sony xperia sp sony smartphones" data-brand="Sony" data-price="55999" data-year="2013">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/sony-xperia-sp/main-card.webp"><img class="cardimg" src="img/sony-xperia-sp/main-card.jpg" alt="Sony Xperia Sp" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/sony-xperia-sp/main.webp"><img class="cardimg" src="img/sony-xperia-sp/main.jpg" alt="Sony Xperia Sp" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/sony-xperia-sp.html">Sony Xperia Sp</a></p>
@@ -3680,7 +3690,7 @@
 <a class="btn alt" href="compare.html?a=nokia-6121-classic">Compare</a></div>
 </div></div><div class="card" data-name="samsung galaxy light samsung smartphones" data-brand="Samsung" data-price="55999" data-year="2013">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/samsung-galaxy-light/main-card.webp"><img class="cardimg" src="img/samsung-galaxy-light/main-card.jpg" alt="Samsung Galaxy Light" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/samsung-galaxy-light/main.webp"><img class="cardimg" src="img/samsung-galaxy-light/main.jpg" alt="Samsung Galaxy Light" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/samsung-galaxy-light.html">Samsung Galaxy Light</a></p>
@@ -3730,7 +3740,7 @@
 <a class="btn alt" href="compare.html?a=blackview-bv5100">Compare</a></div>
 </div></div><div class="card" data-name="oukitel c38 oukitel smartphones" data-brand="Oukitel" data-price="55999" data-year="2024">
 <span class="badge cont">Continued</span>
-<picture><source type="image/webp" srcset="img/oukitel-c38/main-card.webp"><img class="cardimg" src="img/oukitel-c38/main-card.jpg" alt="Oukitel C38" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/oukitel-c38/main.webp"><img class="cardimg" src="img/oukitel-c38/main.jpg" alt="Oukitel C38" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/oukitel-c38.html">Oukitel C38</a></p>
@@ -3790,7 +3800,7 @@
 <a class="btn alt" href="compare.html?a=htc-amaze-4g">Compare</a></div>
 </div></div><div class="card" data-name="htc desire xc htc smartphones" data-brand="HTC" data-price="55999" data-year="2013">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/htc-desire-xc/main-card.webp"><img class="cardimg" src="img/htc-desire-xc/main-card.jpg" alt="HTC Desire Xc" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/htc-desire-xc/main.webp"><img class="cardimg" src="img/htc-desire-xc/main.jpg" alt="HTC Desire Xc" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/htc-desire-xc.html">HTC Desire Xc</a></p>
@@ -3900,7 +3910,7 @@
 <a class="btn alt" href="compare.html?a=samsung-galaxy-a14">Compare</a></div>
 </div></div><div class="card" data-name="samsung galaxy a13 5g samsung smartphones" data-brand="Samsung" data-price="56999" data-year="2021">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/samsung-galaxy-a13-5g/main-card.webp"><img class="cardimg" src="img/samsung-galaxy-a13-5g/main-card.jpg" alt="Samsung Galaxy A13 5G" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/samsung-galaxy-a13-5g/main.webp"><img class="cardimg" src="img/samsung-galaxy-a13-5g/main.jpg" alt="Samsung Galaxy A13 5G" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/samsung-galaxy-a13-5g.html">Samsung Galaxy A13 5G</a></p>
@@ -3988,14 +3998,4 @@
 <div class="spec">6.78&quot; display · Mediatek Helio G99 · 8 GB RAM · 5000 mAh</div>
 <div class="btnrow"><a class="btn" href="phones/infinix-zero-30-4g.html">Full Specs</a>
 <a class="btn alt" href="compare.html?a=infinix-zero-30-4g">Compare</a></div>
-</div></div><div class="card" data-name="infinix hot 12 pro infinix smartphones" data-brand="Infinix" data-price="57999" data-year="2022">
-<span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/infinix-hot-12-pro/main.webp"><img class="cardimg" src="img/infinix-hot-12-pro/main.jpg" alt="Infinix Hot 12 Pro" loading="lazy"></picture>
-<div class="cbody">
-<span class="cat">Smartphones</span>
-<p class="ct"><a href="phones/infinix-hot-12-pro.html">Infinix Hot 12 Pro</a></p>
-<div class="price"><span class="prc" data-pkr="57999"><b class="pkrv">Rs 57,999</b> <span class="usdv">$210</span></span><span class="plabel">Estimated price</span></div><div class="spec">6.6&quot; display</div><div class="spec">Unisoc Tiger T616</div><div class="spec">8 GB RAM</div><div class="spec">5000 mAh</div>
-<div class="spec">6.6&quot; display · Unisoc Tiger T616 · 8 GB RAM · 5000 mAh</div>
-<div class="btnrow"><a class="btn" href="phones/infinix-hot-12-pro.html">Full Specs</a>
-<a class="btn alt" href="compare.html?a=infinix-hot-12-pro">Compare</a></div>
 </div></div>

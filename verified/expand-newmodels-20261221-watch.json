@@ -1,0 +1,81 @@
+[
+ {
+  "brand": "Honor",
+  "cat": "Smartphones",
+  "hl": [
+   "7,500 mAh battery",
+   "45W charging",
+   "Snapdragon 4 Gen 4",
+   "6.61\" 120Hz LCD"
+  ],
+  "name": "Honor Play11m (China)",
+  "price": null,
+  "price_src": "approx",
+  "rows": [
+   [
+    "Launch Year",
+    "2026 (Upcoming — listed on Honor's official China website on 20 December 2026; pricing and release date not yet announced; global / Pakistan launch not announced)"
+   ],
+   [
+    "Region",
+    "China (listed on Honor China website; other markets not announced). Hardware appears to match the Honor Play11T (China) and Honor Play 80 Plus sold earlier under different names"
+   ],
+   [
+    "Network",
+    "5G (dual nano-SIM)"
+   ],
+   [
+    "Display",
+    "6.61 inches LCD, 1604 x 720 pixels, 120Hz, 1,010 nits peak brightness (advertised)"
+   ],
+   [
+    "Body",
+    "163.9 x 75.9 x 8.29 mm, 205 g; IP64 dust and splash resistance; SGS five-star drop and compression resistance certification"
+   ],
+   [
+    "Platform",
+    "Android 16, MagicOS 10"
+   ],
+   [
+    "Chipset",
+    "Qualcomm Snapdragon 4 Gen 4 (octa-core, up to 2.3 GHz), Adreno 613 GPU"
+   ],
+   [
+    "Memory",
+    "6GB / 8GB / 12GB RAM, 128GB / 256GB storage (6GB model supports up to 12GB virtual RAM expansion)"
+   ],
+   [
+    "Main Camera",
+    "13 MP rear camera"
+   ],
+   [
+    "Selfie Camera",
+    "5 MP front camera"
+   ],
+   [
+    "Battery",
+    "7,500 mAh (typical; 7,320 mAh rated reported)"
+   ],
+   [
+    "Charging",
+    "45W wired charging, wired reverse charging"
+   ],
+   [
+    "Connectivity",
+    "Wi-Fi 5, Bluetooth 5.0, USB Type-C; side-mounted fingerprint sensor; no 3.5mm headphone jack"
+   ],
+   [
+    "Colors",
+    "Aquamarine (blue), Inkstone Black, Floating Gold"
+   ],
+   [
+    "Variants",
+    "Price not announced"
+   ]
+  ],
+  "slug": "honor-play11m-5g",
+  "source": "https://www.notebookcheck.net/Entry-level-Snapdragon-5G-smartphone-with-7-500-mAh-battery-and-up-to-12-GB-RAM-unveiled.1483868.0.html",
+  "tag": "Upcoming — listed in China Dec 2026 (price and release date not announced)",
+  "year": 2026
+ }
+]

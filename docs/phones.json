@@ -3673,6 +3673,18 @@
   "sb": 9
  },
  {
+  "slug": "lava-shark-3-5g",
+  "name": "Lava Shark 3 5G",
+  "brand": "Lava",
+  "cat": "Smartphones",
+  "price": 148,
+  "price_pkr": 40999,
+  "path": "phones/lava-shark-3-5g.html",
+  "sb": 12,
+  "exp": 1,
+  "pl": "Expected price"
+ },
+ {
   "slug": "samsung-galaxy-tab-s8",
   "name": "Samsung Galaxy Tab S8",
   "brand": "Samsung",
@@ -28729,11 +28741,11 @@
   "name": "Xiaomi Mi 10t Lite",
   "brand": "Xiaomi",
   "cat": "Smartphones",
-  "price": 213,
-  "price_pkr": 58999,
+  "price": 181,
+  "price_pkr": 49999,
   "path": "phones/xiaomi-mi-10t-lite.html",
   "sb": 11,
-  "pl": "Estimated price"
+  "pl": "Official price"
  },
  {
   "slug": "xiaomi-11i-hypercharge",
@@ -28751,11 +28763,11 @@
   "name": "Xiaomi Poco M4 Pro 5G",
   "brand": "Xiaomi",
   "cat": "Smartphones",
-  "price": 166,
-  "price_pkr": 45999,
+  "price": 145,
+  "price_pkr": 39999,
   "path": "phones/xiaomi-poco-m4-pro-5g.html",
   "sb": 15,
-  "pl": "Estimated price"
+  "pl": "Official price"
  },
  {
   "slug": "xiaomi-poco-m4-pro",
@@ -28773,11 +28785,11 @@
   "name": "Xiaomi Poco F4 Gt",
   "brand": "Xiaomi",
   "cat": "Smartphones",
-  "price": 325,
-  "price_pkr": 89999,
+  "price": 524,
+  "price_pkr": 144999,
   "path": "phones/xiaomi-poco-f4-gt.html",
   "sb": 8,
-  "pl": "Estimated price"
+  "pl": "Official price"
  },
  {
   "slug": "xiaomi-civi-2",
@@ -28839,11 +28851,11 @@
   "name": "Huawei Nova 7i",
   "brand": "Huawei",
   "cat": "Smartphones",
-  "price": 267,
-  "price_pkr": 73999,
+  "price": 152,
+  "price_pkr": 41999,
   "path": "phones/huawei-nova-7i.html",
   "sb": 9,
-  "pl": "Estimated price"
+  "pl": "Official price"
  },
  {
   "slug": "huawei-mate-x2",
@@ -28949,11 +28961,11 @@
   "name": "Nokia 6.2",
   "brand": "Nokia",
   "cat": "Smartphones",
-  "price": 202,
-  "price_pkr": 55999,
+  "price": 108,
+  "price_pkr": 29999,
   "path": "phones/nokia-6.2.html",
   "sb": 2,
-  "pl": "Estimated price"
+  "pl": "Official price"
  },
  {
   "slug": "nokia-n85",
@@ -29169,11 +29181,11 @@
   "name": "Nokia 3.1",
   "brand": "Nokia",
   "cat": "Smartphones",
-  "price": 224,
-  "price_pkr": 61999,
+  "price": 65,
+  "price_pkr": 17999,
   "path": "phones/nokia-3.1.html",
   "sb": 3,
-  "pl": "Estimated price"
+  "pl": "Official price"
  },
  {
   "slug": "hmd-7.1",

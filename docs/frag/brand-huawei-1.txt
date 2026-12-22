@@ -1,6 +1,6 @@
 <div class="card" data-name="huawei y5 (2019) huawei smartphones" data-brand="Huawei" data-price="39999" data-year="2019">
 <span class="badge disc">Discontinued</span>
-<div class="cardph">📱</div>
+<picture><source type="image/webp" srcset="../img/huawei-y5-(2019)/main.webp"><img class="cardimg" src="../img/huawei-y5-(2019)/main.jpg" alt="Huawei Y5 (2019)" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/huawei-y5-(2019).html">Huawei Y5 (2019)</a></p>
@@ -1040,7 +1040,7 @@
 <a class="btn alt" href="../compare.html?a=huawei-enjoy-70">Compare</a></div>
 </div></div><div class="card" data-name="huawei honor huawei smartphones" data-brand="Huawei" data-price="" data-year="2016">
 <span class="badge disc">Discontinued</span>
-<div class="cardph">📱</div>
+<picture><source type="image/webp" srcset="../img/huawei-honor/main.webp"><img class="cardimg" src="../img/huawei-honor/main.jpg" alt="Huawei Honor" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/huawei-honor.html">Huawei Honor</a></p>
@@ -1430,7 +1430,7 @@
 <a class="btn alt" href="../compare.html?a=huawei-y-max">Compare</a></div>
 </div></div><div class="card" data-name="huawei ascend p6 huawei smartphones" data-brand="Huawei" data-price="70999" data-year="2013">
 <span class="badge disc">Discontinued</span>
-<div class="cardph">📱</div>
+<picture><source type="image/webp" srcset="../img/huawei-ascend-p6/main.webp"><img class="cardimg" src="../img/huawei-ascend-p6/main.jpg" alt="Huawei Ascend P6" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/huawei-ascend-p6.html">Huawei Ascend P6</a></p>
@@ -2460,7 +2460,7 @@
 <a class="btn alt" href="../compare.html?a=huawei-enjoy-80">Compare</a></div>
 </div></div><div class="card" data-name="huawei honor 9i huawei smartphones" data-brand="Huawei" data-price="" data-year="0">
 
-<div class="cardph">📱</div>
+<picture><source type="image/webp" srcset="../img/huawei-honor-9i/main.webp"><img class="cardimg" src="../img/huawei-honor-9i/main.jpg" alt="Huawei Honor 9i" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/huawei-honor-9i.html">Huawei Honor 9i</a></p>

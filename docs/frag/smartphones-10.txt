@@ -2020,7 +2020,7 @@
 <a class="btn alt" href="compare.html?a=huawei-enjoy-50">Compare</a></div>
 </div></div><div class="card" data-name="huawei honor 9i huawei smartphones" data-brand="Huawei" data-price="" data-year="0">
 
-<div class="cardph">📱</div>
+<picture><source type="image/webp" srcset="img/huawei-honor-9i/main.webp"><img class="cardimg" src="img/huawei-honor-9i/main.jpg" alt="Huawei Honor 9i" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/huawei-honor-9i.html">Huawei Honor 9i</a></p>
@@ -2150,7 +2150,7 @@
 <a class="btn alt" href="compare.html?a=lg-g3-beat">Compare</a></div>
 </div></div><div class="card" data-name="lg k7i lg smartphones" data-brand="LG" data-price="12999" data-year="0">
 
-<div class="cardph">📱</div>
+<picture><source type="image/webp" srcset="img/lg-k7i/main.webp"><img class="cardimg" src="img/lg-k7i/main.jpg" alt="LG K7i" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/lg-k7i.html">LG K7i</a></p>
@@ -2810,7 +2810,7 @@
 <a class="btn alt" href="compare.html?a=tecno-pop-20">Compare</a></div>
 </div></div><div class="card" data-name="tecno pop 20c tecno smartphones" data-brand="Tecno" data-price="" data-year="0">
 
-<div class="cardph">📱</div>
+<picture><source type="image/webp" srcset="img/tecno-pop-20c/main.webp"><img class="cardimg" src="img/tecno-pop-20c/main.jpg" alt="Tecno Pop 20c" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/tecno-pop-20c.html">Tecno Pop 20c</a></p>
@@ -3060,7 +3060,7 @@
 <a class="btn alt" href="compare.html?a=xiaomi-15t-pro">Compare</a></div>
 </div></div><div class="card" data-name="xiaomi mi max prime xiaomi smartphones" data-brand="Xiaomi" data-price="61999" data-year="0">
 
-<div class="cardph">📱</div>
+<picture><source type="image/webp" srcset="img/xiaomi-mi-max-prime/main.webp"><img class="cardimg" src="img/xiaomi-mi-max-prime/main.jpg" alt="Xiaomi Mi Max Prime" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/xiaomi-mi-max-prime.html">Xiaomi Mi Max Prime</a></p>

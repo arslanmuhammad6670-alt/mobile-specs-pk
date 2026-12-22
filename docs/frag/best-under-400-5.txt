@@ -480,7 +480,7 @@
 <a class="btn alt" href="compare.html?a=oppo-a95-5g">Compare</a></div>
 </div></div><div class="card" data-name="huawei ascend p6 huawei smartphones" data-brand="Huawei" data-price="70999" data-year="2013">
 <span class="badge disc">Discontinued</span>
-<div class="cardph">📱</div>
+<picture><source type="image/webp" srcset="img/huawei-ascend-p6/main.webp"><img class="cardimg" src="img/huawei-ascend-p6/main.jpg" alt="Huawei Ascend P6" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/huawei-ascend-p6.html">Huawei Ascend P6</a></p>
@@ -1080,7 +1080,7 @@
 <a class="btn alt" href="compare.html?a=samsung-galaxy-m10">Compare</a></div>
 </div></div><div class="card" data-name="oppo a33 oppo smartphones" data-brand="Oppo" data-price="73999" data-year="2015">
 <span class="badge disc">Discontinued</span>
-<div class="cardph">📱</div>
+<picture><source type="image/webp" srcset="img/oppo-a33/main.webp"><img class="cardimg" src="img/oppo-a33/main.jpg" alt="Oppo A33" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/oppo-a33.html">Oppo A33</a></p>

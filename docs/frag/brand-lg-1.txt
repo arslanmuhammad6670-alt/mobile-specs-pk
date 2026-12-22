@@ -1320,7 +1320,7 @@
 <a class="btn alt" href="../compare.html?a=lg-x-charge">Compare</a></div>
 </div></div><div class="card" data-name="lg k7i lg smartphones" data-brand="LG" data-price="12999" data-year="0">
 
-<div class="cardph">📱</div>
+<picture><source type="image/webp" srcset="../img/lg-k7i/main.webp"><img class="cardimg" src="../img/lg-k7i/main.jpg" alt="LG K7i" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/lg-k7i.html">LG K7i</a></p>

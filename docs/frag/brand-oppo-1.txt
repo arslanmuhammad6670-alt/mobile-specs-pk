@@ -250,7 +250,7 @@
 <a class="btn alt" href="../compare.html?a=oppo-a96">Compare</a></div>
 </div></div><div class="card" data-name="oppo a93s 5g oppo smartphones" data-brand="Oppo" data-price="60999" data-year="2021">
 <span class="badge disc">Discontinued</span>
-<div class="cardph">📱</div>
+<picture><source type="image/webp" srcset="../img/oppo-a93s-5g/main.webp"><img class="cardimg" src="../img/oppo-a93s-5g/main.jpg" alt="Oppo A93s 5G" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/oppo-a93s-5g.html">Oppo A93s 5G</a></p>
@@ -1730,7 +1730,7 @@
 <a class="btn alt" href="../compare.html?a=oppo-f21-pro-5g">Compare</a></div>
 </div></div><div class="card" data-name="oppo find oppo smartphones" data-brand="Oppo" data-price="30999" data-year="2012">
 <span class="badge disc">Discontinued</span>
-<div class="cardph">📱</div>
+<picture><source type="image/webp" srcset="../img/oppo-find/main.webp"><img class="cardimg" src="../img/oppo-find/main.jpg" alt="Oppo Find" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/oppo-find.html">Oppo Find</a></p>
@@ -2000,7 +2000,7 @@
 <a class="btn alt" href="../compare.html?a=oppo-ax7">Compare</a></div>
 </div></div><div class="card" data-name="oppo find n5 oppo smartphones" data-brand="Oppo" data-price="" data-year="2025">
 <span class="badge cont">Continued</span>
-<div class="cardph">📱</div>
+<picture><source type="image/webp" srcset="../img/oppo-find-n5/main.webp"><img class="cardimg" src="../img/oppo-find-n5/main.jpg" alt="Oppo Find N5" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/oppo-find-n5.html">Oppo Find N5</a></p>

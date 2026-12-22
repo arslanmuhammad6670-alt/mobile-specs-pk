@@ -180,7 +180,7 @@
 <a class="btn alt" href="compare.html?a=oppo-a31">Compare</a></div>
 </div></div><div class="card" data-name="oppo a33 oppo smartphones" data-brand="Oppo" data-price="73999" data-year="2015">
 <span class="badge disc">Discontinued</span>
-<div class="cardph">📱</div>
+<picture><source type="image/webp" srcset="img/oppo-a33/main.webp"><img class="cardimg" src="img/oppo-a33/main.jpg" alt="Oppo A33" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/oppo-a33.html">Oppo A33</a></p>
@@ -690,7 +690,7 @@
 <a class="btn alt" href="compare.html?a=vivo-x6">Compare</a></div>
 </div></div><div class="card" data-name="vivo y15s vivo smartphones" data-brand="Vivo" data-price="28999" data-year="2015">
 <span class="badge disc">Discontinued</span>
-<div class="cardph">📱</div>
+<picture><source type="image/webp" srcset="img/vivo-y15s/main.webp"><img class="cardimg" src="img/vivo-y15s/main.jpg" alt="Vivo Y15s" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/vivo-y15s.html">Vivo Y15s</a></p>
@@ -710,7 +710,7 @@
 <a class="btn alt" href="compare.html?a=vivo-y31-5g">Compare</a></div>
 </div></div><div class="card" data-name="vivo y35 vivo smartphones" data-brand="Vivo" data-price="114999" data-year="2015">
 <span class="badge disc">Discontinued</span>
-<div class="cardph">📱</div>
+<picture><source type="image/webp" srcset="img/vivo-y35/main.webp"><img class="cardimg" src="img/vivo-y35/main.jpg" alt="Vivo Y35" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/vivo-y35.html">Vivo Y35</a></p>
@@ -2400,7 +2400,7 @@
 <a class="btn alt" href="compare.html?a=huawei-ascend-p2">Compare</a></div>
 </div></div><div class="card" data-name="huawei ascend p6 huawei smartphones" data-brand="Huawei" data-price="70999" data-year="2013">
 <span class="badge disc">Discontinued</span>
-<div class="cardph">📱</div>
+<picture><source type="image/webp" srcset="img/huawei-ascend-p6/main.webp"><img class="cardimg" src="img/huawei-ascend-p6/main.jpg" alt="Huawei Ascend P6" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/huawei-ascend-p6.html">Huawei Ascend P6</a></p>
@@ -2860,7 +2860,7 @@
 <a class="btn alt" href="compare.html?a=sony-xperia-zr">Compare</a></div>
 </div></div><div class="card" data-name="vivo y15 vivo smartphones" data-brand="Vivo" data-price="21999" data-year="2013">
 <span class="badge disc">Discontinued</span>
-<div class="cardph">📱</div>
+<picture><source type="image/webp" srcset="img/vivo-y15/main.webp"><img class="cardimg" src="img/vivo-y15/main.jpg" alt="Vivo Y15" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/vivo-y15.html">Vivo Y15</a></p>
@@ -2870,7 +2870,7 @@
 <a class="btn alt" href="compare.html?a=vivo-y15">Compare</a></div>
 </div></div><div class="card" data-name="vivo y22 vivo smartphones" data-brand="Vivo" data-price="57999" data-year="2013">
 <span class="badge disc">Discontinued</span>
-<div class="cardph">📱</div>
+<picture><source type="image/webp" srcset="img/vivo-y22/main.webp"><img class="cardimg" src="img/vivo-y22/main.jpg" alt="Vivo Y22" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/vivo-y22.html">Vivo Y22</a></p>
@@ -3320,7 +3320,7 @@
 <a class="btn alt" href="compare.html?a=nokia-lumia-920">Compare</a></div>
 </div></div><div class="card" data-name="oppo find oppo smartphones" data-brand="Oppo" data-price="30999" data-year="2012">
 <span class="badge disc">Discontinued</span>
-<div class="cardph">📱</div>
+<picture><source type="image/webp" srcset="img/oppo-find/main.webp"><img class="cardimg" src="img/oppo-find/main.jpg" alt="Oppo Find" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/oppo-find.html">Oppo Find</a></p>

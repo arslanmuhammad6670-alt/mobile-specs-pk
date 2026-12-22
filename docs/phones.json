@@ -3605,30 +3605,36 @@
   "name": "Xiaomi Redmi Note 18 (China)",
   "brand": "Xiaomi",
   "cat": "Smartphones",
-  "price": null,
-  "price_pkr": null,
+  "price": 220,
+  "price_pkr": 60999,
   "path": "phones/xiaomi-redmi-note-18-5g-(china).html",
-  "sb": 15
+  "sb": 15,
+  "exp": 1,
+  "pl": "Expected price"
  },
  {
   "slug": "xiaomi-redmi-note-18-pro-5g-(china)",
   "name": "Xiaomi Redmi Note 18 Pro (China)",
   "brand": "Xiaomi",
   "cat": "Smartphones",
-  "price": null,
-  "price_pkr": null,
+  "price": 267,
+  "price_pkr": 73999,
   "path": "phones/xiaomi-redmi-note-18-pro-5g-(china).html",
-  "sb": 5
+  "sb": 5,
+  "exp": 1,
+  "pl": "Expected price"
  },
  {
   "slug": "xiaomi-redmi-note-18-pro-max-5g-(china)",
   "name": "Xiaomi Redmi Note 18 Pro Max (China)",
   "brand": "Xiaomi",
   "cat": "Smartphones",
-  "price": null,
-  "price_pkr": null,
+  "price": 311,
+  "price_pkr": 85999,
   "path": "phones/xiaomi-redmi-note-18-pro-max-5g-(china).html",
-  "sb": 17
+  "sb": 17,
+  "exp": 1,
+  "pl": "Expected price"
  },
  {
   "slug": "xiaomi-redmi-pad-3",
@@ -29488,11 +29494,11 @@
   "name": "Vivo X200 FE",
   "brand": "Vivo",
   "cat": "Smartphones",
-  "price": 600,
-  "price_pkr": 165999,
+  "price": 795,
+  "price_pkr": 219999,
   "path": "phones/vivo-x200-fe.html",
   "sb": 19,
-  "pl": "Estimated price"
+  "pl": "Official price"
  },
  {
   "slug": "vivo-y400-5g",
@@ -29752,11 +29758,12 @@
   "name": "Tecno Pop 4 LTE",
   "brand": "Tecno",
   "cat": "Smartphones",
-  "price": null,
-  "price_pkr": null,
+  "price": 49,
+  "price_pkr": 13499,
   "path": "phones/tecno-pop-4-lte.html",
   "sb": 1,
-  "unv": 1
+  "unv": 1,
+  "pl": "Official price"
  },
  {
   "slug": "tecno-phantom-x2",
@@ -29785,11 +29792,12 @@
   "name": "Tecno Camon 30 Pro 5G",
   "brand": "Tecno",
   "cat": "Smartphones",
-  "price": null,
-  "price_pkr": null,
+  "price": 361,
+  "price_pkr": 99999,
   "path": "phones/tecno-camon-30-pro-5g.html",
   "sb": 13,
-  "unv": 1
+  "unv": 1,
+  "pl": "Official price"
  },
  {
   "slug": "vivo-y21g",
@@ -29851,11 +29859,11 @@
   "name": "Vivo Y51s",
   "brand": "Vivo",
   "cat": "Smartphones",
-  "price": 282,
-  "price_pkr": 77999,
+  "price": 130,
+  "price_pkr": 35999,
   "path": "phones/vivo-y51s.html",
   "sb": 11,
-  "pl": "Estimated price"
+  "pl": "Official price"
  },
  {
   "slug": "vivo-s7e-5g",

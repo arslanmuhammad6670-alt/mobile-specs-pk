@@ -1,0 +1,191 @@
+[
+ {
+  "brand": "ZTE",
+  "cat": "Smartphones",
+  "hl": [
+   "200MP main camera (leaked)",
+   "Snapdragon 8 Elite Gen 5 (leaked)",
+   "7,100 mAh, 80W + 50W wireless (leaked)",
+   "14 Jan 2027 (global, tipped)"
+  ],
+  "name": "ZTE nubia Z90",
+  "price": null,
+  "price_src": "approx",
+  "rows": [
+   [
+    "Launch Year",
+    "2027 (Upcoming — global launch tipped for 14 January 2027 from leaked marketing material reported 18 December 2026; nubia has not officially confirmed the date or price; Pakistan launch not announced; specs below are leaked, final specs at launch)"
+   ],
+   [
+    "Region",
+    "Global (expected global version of the nubia NaviX Ultra already sold in China from CNY 5,499; China and global names differ, hardware reported unchanged)"
+   ],
+   [
+    "Network",
+    "GSM / HSPA / LTE / 5G"
+   ],
+   [
+    "Display",
+    "6.78 inches LTPO OLED, 1.5K resolution, 144Hz, 4,500 nits peak brightness, 1.09mm bezels (leaked)"
+   ],
+   [
+    "Body",
+    "7.62 mm thick, 208 g; IP68/IP69 dust and water resistance; IR blaster and AI key (leaked)"
+   ],
+   [
+    "Chipset",
+    "Qualcomm Snapdragon 8 Elite Gen 5 (leaked)"
+   ],
+   [
+    "Memory",
+    "12 GB / 512 GB and 16 GB / 512 GB (leaked; Starry Night special edition 16 GB / 512 GB, nubia online store exclusive)"
+   ],
+   [
+    "Main Camera",
+    "200 MP main camera with OIS + 50 MP ultrawide + 64 MP periscope telephoto with 3x optical zoom (leaked)"
+   ],
+   [
+    "Selfie Camera",
+    "32 MP front camera (leaked)"
+   ],
+   [
+    "Battery",
+    "7,100 mAh (leaked)"
+   ],
+   [
+    "Charging",
+    "80W wired and 50W wireless (leaked; the China NaviX Ultra supports 90W wired, so the wired figure needs official confirmation)"
+   ],
+   [
+    "Colors",
+    "Black, Blue, White, Starry Night (leaked)"
+   ],
+   [
+    "Variants",
+    "Price not announced; the China twin nubia NaviX Ultra starts at CNY 5,499 (about $820)"
+   ]
+  ],
+  "slug": "zte-nubia-z90",
+  "source": "https://www.gsmarena.com/nubia_z90_leak_reveals_colors_and_specs_global_launch_date_tipped-news-75957.php",
+  "tag": "Upcoming — expected 14 Jan 2027 (global launch tipped; specs leaked, price not announced)",
+  "year": 2027
+ },
+ {
+  "brand": "Samsung",
+  "cat": "Smartphones",
+  "hl": [
+   "6.7\" Super AMOLED 90Hz (rumoured)",
+   "Snapdragon SM4875 (leaked)",
+   "50MP main camera (rumoured)",
+   "Early Jan 2027 (expected)"
+  ],
+  "name": "Samsung Galaxy A18 5G",
+  "price": null,
+  "price_src": "approx",
+  "rows": [
+   [
+    "Launch Year",
+    "2027 (Upcoming — expected early January 2027, before the Galaxy S27 series; Samsung has not officially announced the phone, date or price; FCC approval 14 December 2026, Bluetooth SIG and TÜV Rheinland certifications listed; specs below are rumoured / certification-listed, final specs at launch)"
+   ],
+   [
+    "Region",
+    "Global (model numbers SM-A186B global/Europe, SM-A186U and SM-A186U1 USA, SM-A186W Canada, SM-A1860 China/Hong Kong in certification listings; Pakistan launch not announced)"
+   ],
+   [
+    "Network",
+    "GSM / HSPA / LTE / 5G"
+   ],
+   [
+    "Display",
+    "6.7 inches Super AMOLED, 2340 x 1080 pixels, 90Hz (rumoured, carried over from Galaxy A18 4G)"
+   ],
+   [
+    "Platform",
+    "Android 17, One UI 9.0 (expected)"
+   ],
+   [
+    "Chipset",
+    "Qualcomm Snapdragon SM4875 (trade listing leak; expected to be Snapdragon 4 Gen 6 — name not confirmed; some reports instead tip Exynos 1610, reports conflict)"
+   ],
+   [
+    "Memory",
+    "4 GB RAM, 128 GB storage base model (leaked); microSD expansion up to 2 TB (rumoured)"
+   ],
+   [
+    "Main Camera",
+    "50 MP main camera + ultrawide camera (rumoured; reports disagree on ultrawide resolution)"
+   ],
+   [
+    "Selfie Camera",
+    "13 MP front camera (rumoured)"
+   ],
+   [
+    "Battery",
+    "5,000 mAh (rumoured)"
+   ],
+   [
+    "Charging",
+    "25W wired (TÜV Rheinland certification)"
+   ],
+   [
+    "Colors",
+    "Black, Silver, Blue (leaked)"
+   ],
+   [
+    "Variants",
+    "Price not announced"
+   ]
+  ],
+  "slug": "samsung-galaxy-a18-5g",
+  "source": "https://mobile.androidauthority.com/galaxy-a18-5g-xcover-fr-leak-3743422/",
+  "tag": "Upcoming — expected Jan 2027 (certifications listed; specs rumoured, price not announced)",
+  "year": 2027
+ },
+ {
+  "brand": "itel",
+  "cat": "Smartphones",
+  "hl": [
+   "Airbag corner protection (teased)",
+   "2.01\" rear screen (teased)",
+   "7,000 mAh battery (teased)",
+   "Coming soon (India)"
+  ],
+  "name": "itel Atom 1 5G",
+  "price": null,
+  "price_src": "approx",
+  "rows": [
+   [
+    "Launch Year",
+    "2026 (Upcoming — teased 18-19 December 2026, listed as Coming Soon on itel India website; exact launch date and price not announced; Pakistan launch not announced; specs below are teased only, final specs at launch)"
+   ],
+   [
+    "Region",
+    "India (Flipkart exclusive in India; other markets not announced)"
+   ],
+   [
+    "Network",
+    "5G"
+   ],
+   [
+    "Display",
+    "6.78 inches main display + 2.01 inches rear screen (itel India homepage banner)"
+   ],
+   [
+    "Body",
+    "Cushioned translucent airbag corners integrated into the frame for drop protection (itel calls it the world's first airbag-corner smartphone — brand claim); IP65 dust and water resistance; SGS drop certification (itel India banner)"
+   ],
+   [
+    "Battery",
+    "7,000 mAh (itel India homepage banner)"
+   ],
+   [
+    "Variants",
+    "Price not announced; chipset, cameras, memory and charging not yet announced by itel"
+   ]
+  ],
+  "slug": "itel-atom-1-5g",
+  "source": "https://www.gsmarena.com/itel_is_bringing_a_familiar_phone_case_feature_to_its_upcoming_atom_series-news-75977.php",
+  "tag": "Upcoming — coming soon (India teaser; specs teased, price not announced)",
+  "year": 2026
+ }
+]

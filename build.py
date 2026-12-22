@@ -339,7 +339,11 @@ EXPECTED_SLUGS = {
     # nightly 2026-12-22: Lava Shark 3 5G (India-only launch 21 Dec 2026,
     # verified official INR 13,999 -> Expected at INR x 3, floor ...999
     # = Rs 40,999); not officially in Pakistan.
-    "lava-shark-3-5g"}
+    "lava-shark-3-5g",
+    # watch 2026-12-22: Honor Play11m finalised (China launch 21 Dec 2026,
+    # verified CNY 2,199 / $325 -> Expected at CNY x 41.3, floor ...999
+    # = Rs 89,999); not officially in Pakistan.
+    "honor-play11m-5g"}
 for _d in ALL:
     _d["price_expected"] = _d["slug"] in EXPECTED_SLUGS
 
@@ -1743,10 +1747,32 @@ def main():
     urls += [f"{d['folder']}/{d['slug']}.html" for d in ALL]
     urls += ["blog.html"] + [f"blog/{bp['slug']}.html" for bp in blog_posts]
     urls += [f"brands/{bslug(b)}.html" for b in BRANDS]
+    urls = list(dict.fromkeys(urls))
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
     sm += "".join(f"<url><loc>{BASE}{u}</loc></url>\n" for u in urls) + "</urlset>\n"
     write("sitemap.xml", sm)
-    write("robots.txt", f"User-agent: *\nAllow: /\nDisallow: /admin.html\nSitemap: {BASE}sitemap.xml\n")
+    # Split sitemaps under a new index name: GSC has shown "Couldn't fetch"
+    # for sitemap.xml since launch despite the file being valid/live, and
+    # resubmits never cleared it. Fresh filenames bypass the stuck entry.
+    groups = {}
+    for u in urls:
+        seg = u.split("/")[0] if "/" in u else "main"
+        groups.setdefault(seg, []).append(u)
+    children = []
+    for seg in sorted(groups, key=lambda s: (s != "main", s)):
+        gu = groups[seg]
+        chunks = [gu[i:i+1000] for i in range(0, len(gu), 1000)]
+        for ci, chunk in enumerate(chunks, 1):
+            name = f"sitemap-{seg}.xml" if len(chunks) == 1 else f"sitemap-{seg}-{ci}.xml"
+            body = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+            body += "".join(f"<url><loc>{BASE}{u}</loc></url>\n" for u in chunk) + "</urlset>\n"
+            write(name, body)
+            children.append(name)
+    idx = '<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+    idx += "".join(f"<sitemap><loc>{BASE}{n}</loc></sitemap>\n" for n in children) + "</sitemapindex>\n"
+    write("sitemap-index.xml", idx)
+    write("robots.txt", f"User-agent: *\nAllow: /\nDisallow: /admin.html\nSitemap: {BASE}sitemap-index.xml\nSitemap: {BASE}sitemap.xml\n")
+    print("SPLIT SITEMAPS:", children)
     from collections import Counter
     print("COUNTS:", dict(Counter(d["cat"] for d in ALL)))
     print(f"DONE: {len(ALL)} devices, {len(BRANDS)} brands, {len(urls)} urls in sitemap")

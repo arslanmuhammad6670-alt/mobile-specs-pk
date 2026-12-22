@@ -1,1 +1,65 @@
-[{"brand": "Oppo", "cat": "Smartphones", "hl": ["12,000 mAh-class battery", "80W charging (reported)", "Extreme drop resistance", "24 Dec 2026 (China)"], "name": "Oppo A7 Ultra (China)", "price": null, "price_src": "approx", "rows": [["Launch Year", "2026 (Upcoming — Oppo officially confirmed the A7 Ultra China launch on 24 December 2026, with reservations open in China and a two-year battery warranty for reserving buyers; price and Pakistan / global launch not announced; specs below are reported unless noted, final specs at launch)"], ["Region", "China (model PNC110 in China MIIT certification; other markets not announced)"], ["Battery", "12,000 mAh-class (about 11,900 mAh typical, 11,640 mAh rated in certification data; Glacier battery management chip reported)"], ["Charging", "80W wired (reported)"], ["Body", "Extreme drop resistance / reinforced shock-resistant structure (Oppo teaser theme); horizontal pill-shaped rear camera module (certification images)"], ["Colors", "Purple (certification images; full colour list not announced)"], ["Variants", "Price not announced; chipset, display and camera details not yet revealed by Oppo"]], "slug": "oppo-a7-ultra", "source": "https://www.gizchina.com/oppo-phones-2/oppo-a7-ultra-arrives-december-24-with-a-12000mah-battery-outlasting-the-10080mah-redmi-note-18-pro-max-on-paper", "tag": "Upcoming — expected 24 Dec 2026 (China launch officially confirmed by Oppo; specs reported, price not announced)", "year": 2026}]
+[
+ {
+  "brand": "Oppo",
+  "cat": "Smartphones",
+  "hl": [
+   "12,000 mAh battery (confirmed)",
+   "IP69K + Guinness drop resistance",
+   "50MP rear + 50MP selfie",
+   "24 Dec 2026 (China)"
+  ],
+  "name": "Oppo A7 Ultra (China)",
+  "price": null,
+  "price_src": "approx",
+  "rows": [
+   [
+    "Launch Year",
+    "2026 (Upcoming — Oppo officially confirmed the A7 Ultra China launch on 24 December 2026; microsite live on Oppo China store with pre-orders open; price and Pakistan / global launch not announced; chipset and display not yet confirmed by Oppo, final specs at launch)"
+   ],
+   [
+    "Region",
+    "China (model PNC110 in China MIIT certification; other markets not announced)"
+   ],
+   [
+    "Battery",
+    "12,000 mAh typical (11,640 mAh rated), confirmed by Oppo; about 1,500 charge cycles / seven years at one full charge every two days (Oppo lab claim)"
+   ],
+   [
+    "Charging",
+    "80W wired (reported, not yet confirmed by Oppo)"
+   ],
+   [
+    "Body",
+    "IP69K dust and water resistance; drop resistance certified by Guinness World Records (Oppo); wide horizontal rear camera module; snowflake pattern on the white version"
+   ],
+   [
+    "Platform",
+    "Android 17, ColorOS 17"
+   ],
+   [
+    "Memory",
+    "6 GB / 256 GB, 8 GB / 256 GB, 12 GB / 256 GB, 8 GB / 512 GB, 12 GB / 512 GB"
+   ],
+   [
+    "Main Camera",
+    "50 MP rear camera"
+   ],
+   [
+    "Selfie Camera",
+    "50 MP front camera"
+   ],
+   [
+    "Colors",
+    "Snow White, Glowing Red, Sand Moon Ash (names machine-translated from Chinese)"
+   ],
+   [
+    "Variants",
+    "Price not announced; chipset not yet confirmed by Oppo (a 22 December leak tips Dimensity 7400 Max and a 6.78-inch 1.5K display — unconfirmed)"
+   ]
+  ],
+  "slug": "oppo-a7-ultra",
+  "source": "https://www.gsmarena.com/oppo_a7_ultras_launch_date_is_set_and_its_battery_is_huge-news-76014.php",
+  "tag": "Upcoming — expected 24 Dec 2026 (China launch confirmed by Oppo; 12,000 mAh battery, price not announced)",
+  "year": 2026
+ }
+]

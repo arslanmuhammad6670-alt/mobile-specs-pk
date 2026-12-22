@@ -9,16 +9,16 @@
    "6.61\" 120Hz LCD"
   ],
   "name": "Honor Play11m (China)",
-  "price": null,
+  "price": 89999,
   "price_src": "approx",
   "rows": [
    [
     "Launch Year",
-    "2026 (Upcoming — listed on Honor's official China website on 20 December 2026; pricing and release date not yet announced; global / Pakistan launch not announced)"
+    "2026 (launched in China 21 December 2026, listed on Honor official China store; global / Pakistan launch not announced)"
    ],
    [
     "Region",
-    "China (listed on Honor China website; other markets not announced). Hardware appears to match the Honor Play11T (China) and Honor Play 80 Plus sold earlier under different names"
+    "China (Honor China store; other markets not announced). Hardware appears to match the Honor Play 80 Plus sold earlier under a different name"
    ],
    [
     "Network",
@@ -70,12 +70,12 @@
    ],
    [
     "Variants",
-    "Price not announced"
+    "China: 6 GB / 128 GB CNY 2,199 (about $325); other variant prices not announced"
    ]
   ],
   "slug": "honor-play11m-5g",
-  "source": "https://www.notebookcheck.net/Entry-level-Snapdragon-5G-smartphone-with-7-500-mAh-battery-and-up-to-12-GB-RAM-unveiled.1483868.0.html",
-  "tag": "Upcoming — listed in China Dec 2026 (price and release date not announced)",
+  "source": "https://www.gsmarena.com/honor_play11m_goes_official_with_a_snapdragon_4_gen_4_chipset_and_7500mah_battery-news-75998.php",
+  "tag": "China mein launch ho gaya: 7,500 mAh battery, Snapdragon 4 Gen 4 aur 6.61\" 120Hz LCD wala budget 5G phone",
   "year": 2026
  }
 ]

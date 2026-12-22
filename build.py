@@ -343,7 +343,13 @@ EXPECTED_SLUGS = {
     # watch 2026-12-22: Honor Play11m finalised (China launch 21 Dec 2026,
     # verified CNY 2,199 / $325 -> Expected at CNY x 41.3, floor ...999
     # = Rs 89,999); not officially in Pakistan.
-    "honor-play11m-5g"}
+    "honor-play11m-5g",
+    # nightly 2026-12-23: Redmi Note 18 / Pro / Pro Max finalised (China
+    # launch 22 Dec 2026, verified list CNY 1,499 / 1,799 / 2,099 ->
+    # Expected at CNY x 41.3, floor ...999 = Rs 60,999 / 73,999 / 85,999);
+    # not officially in Pakistan.
+    "xiaomi-redmi-note-18-5g-(china)", "xiaomi-redmi-note-18-pro-5g-(china)",
+    "xiaomi-redmi-note-18-pro-max-5g-(china)"}
 for _d in ALL:
     _d["price_expected"] = _d["slug"] in EXPECTED_SLUGS
 

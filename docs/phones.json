@@ -3667,10 +3667,12 @@
   "name": "Honor Play11m (China)",
   "brand": "Honor",
   "cat": "Smartphones",
-  "price": null,
-  "price_pkr": null,
+  "price": 325,
+  "price_pkr": 89999,
   "path": "phones/honor-play11m-5g.html",
-  "sb": 9
+  "sb": 9,
+  "exp": 1,
+  "pl": "Expected price"
  },
  {
   "slug": "lava-shark-3-5g",
@@ -3683,6 +3685,36 @@
   "sb": 12,
   "exp": 1,
   "pl": "Expected price"
+ },
+ {
+  "slug": "zte-nubia-z90",
+  "name": "ZTE nubia Z90",
+  "brand": "ZTE",
+  "cat": "Smartphones",
+  "price": null,
+  "price_pkr": null,
+  "path": "phones/zte-nubia-z90.html",
+  "sb": 11
+ },
+ {
+  "slug": "samsung-galaxy-a18-5g",
+  "name": "Samsung Galaxy A18 5G",
+  "brand": "Samsung",
+  "cat": "Smartphones",
+  "price": null,
+  "price_pkr": null,
+  "path": "phones/samsung-galaxy-a18-5g.html",
+  "sb": 21
+ },
+ {
+  "slug": "itel-atom-1-5g",
+  "name": "itel Atom 1 5G",
+  "brand": "itel",
+  "cat": "Smartphones",
+  "price": null,
+  "price_pkr": null,
+  "path": "phones/itel-atom-1-5g.html",
+  "sb": 9
  },
  {
   "slug": "samsung-galaxy-tab-s8",

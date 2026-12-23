@@ -70,7 +70,7 @@
 <a class="btn alt" href="compare.html?a=honor-play11-plus-5g">Compare</a></div>
 </div></div><div class="card" data-name="honor play11m (china) honor smartphones" data-brand="Honor" data-price="89999" data-year="2026">
 <span class="badge cont">Continued</span>
-<div class="cardph">📱</div>
+<picture><source type="image/webp" srcset="img/honor-play11m-5g/main.webp"><img class="cardimg" src="img/honor-play11m-5g/main.jpg" alt="Honor Play11m (China)" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/honor-play11m-5g.html">Honor Play11m (China)</a></p>
@@ -460,7 +460,7 @@
 <a class="btn alt" href="compare.html?a=huawei-mate-xt-2-ultimate-5g">Compare</a></div>
 </div></div><div class="card" data-name="huawei osta o1 pro huawei smartphones" data-brand="Huawei" data-price="236999" data-year="2026">
 <span class="badge cont">Continued</span>
-<div class="cardph">📱</div>
+<picture><source type="image/webp" srcset="img/huawei-osta-o1-pro-5g/main.webp"><img class="cardimg" src="img/huawei-osta-o1-pro-5g/main.jpg" alt="Huawei OSTA O1 Pro" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/huawei-osta-o1-pro-5g.html">Huawei OSTA O1 Pro</a></p>
@@ -720,7 +720,7 @@
 <a class="btn alt" href="compare.html?a=infinix-smart-20-hd">Compare</a></div>
 </div></div><div class="card" data-name="itel a300x itel smartphones" data-brand="Itel" data-price="" data-year="2026">
 <span class="badge cont">Continued</span>
-<div class="cardph">📱</div>
+<picture><source type="image/webp" srcset="img/itel-a300x/main.webp"><img class="cardimg" src="img/itel-a300x/main.jpg" alt="Itel A300x" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/itel-a300x.html">Itel A300x</a></p>
@@ -730,7 +730,7 @@
 <a class="btn alt" href="compare.html?a=itel-a300x">Compare</a></div>
 </div></div><div class="card" data-name="lava bold n4 5g lava smartphones" data-brand="Lava" data-price="40999" data-year="2026">
 <span class="badge cont">Continued</span>
-<div class="cardph">📱</div>
+<picture><source type="image/webp" srcset="img/lava-bold-n4-5g/main.webp"><img class="cardimg" src="img/lava-bold-n4-5g/main.jpg" alt="Lava Bold N4 5G" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/lava-bold-n4-5g.html">Lava Bold N4 5G</a></p>
@@ -2870,7 +2870,7 @@
 <a class="btn alt" href="compare.html?a=tecno-spark-go-3-pro">Compare</a></div>
 </div></div><div class="card" data-name="ulefone armor 35 pro ulefone smartphones" data-brand="Ulefone" data-price="118999" data-year="2026">
 <span class="badge cont">Continued</span>
-<div class="cardph">📱</div>
+<picture><source type="image/webp" srcset="img/ulefone-armor-35-pro/main.webp"><img class="cardimg" src="img/ulefone-armor-35-pro/main.jpg" alt="Ulefone Armor 35 Pro" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/ulefone-armor-35-pro.html">Ulefone Armor 35 Pro</a></p>
@@ -2920,7 +2920,7 @@
 <a class="btn alt" href="compare.html?a=vivo-s70-5g">Compare</a></div>
 </div></div><div class="card" data-name="vivo s70 flagship edition vivo smartphones" data-brand="Vivo" data-price="164999" data-year="2026">
 <span class="badge cont">Continued</span>
-<div class="cardph">📱</div>
+<picture><source type="image/webp" srcset="img/vivo-s70-flagship-edition-5g/main.webp"><img class="cardimg" src="img/vivo-s70-flagship-edition-5g/main.jpg" alt="Vivo S70 Flagship Edition" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/vivo-s70-flagship-edition-5g.html">Vivo S70 Flagship Edition</a></p>

@@ -2330,7 +2330,7 @@
 <a class="btn alt" href="compare.html?a=oppo-a1-energy-edition">Compare</a></div>
 </div></div><div class="card" data-name="oppo a3-a40m oppo smartphones" data-brand="Oppo" data-price="" data-year="0">
 
-<div class="cardph">📱</div>
+<picture><source type="image/webp" srcset="img/oppo-a3-a40m/main.webp"><img class="cardimg" src="img/oppo-a3-a40m/main.jpg" alt="Oppo A3-A40M" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/oppo-a3-a40m.html">Oppo A3-A40M</a></p>

@@ -38847,8 +38847,8 @@
    "5000 mAh"
   ],
   "name": "Nothing Phone (3a)",
-  "price": null,
-  "price_src": "approx",
+  "price": 162999,
+  "price_src": "https://priceoye.pk/mobiles/nothing/nothing-phone-3a",
   "price_unverified": true,
   "rows": [
    [
@@ -42984,8 +42984,8 @@
    "5000 mAh"
   ],
   "name": "OnePlus Nord N100",
-  "price": 21999,
-  "price_src": "approx",
+  "price": 22499,
+  "price_src": "https://priceoye.pk/mobiles/oneplus/oneplus-nord-n100",
   "rows": [
    [
     "Launch Year",

@@ -3543,20 +3543,24 @@
   "name": "Oppo Reno17",
   "brand": "Oppo",
   "cat": "Smartphones",
-  "price": null,
-  "price_pkr": null,
+  "price": 763,
+  "price_pkr": 210999,
   "path": "phones/oppo-reno17-5g.html",
-  "sb": 5
+  "sb": 5,
+  "exp": 1,
+  "pl": "Expected price"
  },
  {
   "slug": "oppo-reno17-f-5g",
   "name": "Oppo Reno17 F",
   "brand": "Oppo",
   "cat": "Smartphones",
-  "price": null,
-  "price_pkr": null,
+  "price": 517,
+  "price_pkr": 142999,
   "path": "phones/oppo-reno17-f-5g.html",
-  "sb": 20
+  "sb": 20,
+  "exp": 1,
+  "pl": "Expected price"
  },
  {
   "slug": "honor-x90-pro-max-5g",
@@ -3721,6 +3725,46 @@
   "price_pkr": null,
   "path": "phones/itel-atom-1-5g.html",
   "sb": 9
+ },
+ {
+  "slug": "xiaomi-redmi-note-17-aura-edition-5g",
+  "name": "Xiaomi Redmi Note 17 Aura Edition",
+  "brand": "Xiaomi",
+  "cat": "Smartphones",
+  "price": null,
+  "price_pkr": null,
+  "path": "phones/xiaomi-redmi-note-17-aura-edition-5g.html",
+  "sb": 8
+ },
+ {
+  "slug": "xiaomi-redmi-watch-6-lite",
+  "name": "Xiaomi Redmi Watch 6 Lite",
+  "brand": "Xiaomi",
+  "cat": "Smartwatches",
+  "price": null,
+  "price_pkr": null,
+  "path": "smartwatches/xiaomi-redmi-watch-6-lite.html",
+  "sb": 23
+ },
+ {
+  "slug": "philips-a18-4g",
+  "name": "Philips A18 4G",
+  "brand": "Philips",
+  "cat": "Smartphones",
+  "price": null,
+  "price_pkr": null,
+  "path": "phones/philips-a18-4g.html",
+  "sb": 15
+ },
+ {
+  "slug": "nothing-phone-(5a)-lite-5g",
+  "name": "Nothing Phone (5a) Lite",
+  "brand": "Nothing",
+  "cat": "Smartphones",
+  "price": null,
+  "price_pkr": null,
+  "path": "phones/nothing-phone-(5a)-lite-5g.html",
+  "sb": 18
  },
  {
   "slug": "samsung-galaxy-tab-s8",

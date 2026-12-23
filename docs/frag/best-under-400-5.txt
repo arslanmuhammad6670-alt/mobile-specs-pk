@@ -1,6 +1,6 @@
 <div class="card" data-name="xiaomi redmi note 14s xiaomi smartphones" data-brand="Xiaomi" data-price="68999" data-year="2025">
 <span class="badge cont">Continued</span>
-<picture><source type="image/webp" srcset="img/xiaomi-redmi-note-14s/main.webp"><img class="cardimg" src="img/xiaomi-redmi-note-14s/main.jpg" alt="Xiaomi Redmi Note 14s" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/xiaomi-redmi-note-14s/main-card.webp"><img class="cardimg" src="img/xiaomi-redmi-note-14s/main-card.jpg" alt="Xiaomi Redmi Note 14s" width="480" height="480" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/xiaomi-redmi-note-14s.html">Xiaomi Redmi Note 14s</a></p>
@@ -10,7 +10,7 @@
 <a class="btn alt" href="compare.html?a=xiaomi-redmi-note-14s">Compare</a></div>
 </div></div><div class="card" data-name="tecno camon slim 4g tecno smartphones" data-brand="Tecno" data-price="69999" data-year="2026">
 <span class="badge cont">Continued</span>
-<picture><source type="image/webp" srcset="img/tecno-camon-slim/main.webp"><img class="cardimg" src="img/tecno-camon-slim/main.jpg" alt="Tecno Camon Slim 4G" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/tecno-camon-slim/main-card.webp"><img class="cardimg" src="img/tecno-camon-slim/main-card.jpg" alt="Tecno Camon Slim 4G" width="480" height="480" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/tecno-camon-slim.html">Tecno Camon Slim 4G</a></p>
@@ -20,7 +20,7 @@
 <a class="btn alt" href="compare.html?a=tecno-camon-slim">Compare</a></div>
 </div></div><div class="card" data-name="oneplus ace 5 racing oneplus smartphones" data-brand="OnePlus" data-price="69999" data-year="2025">
 <span class="badge cont">Continued</span>
-<picture><source type="image/webp" srcset="img/oneplus-ace-5-racing-5g/main.webp"><img class="cardimg" src="img/oneplus-ace-5-racing-5g/main.jpg" alt="OnePlus Ace 5 Racing" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/oneplus-ace-5-racing-5g/main-card.webp"><img class="cardimg" src="img/oneplus-ace-5-racing-5g/main-card.jpg" alt="OnePlus Ace 5 Racing" width="480" height="480" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/oneplus-ace-5-racing-5g.html">OnePlus Ace 5 Racing</a></p>
@@ -480,7 +480,7 @@
 <a class="btn alt" href="compare.html?a=oppo-a95-5g">Compare</a></div>
 </div></div><div class="card" data-name="huawei ascend p6 huawei smartphones" data-brand="Huawei" data-price="70999" data-year="2013">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/huawei-ascend-p6/main.webp"><img class="cardimg" src="img/huawei-ascend-p6/main.jpg" alt="Huawei Ascend P6" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/huawei-ascend-p6/main-card.webp"><img class="cardimg" src="img/huawei-ascend-p6/main-card.jpg" alt="Huawei Ascend P6" width="480" height="480" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/huawei-ascend-p6.html">Huawei Ascend P6</a></p>
@@ -1080,7 +1080,7 @@
 <a class="btn alt" href="compare.html?a=samsung-galaxy-m10">Compare</a></div>
 </div></div><div class="card" data-name="oppo a33 oppo smartphones" data-brand="Oppo" data-price="73999" data-year="2015">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/oppo-a33/main.webp"><img class="cardimg" src="img/oppo-a33/main.jpg" alt="Oppo A33" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/oppo-a33/main-card.webp"><img class="cardimg" src="img/oppo-a33/main-card.jpg" alt="Oppo A33" width="480" height="349" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/oppo-a33.html">Oppo A33</a></p>

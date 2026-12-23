@@ -1,4 +1,34 @@
-<div class="card" data-name="lg g4 lg smartphones" data-brand="LG" data-price="92999" data-year="2015">
+<div class="card" data-name="huawei y635 huawei smartphones" data-brand="Huawei" data-price="42999" data-year="2015">
+<span class="badge disc">Discontinued</span>
+<picture><source type="image/webp" srcset="img/huawei-y635/main-card.webp"><img class="cardimg" src="img/huawei-y635/main-card.jpg" alt="Huawei Y635" width="480" height="480" loading="lazy"></picture>
+<div class="cbody">
+<span class="cat">Smartphones</span>
+<p class="ct"><a href="phones/huawei-y635.html">Huawei Y635</a></p>
+<div class="price"><span class="prc" data-pkr="42999"><b class="pkrv">Rs 42,999</b> <span class="usdv">$155</span></span><span class="plabel">Estimated price</span></div><div class="spec">5.0&quot; display</div><div class="spec">Quad-core 1.2 GHz</div><div class="spec">1 GB RAM</div><div class="spec">2000 mAh</div>
+<div class="spec">5.0&quot; display · Quad-core 1.2 GHz · 1 GB RAM · 2000 mAh</div>
+<div class="btnrow"><a class="btn" href="phones/huawei-y635.html">Full Specs</a>
+<a class="btn alt" href="compare.html?a=huawei-y635">Compare</a></div>
+</div></div><div class="card" data-name="lg g flex 2 lg smartphones" data-brand="LG" data-price="" data-year="2015">
+<span class="badge disc">Discontinued</span>
+<picture><source type="image/webp" srcset="img/lg-g-flex-2/main-card.webp"><img class="cardimg" src="img/lg-g-flex-2/main-card.jpg" alt="LG G Flex 2" width="480" height="480" loading="lazy"></picture>
+<div class="cbody">
+<span class="cat">Smartphones</span>
+<p class="ct"><a href="phones/lg-g-flex-2.html">LG G Flex 2</a></p>
+<div class="price"><span class="usdv">Price not verified</span></div><div class="spec">5.5&quot; display</div><div class="spec">Qualcomm MSM8994 Snapdragon 810</div><div class="spec">2 / 3 GB RAM</div><div class="spec">3000 mAh</div>
+<div class="spec">5.5&quot; display · Qualcomm MSM8994 Snapdragon 810 · 2 / 3 GB RAM · 3000 mAh</div>
+<div class="btnrow"><a class="btn" href="phones/lg-g-flex-2.html">Full Specs</a>
+<a class="btn alt" href="compare.html?a=lg-g-flex-2">Compare</a></div>
+</div></div><div class="card" data-name="lg g stylo lg smartphones" data-brand="LG" data-price="55999" data-year="2015">
+<span class="badge disc">Discontinued</span>
+<picture><source type="image/webp" srcset="img/lg-g-stylo/main-card.webp"><img class="cardimg" src="img/lg-g-stylo/main-card.jpg" alt="LG G Stylo" width="480" height="480" loading="lazy"></picture>
+<div class="cbody">
+<span class="cat">Smartphones</span>
+<p class="ct"><a href="phones/lg-g-stylo.html">LG G Stylo</a></p>
+<div class="price"><span class="prc" data-pkr="55999"><b class="pkrv">Rs 55,999</b> <span class="usdv">$202</span></span><span class="plabel">Estimated price</span></div><div class="spec">5.7&quot; display</div><div class="spec">Qualcomm MSM8916 Snapdragon 410</div><div class="spec">1 / 2 GB RAM</div><div class="spec">3000 mAh</div>
+<div class="spec">5.7&quot; display · Qualcomm MSM8916 Snapdragon 410 · 1 / 2 GB RAM · 3000 mAh</div>
+<div class="btnrow"><a class="btn" href="phones/lg-g-stylo.html">Full Specs</a>
+<a class="btn alt" href="compare.html?a=lg-g-stylo">Compare</a></div>
+</div></div><div class="card" data-name="lg g4 lg smartphones" data-brand="LG" data-price="92999" data-year="2015">
 <span class="badge disc">Discontinued</span>
 <picture><source type="image/webp" srcset="img/lg-g4/main-card.webp"><img class="cardimg" src="img/lg-g4/main-card.jpg" alt="LG G4" width="480" height="480" loading="lazy"></picture>
 <div class="cbody">
@@ -180,7 +210,7 @@
 <a class="btn alt" href="compare.html?a=oppo-a31">Compare</a></div>
 </div></div><div class="card" data-name="oppo a33 oppo smartphones" data-brand="Oppo" data-price="73999" data-year="2015">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/oppo-a33/main.webp"><img class="cardimg" src="img/oppo-a33/main.jpg" alt="Oppo A33" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/oppo-a33/main-card.webp"><img class="cardimg" src="img/oppo-a33/main-card.jpg" alt="Oppo A33" width="480" height="349" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/oppo-a33.html">Oppo A33</a></p>
@@ -690,7 +720,7 @@
 <a class="btn alt" href="compare.html?a=vivo-x6">Compare</a></div>
 </div></div><div class="card" data-name="vivo y15s vivo smartphones" data-brand="Vivo" data-price="28999" data-year="2015">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/vivo-y15s/main.webp"><img class="cardimg" src="img/vivo-y15s/main.jpg" alt="Vivo Y15s" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/vivo-y15s/main-card.webp"><img class="cardimg" src="img/vivo-y15s/main-card.jpg" alt="Vivo Y15s" width="440" height="480" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/vivo-y15s.html">Vivo Y15s</a></p>
@@ -710,7 +740,7 @@
 <a class="btn alt" href="compare.html?a=vivo-y31-5g">Compare</a></div>
 </div></div><div class="card" data-name="vivo y35 vivo smartphones" data-brand="Vivo" data-price="114999" data-year="2015">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/vivo-y35/main.webp"><img class="cardimg" src="img/vivo-y35/main.jpg" alt="Vivo Y35" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/vivo-y35/main-card.webp"><img class="cardimg" src="img/vivo-y35/main-card.jpg" alt="Vivo Y35" width="480" height="259" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/vivo-y35.html">Vivo Y35</a></p>
@@ -2400,7 +2430,7 @@
 <a class="btn alt" href="compare.html?a=huawei-ascend-p2">Compare</a></div>
 </div></div><div class="card" data-name="huawei ascend p6 huawei smartphones" data-brand="Huawei" data-price="70999" data-year="2013">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/huawei-ascend-p6/main.webp"><img class="cardimg" src="img/huawei-ascend-p6/main.jpg" alt="Huawei Ascend P6" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/huawei-ascend-p6/main-card.webp"><img class="cardimg" src="img/huawei-ascend-p6/main-card.jpg" alt="Huawei Ascend P6" width="480" height="480" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/huawei-ascend-p6.html">Huawei Ascend P6</a></p>
@@ -2860,7 +2890,7 @@
 <a class="btn alt" href="compare.html?a=sony-xperia-zr">Compare</a></div>
 </div></div><div class="card" data-name="vivo y15 vivo smartphones" data-brand="Vivo" data-price="21999" data-year="2013">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/vivo-y15/main.webp"><img class="cardimg" src="img/vivo-y15/main.jpg" alt="Vivo Y15" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/vivo-y15/main-card.webp"><img class="cardimg" src="img/vivo-y15/main-card.jpg" alt="Vivo Y15" width="289" height="480" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/vivo-y15.html">Vivo Y15</a></p>
@@ -2870,7 +2900,7 @@
 <a class="btn alt" href="compare.html?a=vivo-y15">Compare</a></div>
 </div></div><div class="card" data-name="vivo y22 vivo smartphones" data-brand="Vivo" data-price="57999" data-year="2013">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/vivo-y22/main.webp"><img class="cardimg" src="img/vivo-y22/main.jpg" alt="Vivo Y22" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/vivo-y22/main-card.webp"><img class="cardimg" src="img/vivo-y22/main-card.jpg" alt="Vivo Y22" width="289" height="480" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/vivo-y22.html">Vivo Y22</a></p>
@@ -3320,7 +3350,7 @@
 <a class="btn alt" href="compare.html?a=nokia-lumia-920">Compare</a></div>
 </div></div><div class="card" data-name="oppo find oppo smartphones" data-brand="Oppo" data-price="30999" data-year="2012">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/oppo-find/main.webp"><img class="cardimg" src="img/oppo-find/main.jpg" alt="Oppo Find" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/oppo-find/main-card.webp"><img class="cardimg" src="img/oppo-find/main-card.jpg" alt="Oppo Find" width="480" height="263" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/oppo-find.html">Oppo Find</a></p>
@@ -3968,34 +3998,4 @@
 <div class="spec">4.0&quot; display · 680 MHz ARM 11 · 1200 mAh</div>
 <div class="btnrow"><a class="btn" href="phones/nokia-x7-00.html">Full Specs</a>
 <a class="btn alt" href="compare.html?a=nokia-x7-00">Compare</a></div>
-</div></div><div class="card" data-name="samsung galaxy mini samsung smartphones" data-brand="Samsung" data-price="" data-year="2011">
-<span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/samsung-galaxy-mini/main-card.webp"><img class="cardimg" src="img/samsung-galaxy-mini/main-card.jpg" alt="Samsung Galaxy Mini" width="480" height="480" loading="lazy"></picture>
-<div class="cbody">
-<span class="cat">Smartphones</span>
-<p class="ct"><a href="phones/samsung-galaxy-mini.html">Samsung Galaxy Mini</a></p>
-<div class="price"><span class="usdv">Price not verified</span></div><div class="spec">3.14&quot; display</div><div class="spec">Qualcomm MSM7227 Snapdragon S1</div><div class="spec">1200 mAh</div>
-<div class="spec">3.14&quot; display · Qualcomm MSM7227 Snapdragon S1 · 1200 mAh</div>
-<div class="btnrow"><a class="btn" href="phones/samsung-galaxy-mini.html">Full Specs</a>
-<a class="btn alt" href="compare.html?a=samsung-galaxy-mini">Compare</a></div>
-</div></div><div class="card" data-name="samsung galaxy nexus samsung smartphones" data-brand="Samsung" data-price="" data-year="2011">
-<span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/samsung-galaxy-nexus/main-card.webp"><img class="cardimg" src="img/samsung-galaxy-nexus/main-card.jpg" alt="Samsung Galaxy Nexus" width="480" height="480" loading="lazy"></picture>
-<div class="cbody">
-<span class="cat">Smartphones</span>
-<p class="ct"><a href="phones/samsung-galaxy-nexus.html">Samsung Galaxy Nexus</a></p>
-<div class="price"><span class="usdv">Price not verified</span></div><div class="spec">4.65&quot; display</div><div class="spec">TI OMAP 4460</div><div class="spec">1 GB RAM</div><div class="spec">1750 mAh</div>
-<div class="spec">4.65&quot; display · TI OMAP 4460 · 1 GB RAM · 1750 mAh</div>
-<div class="btnrow"><a class="btn" href="phones/samsung-galaxy-nexus.html">Full Specs</a>
-<a class="btn alt" href="compare.html?a=samsung-galaxy-nexus">Compare</a></div>
-</div></div><div class="card" data-name="samsung galaxy s2 samsung smartphones" data-brand="Samsung" data-price="" data-year="2011">
-<span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/samsung-galaxy-s2/main-card.webp"><img class="cardimg" src="img/samsung-galaxy-s2/main-card.jpg" alt="Samsung Galaxy S2" width="480" height="480" loading="lazy"></picture>
-<div class="cbody">
-<span class="cat">Smartphones</span>
-<p class="ct"><a href="phones/samsung-galaxy-s2.html">Samsung Galaxy S2</a></p>
-<div class="price"><span class="usdv">Price not verified</span></div><div class="spec">4.3&quot; display</div><div class="spec">Exynos 4210 Dual</div><div class="spec">1 GB RAM</div><div class="spec">1650 mAh</div>
-<div class="spec">4.3&quot; display · Exynos 4210 Dual · 1 GB RAM · 1650 mAh</div>
-<div class="btnrow"><a class="btn" href="phones/samsung-galaxy-s2.html">Full Specs</a>
-<a class="btn alt" href="compare.html?a=samsung-galaxy-s2">Compare</a></div>
 </div></div>

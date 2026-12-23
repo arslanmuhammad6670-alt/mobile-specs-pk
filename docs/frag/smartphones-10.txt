@@ -1,4 +1,34 @@
-<div class="card" data-name="alcatel ot-890d alcatel smartphones" data-brand="Alcatel" data-price="" data-year="2011">
+<div class="card" data-name="samsung galaxy mini samsung smartphones" data-brand="Samsung" data-price="" data-year="2011">
+<span class="badge disc">Discontinued</span>
+<picture><source type="image/webp" srcset="img/samsung-galaxy-mini/main-card.webp"><img class="cardimg" src="img/samsung-galaxy-mini/main-card.jpg" alt="Samsung Galaxy Mini" width="480" height="480" loading="lazy"></picture>
+<div class="cbody">
+<span class="cat">Smartphones</span>
+<p class="ct"><a href="phones/samsung-galaxy-mini.html">Samsung Galaxy Mini</a></p>
+<div class="price"><span class="usdv">Price not verified</span></div><div class="spec">3.14&quot; display</div><div class="spec">Qualcomm MSM7227 Snapdragon S1</div><div class="spec">1200 mAh</div>
+<div class="spec">3.14&quot; display · Qualcomm MSM7227 Snapdragon S1 · 1200 mAh</div>
+<div class="btnrow"><a class="btn" href="phones/samsung-galaxy-mini.html">Full Specs</a>
+<a class="btn alt" href="compare.html?a=samsung-galaxy-mini">Compare</a></div>
+</div></div><div class="card" data-name="samsung galaxy nexus samsung smartphones" data-brand="Samsung" data-price="" data-year="2011">
+<span class="badge disc">Discontinued</span>
+<picture><source type="image/webp" srcset="img/samsung-galaxy-nexus/main-card.webp"><img class="cardimg" src="img/samsung-galaxy-nexus/main-card.jpg" alt="Samsung Galaxy Nexus" width="480" height="480" loading="lazy"></picture>
+<div class="cbody">
+<span class="cat">Smartphones</span>
+<p class="ct"><a href="phones/samsung-galaxy-nexus.html">Samsung Galaxy Nexus</a></p>
+<div class="price"><span class="usdv">Price not verified</span></div><div class="spec">4.65&quot; display</div><div class="spec">TI OMAP 4460</div><div class="spec">1 GB RAM</div><div class="spec">1750 mAh</div>
+<div class="spec">4.65&quot; display · TI OMAP 4460 · 1 GB RAM · 1750 mAh</div>
+<div class="btnrow"><a class="btn" href="phones/samsung-galaxy-nexus.html">Full Specs</a>
+<a class="btn alt" href="compare.html?a=samsung-galaxy-nexus">Compare</a></div>
+</div></div><div class="card" data-name="samsung galaxy s2 samsung smartphones" data-brand="Samsung" data-price="" data-year="2011">
+<span class="badge disc">Discontinued</span>
+<picture><source type="image/webp" srcset="img/samsung-galaxy-s2/main-card.webp"><img class="cardimg" src="img/samsung-galaxy-s2/main-card.jpg" alt="Samsung Galaxy S2" width="480" height="480" loading="lazy"></picture>
+<div class="cbody">
+<span class="cat">Smartphones</span>
+<p class="ct"><a href="phones/samsung-galaxy-s2.html">Samsung Galaxy S2</a></p>
+<div class="price"><span class="usdv">Price not verified</span></div><div class="spec">4.3&quot; display</div><div class="spec">Exynos 4210 Dual</div><div class="spec">1 GB RAM</div><div class="spec">1650 mAh</div>
+<div class="spec">4.3&quot; display · Exynos 4210 Dual · 1 GB RAM · 1650 mAh</div>
+<div class="btnrow"><a class="btn" href="phones/samsung-galaxy-s2.html">Full Specs</a>
+<a class="btn alt" href="compare.html?a=samsung-galaxy-s2">Compare</a></div>
+</div></div><div class="card" data-name="alcatel ot-890d alcatel smartphones" data-brand="Alcatel" data-price="" data-year="2011">
 <span class="badge disc">Discontinued</span>
 <picture><source type="image/webp" srcset="img/alcatel-ot-890d/main-card.webp"><img class="cardimg" src="img/alcatel-ot-890d/main-card.jpg" alt="alcatel OT-890D" width="480" height="480" loading="lazy"></picture>
 <div class="cbody">
@@ -2020,7 +2050,7 @@
 <a class="btn alt" href="compare.html?a=huawei-enjoy-50">Compare</a></div>
 </div></div><div class="card" data-name="huawei honor 9i huawei smartphones" data-brand="Huawei" data-price="" data-year="0">
 
-<picture><source type="image/webp" srcset="img/huawei-honor-9i/main.webp"><img class="cardimg" src="img/huawei-honor-9i/main.jpg" alt="Huawei Honor 9i" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/huawei-honor-9i/main-card.webp"><img class="cardimg" src="img/huawei-honor-9i/main-card.jpg" alt="Huawei Honor 9i" width="480" height="480" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/huawei-honor-9i.html">Huawei Honor 9i</a></p>
@@ -2150,7 +2180,7 @@
 <a class="btn alt" href="compare.html?a=lg-g3-beat">Compare</a></div>
 </div></div><div class="card" data-name="lg k7i lg smartphones" data-brand="LG" data-price="12999" data-year="0">
 
-<picture><source type="image/webp" srcset="img/lg-k7i/main.webp"><img class="cardimg" src="img/lg-k7i/main.jpg" alt="LG K7i" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/lg-k7i/main-card.webp"><img class="cardimg" src="img/lg-k7i/main-card.jpg" alt="LG K7i" width="480" height="269" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/lg-k7i.html">LG K7i</a></p>
@@ -2810,7 +2840,7 @@
 <a class="btn alt" href="compare.html?a=tecno-pop-20">Compare</a></div>
 </div></div><div class="card" data-name="tecno pop 20c tecno smartphones" data-brand="Tecno" data-price="" data-year="0">
 
-<picture><source type="image/webp" srcset="img/tecno-pop-20c/main.webp"><img class="cardimg" src="img/tecno-pop-20c/main.jpg" alt="Tecno Pop 20c" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/tecno-pop-20c/main-card.webp"><img class="cardimg" src="img/tecno-pop-20c/main-card.jpg" alt="Tecno Pop 20c" width="480" height="480" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/tecno-pop-20c.html">Tecno Pop 20c</a></p>
@@ -3060,7 +3090,7 @@
 <a class="btn alt" href="compare.html?a=xiaomi-15t-pro">Compare</a></div>
 </div></div><div class="card" data-name="xiaomi mi max prime xiaomi smartphones" data-brand="Xiaomi" data-price="61999" data-year="0">
 
-<picture><source type="image/webp" srcset="img/xiaomi-mi-max-prime/main.webp"><img class="cardimg" src="img/xiaomi-mi-max-prime/main.jpg" alt="Xiaomi Mi Max Prime" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/xiaomi-mi-max-prime/main-card.webp"><img class="cardimg" src="img/xiaomi-mi-max-prime/main-card.jpg" alt="Xiaomi Mi Max Prime" width="446" height="480" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/xiaomi-mi-max-prime.html">Xiaomi Mi Max Prime</a></p>

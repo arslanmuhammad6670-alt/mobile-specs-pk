@@ -50,7 +50,7 @@
 <a class="btn alt" href="../compare.html?a=vivo-y93">Compare</a></div>
 </div></div><div class="card" data-name="vivo y35 vivo smartphones" data-brand="Vivo" data-price="114999" data-year="2015">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="../img/vivo-y35/main.webp"><img class="cardimg" src="../img/vivo-y35/main.jpg" alt="Vivo Y35" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/vivo-y35/main-card.webp"><img class="cardimg" src="../img/vivo-y35/main-card.jpg" alt="Vivo Y35" width="480" height="259" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/vivo-y35.html">Vivo Y35</a></p>
@@ -100,7 +100,7 @@
 <a class="btn alt" href="../compare.html?a=vivo-y91i">Compare</a></div>
 </div></div><div class="card" data-name="vivo y22 vivo smartphones" data-brand="Vivo" data-price="57999" data-year="2013">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="../img/vivo-y22/main.webp"><img class="cardimg" src="../img/vivo-y22/main.jpg" alt="Vivo Y22" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/vivo-y22/main-card.webp"><img class="cardimg" src="../img/vivo-y22/main-card.jpg" alt="Vivo Y22" width="289" height="480" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/vivo-y22.html">Vivo Y22</a></p>
@@ -110,7 +110,7 @@
 <a class="btn alt" href="../compare.html?a=vivo-y22">Compare</a></div>
 </div></div><div class="card" data-name="vivo y15s vivo smartphones" data-brand="Vivo" data-price="28999" data-year="2015">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="../img/vivo-y15s/main.webp"><img class="cardimg" src="../img/vivo-y15s/main.jpg" alt="Vivo Y15s" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/vivo-y15s/main-card.webp"><img class="cardimg" src="../img/vivo-y15s/main-card.jpg" alt="Vivo Y15s" width="440" height="480" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/vivo-y15s.html">Vivo Y15s</a></p>
@@ -1320,7 +1320,7 @@
 <a class="btn alt" href="../compare.html?a=vivo-y51l">Compare</a></div>
 </div></div><div class="card" data-name="vivo y15 vivo smartphones" data-brand="Vivo" data-price="21999" data-year="2013">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="../img/vivo-y15/main.webp"><img class="cardimg" src="../img/vivo-y15/main.jpg" alt="Vivo Y15" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/vivo-y15/main-card.webp"><img class="cardimg" src="../img/vivo-y15/main-card.jpg" alt="Vivo Y15" width="289" height="480" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/vivo-y15.html">Vivo Y15</a></p>
@@ -3110,7 +3110,7 @@
 <a class="btn alt" href="../compare.html?a=vivo-iqoo-z9s-5g">Compare</a></div>
 </div></div><div class="card" data-name="vivo t1 44w vivo smartphones" data-brand="Vivo" data-price="" data-year="2022">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="../img/vivo-t1-44w/main.webp"><img class="cardimg" src="../img/vivo-t1-44w/main.jpg" alt="Vivo T1 44w" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="../img/vivo-t1-44w/main.webp"><img class="cardimg" src="../img/vivo-t1-44w/main.jpg" alt="Vivo T1 44w" width="315" height="416" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="../phones/vivo-t1-44w.html">Vivo T1 44w</a></p>

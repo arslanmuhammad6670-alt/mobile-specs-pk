@@ -1,6 +1,6 @@
 <div class="card" data-name="doogee x95 doogee smartphones" data-brand="Doogee" data-price="33999" data-year="2020">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/doogee-x95/main.webp"><img class="cardimg" src="img/doogee-x95/main.jpg" alt="Doogee X95" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/doogee-x95/main-card.webp"><img class="cardimg" src="img/doogee-x95/main-card.jpg" alt="Doogee X95" width="480" height="480" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/doogee-x95.html">Doogee X95</a></p>
@@ -420,7 +420,7 @@
 <a class="btn alt" href="compare.html?a=motorola-moto-g31">Compare</a></div>
 </div></div><div class="card" data-name="vivo y51s vivo smartphones" data-brand="Vivo" data-price="35999" data-year="2020">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/vivo-y51s/main.webp"><img class="cardimg" src="img/vivo-y51s/main.jpg" alt="Vivo Y51s" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/vivo-y51s/main-card.webp"><img class="cardimg" src="img/vivo-y51s/main-card.jpg" alt="Vivo Y51s" width="480" height="480" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/vivo-y51s.html">Vivo Y51s</a></p>
@@ -1630,7 +1630,7 @@
 <a class="btn alt" href="compare.html?a=samsung-galaxy-a3-(2016)">Compare</a></div>
 </div></div><div class="card" data-name="huawei y5 (2019) huawei smartphones" data-brand="Huawei" data-price="39999" data-year="2019">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/huawei-y5-(2019)/main.webp"><img class="cardimg" src="img/huawei-y5-(2019)/main.jpg" alt="Huawei Y5 (2019)" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/huawei-y5-(2019)/main-card.webp"><img class="cardimg" src="img/huawei-y5-(2019)/main-card.jpg" alt="Huawei Y5 (2019)" width="378" height="480" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/huawei-y5-(2019).html">Huawei Y5 (2019)</a></p>
@@ -3430,7 +3430,7 @@
 <a class="btn alt" href="compare.html?a=nokia-3-v">Compare</a></div>
 </div></div><div class="card" data-name="lava blaze amoled 2 lava smartphones" data-brand="Lava" data-price="42999" data-year="2025">
 <span class="badge cont">Continued</span>
-<picture><source type="image/webp" srcset="img/lava-blaze-amoled-2/main.webp"><img class="cardimg" src="img/lava-blaze-amoled-2/main.jpg" alt="Lava Blaze Amoled 2" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/lava-blaze-amoled-2/main-card.webp"><img class="cardimg" src="img/lava-blaze-amoled-2/main-card.jpg" alt="Lava Blaze Amoled 2" width="396" height="393" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/lava-blaze-amoled-2.html">Lava Blaze Amoled 2</a></p>

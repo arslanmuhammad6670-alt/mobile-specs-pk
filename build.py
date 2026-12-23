@@ -349,7 +349,12 @@ EXPECTED_SLUGS = {
     # Expected at CNY x 41.3, floor ...999 = Rs 60,999 / 73,999 / 85,999);
     # not officially in Pakistan.
     "xiaomi-redmi-note-18-5g-(china)", "xiaomi-redmi-note-18-pro-5g-(china)",
-    "xiaomi-redmi-note-18-pro-max-5g-(china)"}
+    "xiaomi-redmi-note-18-pro-max-5g-(china)",
+    # watch 2026-12-23: Oppo Reno17 + Reno17 F finalised (Indonesia launch
+    # 23 Dec 2026, regular Rp13,999,000 / Rp9,499,000 -> Expected at site
+    # IDR rate 66.338895, floor ...999 = Rs 210,999 / 142,999); neither
+    # officially in Pakistan.
+    "oppo-reno17-5g", "oppo-reno17-f-5g"}
 for _d in ALL:
     _d["price_expected"] = _d["slug"] in EXPECTED_SLUGS
 

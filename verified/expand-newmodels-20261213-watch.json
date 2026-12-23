@@ -1,1 +1,215 @@
-[{"brand":"Oppo","cat":"Smartphones","hl":["Snapdragon 7 Gen 4 (Geekbench)","12 GB RAM","Android 17","23 Dec 2026 (global, tipped)"],"name":"Oppo Reno17","price":null,"price_src":"approx","rows":[["Launch Year","2026 (Upcoming — global launch tipped for 23 December 2026 from a countdown in leaked promotional material; Oppo has not officially confirmed the date, markets or price; Pakistan launch not announced; this is the global model CPH2975, separate from the Reno17 already on sale in China; specs below are rumoured / benchmark-listed, final specs at launch)"],["Region","Global (model CPH2975; certified in Thailand NBTC, India BIS and Indonesia; India launch also tipped, possibly early January 2027)"],["Network","GSM / HSPA / LTE / 5G"],["Display","OLED, 120Hz; around 6.56 inches (rumoured; reports disagree on exact size)"],["OS","Android 17, ColorOS (Geekbench listing)"],["Chipset","Qualcomm Snapdragon 7 Gen 4 (Geekbench listing for CPH2975)"],["RAM","12 GB (Geekbench listing; other variants rumoured)"],["Storage","Up to 1 TB (rumoured)"],["Battery","8,000 mAh (rumoured; reports disagree)"],["Charging","80W wired (rumoured)"],["Variants","Tipped India price around INR 80,000; official price not announced"]],"slug":"oppo-reno17-5g","source":"https://www.91mobiles.com/hub/oppo-reno-17-reno-17-f-global-launch-tipped/","tag":"Upcoming — expected 23 Dec 2026 (global launch tipped; specs rumoured, price not announced)","year":2026},{"brand":"Oppo","cat":"Smartphones","hl":["6.57\" OLED (rumoured)","Up to 12 GB RAM","Up to 512 GB storage","23 Dec 2026 (global, tipped)"],"name":"Oppo Reno17 F","price":null,"price_src":"approx","rows":[["Launch Year","2026 (Upcoming — global launch tipped for 23 December 2026 alongside the Reno17, from a countdown in leaked promotional material; Oppo has not officially confirmed the date, markets or price; Pakistan launch not announced; specs below are rumoured, final specs at launch)"],["Region","Global (model CPH3013; certified in India BIS, Thailand NBTC, Singapore IMDA and Indonesia; India naming not confirmed — one report tips it could arrive there as Reno17c)"],["Network","GSM / HSPA / LTE / 5G"],["Display","OLED; 6.57 inches (rumoured)"],["Chipset","Not confirmed yet (reports conflict; Oppo has not announced it)"],["RAM","Up to 12 GB (rumoured)"],["Storage","Up to 512 GB (rumoured)"],["Colors","Brown, White, Light Blue (leaked promotional images)"],["Variants","Tipped India price around INR 50,000; official price not announced"]],"slug":"oppo-reno17-f-5g","source":"https://www.91mobiles.com/hub/oppo-reno-17-reno-17-f-global-launch-tipped/","tag":"Upcoming — expected 23 Dec 2026 (global launch tipped; specs rumoured, price not announced)","year":2026},{"brand":"Honor","cat":"Smartphones","hl":["6.96\" 1.5K display (leaked)","~13,500 mAh battery (leaked)","90W charging (leaked)","Dec 2026 (China, tipped)"],"name":"Honor X90 Pro Max","price":null,"price_src":"approx","rows":[["Launch Year","2026 (Upcoming — China launch tentatively tipped for December 2026, possibly second half of the month; Honor has not officially confirmed the phone, date or price; global / Pakistan launch not announced; specs below are leaked, final specs at launch)"],["Region","China (first; supports China 5G band n79; other markets not announced)"],["Network","GSM / HSPA / LTE / 5G"],["Display","6.96 inches, 1.5K resolution (leaked)"],["Chipset","Mid-to-lower-range chipset, model not named in leaks"],["Battery","About 13,500 mAh typical (13,300 mAh rated cell in China 3C certification; leaked)"],["Charging","90W wired (leaked)"],["Colors","Phantom Black, Moonlight White, festive red edition (leaked)"],["Variants","Price not announced; predecessor Honor X80 Pro Max started at CNY 1,999 in China"]],"slug":"honor-x90-pro-max-5g","source":"https://www.91mobiles.com/hub/honor-x90-pro-max-launch-tipped-december-13500mah-battery/","tag":"Upcoming — expected Dec 2026 (China launch tipped; specs leaked, price not announced)","year":2026}]
+[
+ {
+  "brand": "Oppo",
+  "cat": "Smartphones",
+  "hl": [
+   "6.56\" AMOLED 120Hz",
+   "Snapdragon 7 Gen 4",
+   "8,000 mAh, 80W",
+   "50MP x4 cameras"
+  ],
+  "name": "Oppo Reno17",
+  "price": 210999,
+  "price_src": "approx",
+  "rows": [
+   [
+    "Launch Year",
+    "2026 (launched in Indonesia 23 December 2026, first market outside China for the global model CPH2975; Pakistan launch not announced; separate from the Reno17 already on sale in China)"
+   ],
+   [
+    "Region",
+    "Global (Indonesia first; model CPH2975; India launch rumoured January 2027, not confirmed by Oppo; Pakistan not announced)"
+   ],
+   [
+    "Network",
+    "GSM / HSPA / LTE / 5G"
+   ],
+   [
+    "Body",
+    "8.28 mm, 206 g (Cozy Brown); 8.47 mm, 208 g (Wonder Blue); IP66/IP68/IP69/IP69K dust and water resistance"
+   ],
+   [
+    "Display",
+    "6.56 inches flexible AMOLED, 2624 x 1208 pixels, 120Hz adaptive refresh rate, 240Hz touch sampling, 440 ppi, 10-bit colour, 1800 nits HBM brightness"
+   ],
+   [
+    "OS",
+    "Android 17, ColorOS 17"
+   ],
+   [
+    "Chipset",
+    "Qualcomm Snapdragon 7 Gen 4, Adreno 722 GPU"
+   ],
+   [
+    "Memory",
+    "8 GB / 256 GB and 12 GB / 512 GB; LPDDR5X RAM, UFS 3.1 storage"
+   ],
+   [
+    "Main Camera",
+    "50 MP, f/1.8, OIS + 50 MP ultrawide, f/2.0, 116-degree field of view + 50 MP periscope telephoto, f/2.8, OIS, 3.5x optical zoom; all autofocus; 4K video at 60fps"
+   ],
+   [
+    "Selfie Camera",
+    "50 MP, f/2.0, autofocus; 4K video at 60fps"
+   ],
+   [
+    "Battery",
+    "8,000 mAh"
+   ],
+   [
+    "Charging",
+    "80W SUPERVOOC and 80W UFCS wired fast charging"
+   ],
+   [
+    "Connectivity",
+    "Wi-Fi 6, Bluetooth 5.4, NFC, eSIM, IR blaster, USB Type-C; optical in-display fingerprint scanner"
+   ],
+   [
+    "Colors",
+    "Cozy Brown, Wonder Blue"
+   ],
+   [
+    "Variants",
+    "Indonesia regular price Rp13,999,000 (8 GB / 256 GB) and Rp16,999,000 (12 GB / 512 GB); launch cashback to 3 January 2027 cuts Rp1,000,000 off each variant. Pakistan price is the regular Indonesia price converted at the site IDR rate, labelled Expected"
+   ]
+  ],
+  "slug": "oppo-reno17-5g",
+  "source": "https://www.thetechoutlook.com/new-release/gadgets-release/mobile/oppo-reno-17-5g-and-reno-17-f-5g-officially-launched-in-indonesia-check-out-their-specs-features-and-pricing/",
+  "tag": "Indonesia mein launch ho gaya: 6.56\" 120Hz AMOLED, Snapdragon 7 Gen 4, chaar 50MP cameras aur 8,000 mAh battery wala global model",
+  "year": 2026
+ },
+ {
+  "brand": "Oppo",
+  "cat": "Smartphones",
+  "hl": [
+   "6.57\" AMOLED 120Hz",
+   "Dimensity 7360 MAX",
+   "7,000 mAh, 80W",
+   "50MP 3.5x telephoto"
+  ],
+  "name": "Oppo Reno17 F",
+  "price": 142999,
+  "price_src": "approx",
+  "rows": [
+   [
+    "Launch Year",
+    "2026 (launched in Indonesia 23 December 2026 alongside the Reno17, first market outside China; model CPH3013; Pakistan launch not announced)"
+   ],
+   [
+    "Region",
+    "Global (Indonesia first; model CPH3013; India naming not confirmed - one report tips it could arrive there as Reno17c; Pakistan not announced)"
+   ],
+   [
+    "Network",
+    "GSM / HSPA / LTE / 5G"
+   ],
+   [
+    "Body",
+    "158.16 x 74.93 x 8.44 mm, 196 g (Cozy Brown, Moonlight White); 8.63 mm, 199 g (Wonder Blue); IP69K dust and water resistance reported at launch"
+   ],
+   [
+    "Display",
+    "6.57 inches flexible AMOLED, 2372 x 1080 pixels, 120Hz adaptive refresh rate, 240Hz touch sampling, 397 ppi, 1400 nits HBM brightness, Crystal Guard glass"
+   ],
+   [
+    "OS",
+    "Android 17, ColorOS 17"
+   ],
+   [
+    "Chipset",
+    "MediaTek Dimensity 7360 MAX, Mali-G615 GPU"
+   ],
+   [
+    "Memory",
+    "8 GB LPDDR4X RAM; 128 GB / 256 GB UFS 3.1 storage; microSD expansion"
+   ],
+   [
+    "Main Camera",
+    "50 MP, f/1.8, OIS + 50 MP periscope telephoto, f/2.8, OIS, 3.5x optical zoom + 8 MP ultrawide, f/2.2, 116-degree field of view, autofocus; 4K video at 30fps"
+   ],
+   [
+    "Selfie Camera",
+    "50 MP, f/2.0; 4K video at 30fps"
+   ],
+   [
+    "Battery",
+    "7,000 mAh typical (6,850 mAh rated)"
+   ],
+   [
+    "Charging",
+    "80W SUPERVOOC wired fast charging"
+   ],
+   [
+    "Connectivity",
+    "Wi-Fi 6, Bluetooth 5.4, NFC, USB Type-C, dual Nano-SIM (no eSIM); optical in-display fingerprint scanner"
+   ],
+   [
+    "Colors",
+    "Wonder Blue, Cozy Brown, Moonlight White (Moonlight White only on 8 GB / 256 GB)"
+   ],
+   [
+    "Variants",
+    "Indonesia regular price Rp9,499,000 (8 GB / 128 GB) and Rp10,999,000 (8 GB / 256 GB); launch cashback to 3 January 2027 brings them to Rp8,999,000 / Rp9,999,000. Pakistan price is the regular Indonesia price converted at the site IDR rate, labelled Expected"
+   ]
+  ],
+  "slug": "oppo-reno17-f-5g",
+  "source": "https://www.thetechoutlook.com/new-release/gadgets-release/mobile/oppo-reno-17-5g-and-reno-17-f-5g-officially-launched-in-indonesia-check-out-their-specs-features-and-pricing/",
+  "tag": "Indonesia mein launch ho gaya: 6.57\" 120Hz AMOLED, Dimensity 7360 MAX, 50MP 3.5x telephoto aur 7,000 mAh battery wala global model",
+  "year": 2026
+ },
+ {
+  "brand": "Honor",
+  "cat": "Smartphones",
+  "hl": [
+   "6.96\" 1.5K display (leaked)",
+   "~13,500 mAh battery (leaked)",
+   "90W charging (leaked)",
+   "Dec 2026 (China, tipped)"
+  ],
+  "name": "Honor X90 Pro Max",
+  "price": null,
+  "price_src": "approx",
+  "rows": [
+   [
+    "Launch Year",
+    "2026 (Upcoming — China launch tentatively tipped for December 2026, possibly second half of the month; Honor has not officially confirmed the phone, date or price; global / Pakistan launch not announced; specs below are leaked, final specs at launch)"
+   ],
+   [
+    "Region",
+    "China (first; supports China 5G band n79; other markets not announced)"
+   ],
+   [
+    "Network",
+    "GSM / HSPA / LTE / 5G"
+   ],
+   [
+    "Display",
+    "6.96 inches, 1.5K resolution (leaked)"
+   ],
+   [
+    "Chipset",
+    "Mid-to-lower-range chipset, model not named in leaks"
+   ],
+   [
+    "Battery",
+    "About 13,500 mAh typical (13,300 mAh rated cell in China 3C certification; leaked)"
+   ],
+   [
+    "Charging",
+    "90W wired (leaked)"
+   ],
+   [
+    "Colors",
+    "Phantom Black, Moonlight White, festive red edition (leaked)"
+   ],
+   [
+    "Variants",
+    "Price not announced; predecessor Honor X80 Pro Max started at CNY 1,999 in China"
+   ]
+  ],
+  "slug": "honor-x90-pro-max-5g",
+  "source": "https://www.91mobiles.com/hub/honor-x90-pro-max-launch-tipped-december-13500mah-battery/",
+  "tag": "Upcoming — expected Dec 2026 (China launch tipped; specs leaked, price not announced)",
+  "year": 2026
+ }
+]

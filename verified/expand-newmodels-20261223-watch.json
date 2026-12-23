@@ -1,0 +1,274 @@
+[
+ {
+  "slug": "xiaomi-redmi-note-17-aura-edition-5g",
+  "name": "Xiaomi Redmi Note 17 Aura Edition",
+  "brand": "Xiaomi",
+  "price": null,
+  "price_src": "approx",
+  "year": 2027,
+  "cat": "Smartphones",
+  "tag": "Upcoming — expected 5 Jan 2027 (India launch confirmed by Redmi; specs leaked, price not announced)",
+  "hl": [
+   "6.77\" curved AMOLED 120Hz (leaked)",
+   "Snapdragon 6 Gen 3 (leaked)",
+   "108MP OIS camera",
+   "5,800 mAh (leaked)"
+  ],
+  "source": "https://www.gsmarena.com/redmi_note_17_aura_edition_launch_confirmed_design_revealed-news-76018.php",
+  "rows": [
+   [
+    "Launch Year",
+    "2027 (Upcoming - India launch confirmed for 5 January 2027 by Redmi India on 22 December 2026; Pakistan launch not announced; specs below are leaked unless noted confirmed, final specs at launch)"
+   ],
+   [
+    "Region",
+    "India (first; other markets and Pakistan not announced)"
+   ],
+   [
+    "Network",
+    "GSM / HSPA / LTE / 5G"
+   ],
+   [
+    "Body",
+    "Premium vegan leather back panel in green and red colour options (confirmed); curved display with centred punch-hole front camera (confirmed); IP65/IP66 dust and water resistance (leaked)"
+   ],
+   [
+    "Display",
+    "6.77 inches full-HD+ 3D curved AMOLED, 120Hz, 12-bit colour, HDR10+, up to 3,200 nits peak brightness (leaked)"
+   ],
+   [
+    "Chipset",
+    "Qualcomm Snapdragon 6 Gen 3 (leaked)"
+   ],
+   [
+    "Memory",
+    "6 GB / 128 GB and 8 GB / 128 GB; LPDDR4X RAM, UFS 2.2 storage (leaked)"
+   ],
+   [
+    "Main Camera",
+    "108 MP AI main camera (confirmed on official images), OIS + 8 MP ultrawide (leaked)"
+   ],
+   [
+    "Selfie Camera",
+    "20 MP front camera (leaked)"
+   ],
+   [
+    "Battery",
+    "5,800 mAh silicon-carbon (leaked)"
+   ],
+   [
+    "Charging",
+    "45W wired, 18W reverse wired charging (leaked)"
+   ],
+   [
+    "Colors",
+    "Green, Red (premium vegan leather; confirmed)"
+   ],
+   [
+    "Variants",
+    "Price not announced; leaks tip around INR 35,000-42,000 in India (unconfirmed)"
+   ]
+  ]
+ },
+ {
+  "slug": "xiaomi-redmi-watch-6-lite",
+  "name": "Xiaomi Redmi Watch 6 Lite",
+  "brand": "Xiaomi",
+  "price": null,
+  "price_src": "approx",
+  "year": 2027,
+  "cat": "Smartwatches",
+  "tag": "Upcoming — expected 5 Jan 2027 (India launch confirmed alongside Redmi Note 17 Aura Edition; price not announced)",
+  "hl": [
+   "1.96\" AMOLED 1500 nits",
+   "470 mAh, up to 18 days",
+   "150+ sports modes",
+   "5ATM, built-in GNSS"
+  ],
+  "source": "https://www.fonearena.com/blog/499228/redmi-note-17-5g-aura-edition-redmi-watch-6-lite-india-launch-date.html",
+  "rows": [
+   [
+    "Launch Year",
+    "2027 (Upcoming - India launch confirmed for 5 January 2027 alongside the Redmi Note 17 Aura Edition; Pakistan launch not announced; specifications from Xiaomi's official global product page)"
+   ],
+   [
+    "Region",
+    "India (launch market; global product page already published; Pakistan not announced)"
+   ],
+   [
+    "Body",
+    "Plastic frame with metallic spray coating (PC + 30% GF), PA + 55% GF back shell, 2.5D curved tempered glass, raised side button, quick-release wave-textured TPU strap 135-205 mm; 5ATM water resistance"
+   ],
+   [
+    "Display",
+    "1.96 inches square AMOLED, 410 x 502 pixels, 332 ppi, 73.2% screen-to-body ratio, over 50Hz refresh rate, up to 1,500 nits peak brightness"
+   ],
+   [
+    "OS",
+    "Xiaomi HyperOS; compatible with Android 8.0+ and iOS 14.0+ via Mi Fitness app"
+   ],
+   [
+    "Sensors",
+    "9-axis motion sensor; all-day heart rate, blood oxygen (SpO2), sleep, stress, guided breathing and women's health tracking; 150+ sports modes, swim tracking"
+   ],
+   [
+    "Bluetooth",
+    "5.3; built-in speaker for Bluetooth voice calling"
+   ],
+   [
+    "GPS",
+    "Built-in five-system GNSS (GPS, Galileo, GLONASS, BeiDou, QZSS)"
+   ],
+   [
+    "Battery",
+    "470 mAh; up to 18 days light use, 12 days normal use, 6 days heavy use"
+   ],
+   [
+    "Charging",
+    "Magnetic charging cable"
+   ],
+   [
+    "Colors",
+    "Silver (Steel Gray) with light strap, Black with dark strap (India promotional banner)"
+   ],
+   [
+    "Variants",
+    "Price not announced; official Indian pricing expected at the 5 January 2027 launch event"
+   ]
+  ]
+ },
+ {
+  "slug": "philips-a18-4g",
+  "name": "Philips A18 4G",
+  "brand": "Philips",
+  "price": null,
+  "price_src": "approx",
+  "year": 2026,
+  "cat": "Smartphones",
+  "tag": "Upcoming — listed in the Philippines Dec 2026 (official Philips listing; price and sale date not announced)",
+  "hl": [
+   "6.56\" IPS qHD",
+   "Unisoc Tiger T610",
+   "3 GB RAM, 64 GB storage",
+   "5,000 mAh, Android 17 Go"
+  ],
+  "source": "https://www.gizmochina.com/2026/12/21/philips-a18-4g-smartphone-specifications/",
+  "rows": [
+   [
+    "Launch Year",
+    "2026 (Upcoming - listed on Philips' official Philippines website in December 2026 under model name S7102; price and retail sale date not announced; Pakistan launch not announced)"
+   ],
+   [
+    "Region",
+    "Philippines (first listing; other markets and Pakistan not announced)"
+   ],
+   [
+    "Network",
+    "GSM / HSPA / LTE (4G FDD-LTE and TD-LTE), dual SIM"
+   ],
+   [
+    "Body",
+    "165 x 76.5 x 8.75 mm; side-mounted fingerprint scanner"
+   ],
+   [
+    "Display",
+    "6.56 inches IPS LCD, 540 x 1210 pixels (qHD, about 201 ppi)"
+   ],
+   [
+    "OS",
+    "Android 17 Go Edition"
+   ],
+   [
+    "Chipset",
+    "Unisoc Tiger T610 (2x Cortex-A75 at 1.8 GHz + 6x Cortex-A55 at 1.6 GHz)"
+   ],
+   [
+    "Memory",
+    "3 GB RAM (Dynamic RAM support), 64 GB storage, microSD expansion up to 1 TB"
+   ],
+   [
+    "Main Camera",
+    "13 MP autofocus main camera + VGA auxiliary camera, LED flash"
+   ],
+   [
+    "Selfie Camera",
+    "5 MP front camera"
+   ],
+   [
+    "Battery",
+    "5,000 mAh lithium-ion (charging speed not listed)"
+   ],
+   [
+    "Connectivity",
+    "Wi-Fi 5 (802.11 a/b/g/n/ac, 2.4 GHz and 5 GHz), GPS, A-GPS, USB Type-C 2.0, 3.5mm headphone jack"
+   ],
+   [
+    "Colors",
+    "Black, Blue"
+   ],
+   [
+    "Variants",
+    "Price not announced"
+   ]
+  ]
+ },
+ {
+  "slug": "nothing-phone-(5a)-lite-5g",
+  "name": "Nothing Phone (5a) Lite",
+  "brand": "Nothing",
+  "price": null,
+  "price_src": "approx",
+  "year": 2027,
+  "cat": "Smartphones",
+  "tag": "Upcoming — expected late Jan 2027 (leaked listing; Nothing has not confirmed the phone, specs rumoured, price not announced)",
+  "hl": [
+   "6.67\" 120Hz HD+ (leaked)",
+   "Dimensity 6300 Apex (leaked)",
+   "4 GB RAM, 128 GB (leaked)",
+   "5,200 mAh (leaked)"
+  ],
+  "source": "https://www.gizmochina.com/2026/12/21/alleged-nothing-phone-5a-lite-listing-reveals-several-downgrades-including-just-4gb-ram-and-hd-display/",
+  "rows": [
+   [
+    "Launch Year",
+    "2027 (Upcoming - late January 2027 launch speculated from a DevCheck database listing spotted 21 December 2026; Nothing has not confirmed the phone, its name or any date; Pakistan launch not announced; specs below are leaked, final specs at launch)"
+   ],
+   [
+    "Region",
+    "Not announced (model number Nothing A036, codename mappy, in the leaked listing)"
+   ],
+   [
+    "Network",
+    "GSM / HSPA / LTE / 5G (expected); dual physical SIM, no eSIM (leaked)"
+   ],
+   [
+    "Display",
+    "6.67 inches, 1600 x 720 pixels (HD+), 120Hz refresh rate (leaked)"
+   ],
+   [
+    "OS",
+    "Android 16 (leaked)"
+   ],
+   [
+    "Chipset",
+    "MediaTek Dimensity 6300 Apex (leaked)"
+   ],
+   [
+    "Memory",
+    "4 GB RAM, 128 GB storage (leaked; at least one configuration)"
+   ],
+   [
+    "Battery",
+    "5,200 mAh (leaked)"
+   ],
+   [
+    "Connectivity",
+    "Fingerprint scanner; no NFC and no eSIM support in the leaked listing"
+   ],
+   [
+    "Variants",
+    "Price not announced"
+   ]
+  ]
+ }
+]

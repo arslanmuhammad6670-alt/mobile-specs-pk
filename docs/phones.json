@@ -30102,11 +30102,12 @@
   "name": "Nothing Phone (3a)",
   "brand": "Nothing",
   "cat": "Smartphones",
-  "price": null,
-  "price_pkr": null,
+  "price": 589,
+  "price_pkr": 162999,
   "path": "phones/nothing-(3a).html",
   "sb": 12,
-  "unv": 1
+  "unv": 1,
+  "pl": "Official price"
  },
  {
   "slug": "oppo-r15-pro",
@@ -30587,11 +30588,11 @@
   "name": "OnePlus Nord N100",
   "brand": "OnePlus",
   "cat": "Smartphones",
-  "price": 80,
-  "price_pkr": 21999,
+  "price": 81,
+  "price_pkr": 22499,
   "path": "phones/oneplus-nord-n100.html",
   "sb": 22,
-  "pl": "Estimated price"
+  "pl": "Official price"
  },
  {
   "slug": "oneplus-ace-2-pro",

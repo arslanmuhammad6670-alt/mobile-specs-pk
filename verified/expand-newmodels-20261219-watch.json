@@ -3,63 +3,79 @@
   "brand": "Oppo",
   "cat": "Smartphones",
   "hl": [
-   "12,000 mAh battery (confirmed)",
-   "IP69K + Guinness drop resistance",
-   "50MP rear + 50MP selfie",
-   "24 Dec 2026 (China)"
+   "12,000 mAh battery, 80W charging",
+   "6.78\" 1.5K AMOLED 120Hz",
+   "Dimensity 7400 Max",
+   "50MP OIS + 50MP selfie, IP69K"
   ],
   "name": "Oppo A7 Ultra (China)",
-  "price": null,
+  "price": 135999,
   "price_src": "approx",
   "rows": [
    [
     "Launch Year",
-    "2026 (Upcoming — Oppo officially confirmed the A7 Ultra China launch on 24 December 2026; microsite live on Oppo China store with pre-orders open; price and Pakistan / global launch not announced; chipset and display not yet confirmed by Oppo, final specs at launch)"
+    "2026 (Launched in China on 24 December 2026; on sale in China from 26 December 2026 via the Oppo online store; Pakistan / global launch not announced)"
    ],
    [
     "Region",
-    "China (model PNC110 in China MIIT certification; other markets not announced)"
+    "China (model PNC110; other markets not announced)"
    ],
    [
-    "Battery",
-    "12,000 mAh typical (11,640 mAh rated), confirmed by Oppo; about 1,500 charge cycles / seven years at one full charge every two days (Oppo lab claim)"
-   ],
-   [
-    "Charging",
-    "80W wired (reported, not yet confirmed by Oppo)"
+    "Network",
+    "GSM / HSPA / LTE / 5G"
    ],
    [
     "Body",
-    "IP69K dust and water resistance; drop resistance certified by Guinness World Records (Oppo); wide horizontal rear camera module; snowflake pattern on the white version"
+    "162.84 x 77.84 x 8.74 mm, about 228 g; IP69K dust and water resistance; Ultra Drop-Resistant Crystal Glass (Oppo claim); dual SIM"
+   ],
+   [
+    "Display",
+    "6.78 inches 1.5K AMOLED, 1272 x 2772 pixels, 120Hz, up to 1,800 nits peak brightness, 450 ppi, 240Hz touch sampling, 100% DCI-P3"
    ],
    [
     "Platform",
     "Android 17, ColorOS 17"
    ],
    [
+    "Chipset",
+    "MediaTek Dimensity 7400 Max (octa-core, up to 2.6 GHz), Mali-G615 GPU"
+   ],
+   [
     "Memory",
-    "6 GB / 256 GB, 8 GB / 256 GB, 12 GB / 256 GB, 8 GB / 512 GB, 12 GB / 512 GB"
+    "8 GB / 256 GB, 12 GB / 256 GB, 8 GB / 512 GB, 12 GB / 512 GB; LPDDR4X RAM, UFS 3.1 storage"
    ],
    [
     "Main Camera",
-    "50 MP rear camera"
+    "50 MP (f/1.8) main with dual-axis OIS + 2 MP (f/2.4) macro; video up to 4K/30fps"
    ],
    [
     "Selfie Camera",
     "50 MP front camera"
    ],
    [
+    "Battery",
+    "12,000 mAh typical (11,640 mAh rated)"
+   ],
+   [
+    "Charging",
+    "80W wired fast charging"
+   ],
+   [
+    "Connectivity",
+    "5G, Wi-Fi 6, Bluetooth, USB Type-C, IR blaster, GPS / GLONASS / Galileo / BeiDou / QZSS; in-display optical fingerprint, face unlock"
+   ],
+   [
     "Colors",
-    "Snow White, Glowing Red, Sand Moon Ash (names machine-translated from Chinese)"
+    "Moon Gray, Radiant Red, Snow White (names translated from Chinese)"
    ],
    [
     "Variants",
-    "Price not announced; chipset not yet confirmed by Oppo (a 22 December leak tips Dimensity 7400 Max and a 6.78-inch 1.5K display — unconfirmed)"
+    "China prices: CNY 3,299 (8 GB / 256 GB), CNY 3,599 (12 GB / 256 GB), CNY 3,799 (8 GB / 512 GB), CNY 3,999 (12 GB / 512 GB)"
    ]
   ],
   "slug": "oppo-a7-ultra",
-  "source": "https://www.gsmarena.com/oppo_a7_ultras_launch_date_is_set_and_its_battery_is_huge-news-76014.php",
-  "tag": "Upcoming — expected 24 Dec 2026 (China launch confirmed by Oppo; 12,000 mAh battery, price not announced)",
+  "source": "https://www.gadgets360.com/mobiles/news/oppo-a7-ultra-price-launch-sale-date-specifications-features-12507547",
+  "tag": "China mein launch ho gaya: 12,000 mAh battery, Dimensity 7400 Max, 6.78\" 1.5K 120Hz AMOLED aur IP69K wala durability phone",
   "year": 2026
  }
 ]

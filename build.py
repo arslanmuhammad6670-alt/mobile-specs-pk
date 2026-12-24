@@ -354,7 +354,11 @@ EXPECTED_SLUGS = {
     # 23 Dec 2026, regular Rp13,999,000 / Rp9,499,000 -> Expected at site
     # IDR rate 66.338895, floor ...999 = Rs 210,999 / 142,999); neither
     # officially in Pakistan.
-    "oppo-reno17-5g", "oppo-reno17-f-5g"}
+    "oppo-reno17-5g", "oppo-reno17-f-5g",
+    # watch 2026-12-24: Oppo A7 Ultra finalised (China launch 24 Dec 2026,
+    # verified list CNY 3,299 -> Expected at CNY x 41.3, floor ...999
+    # = Rs 135,999); not officially in Pakistan.
+    "oppo-a7-ultra"}
 for _d in ALL:
     _d["price_expected"] = _d["slug"] in EXPECTED_SLUGS
 

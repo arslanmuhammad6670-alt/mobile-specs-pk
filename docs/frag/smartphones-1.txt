@@ -70,7 +70,7 @@
 <a class="btn alt" href="compare.html?a=honor-play11-plus-5g">Compare</a></div>
 </div></div><div class="card" data-name="honor play11m (china) honor smartphones" data-brand="Honor" data-price="89999" data-year="2026">
 <span class="badge cont">Continued</span>
-<picture><source type="image/webp" srcset="img/honor-play11m-5g/main.webp"><img class="cardimg" src="img/honor-play11m-5g/main.jpg" alt="Honor Play11m (China)" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/honor-play11m-5g/main-card.webp"><img class="cardimg" src="img/honor-play11m-5g/main-card.jpg" alt="Honor Play11m (China)" width="480" height="480" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/honor-play11m-5g.html">Honor Play11m (China)</a></p>
@@ -460,7 +460,7 @@
 <a class="btn alt" href="compare.html?a=huawei-mate-xt-2-ultimate-5g">Compare</a></div>
 </div></div><div class="card" data-name="huawei osta o1 pro huawei smartphones" data-brand="Huawei" data-price="236999" data-year="2026">
 <span class="badge cont">Continued</span>
-<picture><source type="image/webp" srcset="img/huawei-osta-o1-pro-5g/main.webp"><img class="cardimg" src="img/huawei-osta-o1-pro-5g/main.jpg" alt="Huawei OSTA O1 Pro" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/huawei-osta-o1-pro-5g/main-card.webp"><img class="cardimg" src="img/huawei-osta-o1-pro-5g/main-card.jpg" alt="Huawei OSTA O1 Pro" width="480" height="480" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/huawei-osta-o1-pro-5g.html">Huawei OSTA O1 Pro</a></p>
@@ -720,7 +720,7 @@
 <a class="btn alt" href="compare.html?a=infinix-smart-20-hd">Compare</a></div>
 </div></div><div class="card" data-name="itel a300x itel smartphones" data-brand="Itel" data-price="" data-year="2026">
 <span class="badge cont">Continued</span>
-<picture><source type="image/webp" srcset="img/itel-a300x/main.webp"><img class="cardimg" src="img/itel-a300x/main.jpg" alt="Itel A300x" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/itel-a300x/main-card.webp"><img class="cardimg" src="img/itel-a300x/main-card.jpg" alt="Itel A300x" width="480" height="240" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/itel-a300x.html">Itel A300x</a></p>
@@ -730,7 +730,7 @@
 <a class="btn alt" href="compare.html?a=itel-a300x">Compare</a></div>
 </div></div><div class="card" data-name="lava bold n4 5g lava smartphones" data-brand="Lava" data-price="40999" data-year="2026">
 <span class="badge cont">Continued</span>
-<picture><source type="image/webp" srcset="img/lava-bold-n4-5g/main.webp"><img class="cardimg" src="img/lava-bold-n4-5g/main.jpg" alt="Lava Bold N4 5G" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/lava-bold-n4-5g/main-card.webp"><img class="cardimg" src="img/lava-bold-n4-5g/main-card.jpg" alt="Lava Bold N4 5G" width="480" height="270" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/lava-bold-n4-5g.html">Lava Bold N4 5G</a></p>
@@ -1358,14 +1358,14 @@
 <div class="spec">6.75&quot; display · Qualcomm SM6225 Snapdragon 685 · 6 GB RAM · 6500 mAh</div>
 <div class="btnrow"><a class="btn" href="phones/oppo-a6c-(china).html">Full Specs</a>
 <a class="btn alt" href="compare.html?a=oppo-a6c-(china)">Compare</a></div>
-</div></div><div class="card" data-name="oppo a6k oppo smartphones" data-brand="Oppo" data-price="56999" data-year="2026">
+</div></div><div class="card" data-name="oppo a6k oppo smartphones" data-brand="Oppo" data-price="74999" data-year="2026">
 <span class="badge cont">Continued</span>
 <picture><source type="image/webp" srcset="img/oppo-a6k/main-card.webp"><img class="cardimg" src="img/oppo-a6k/main-card.jpg" alt="Oppo A6k" width="480" height="480" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/oppo-a6k.html">Oppo A6k</a></p>
-<div class="price"><span class="prc" data-pkr="56999"><b class="pkrv">Rs 56,999</b> <span class="usdv">$206</span></span><span class="plabel">Official price · Pakistan</span></div><div class="spec">6.75&quot; display</div><div class="spec">Mediatek Dimensity 6300</div><div class="spec">4 GB RAM</div><div class="spec">7000 mAh</div>
-<div class="spec">6.75&quot; display · Mediatek Dimensity 6300 · 4 GB RAM · 7000 mAh</div>
+<div class="price"><span class="prc" data-pkr="74999"><b class="pkrv">Rs 74,999</b> <span class="usdv">$271</span></span><span class="plabel">Official price · Pakistan</span></div><div class="spec">6.75&quot; display</div><div class="spec">Snapdragon 685</div><div class="spec">8 GB RAM</div><div class="spec">6500 mAh</div>
+<div class="spec">6.75&quot; display · Snapdragon 685 · 8 GB RAM · 6500 mAh</div>
 <div class="btnrow"><a class="btn" href="phones/oppo-a6k.html">Full Specs</a>
 <a class="btn alt" href="compare.html?a=oppo-a6k">Compare</a></div>
 </div></div><div class="card" data-name="oppo a6s oppo smartphones" data-brand="Oppo" data-price="99999" data-year="2026">
@@ -2870,7 +2870,7 @@
 <a class="btn alt" href="compare.html?a=tecno-spark-go-3-pro">Compare</a></div>
 </div></div><div class="card" data-name="ulefone armor 35 pro ulefone smartphones" data-brand="Ulefone" data-price="118999" data-year="2026">
 <span class="badge cont">Continued</span>
-<picture><source type="image/webp" srcset="img/ulefone-armor-35-pro/main.webp"><img class="cardimg" src="img/ulefone-armor-35-pro/main.jpg" alt="Ulefone Armor 35 Pro" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/ulefone-armor-35-pro/main-card.webp"><img class="cardimg" src="img/ulefone-armor-35-pro/main-card.jpg" alt="Ulefone Armor 35 Pro" width="480" height="480" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/ulefone-armor-35-pro.html">Ulefone Armor 35 Pro</a></p>
@@ -2920,7 +2920,7 @@
 <a class="btn alt" href="compare.html?a=vivo-s70-5g">Compare</a></div>
 </div></div><div class="card" data-name="vivo s70 flagship edition vivo smartphones" data-brand="Vivo" data-price="164999" data-year="2026">
 <span class="badge cont">Continued</span>
-<picture><source type="image/webp" srcset="img/vivo-s70-flagship-edition-5g/main.webp"><img class="cardimg" src="img/vivo-s70-flagship-edition-5g/main.jpg" alt="Vivo S70 Flagship Edition" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/vivo-s70-flagship-edition-5g/main-card.webp"><img class="cardimg" src="img/vivo-s70-flagship-edition-5g/main-card.jpg" alt="Vivo S70 Flagship Edition" width="480" height="480" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/vivo-s70-flagship-edition-5g.html">Vivo S70 Flagship Edition</a></p>

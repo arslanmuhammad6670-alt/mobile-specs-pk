@@ -31037,11 +31037,11 @@
   "name": "Motorola Razr 50",
   "brand": "Motorola",
   "cat": "Smartphones",
-  "price": 950,
-  "price_pkr": 262999,
+  "price": 831,
+  "price_pkr": 229999,
   "path": "phones/motorola-razr-50.html",
   "sb": 6,
-  "pl": "Estimated price"
+  "pl": "Official price"
  },
  {
   "slug": "motorola-moto-g55-5g",
@@ -31202,11 +31202,11 @@
   "name": "Xiaomi Poco X3 Gt",
   "brand": "Xiaomi",
   "cat": "Smartphones",
-  "price": 224,
-  "price_pkr": 61999,
+  "price": 199,
+  "price_pkr": 54999,
   "path": "phones/xiaomi-poco-x3-gt.html",
   "sb": 10,
-  "pl": "Estimated price"
+  "pl": "Official price"
  },
  {
   "slug": "xiaomi-poco-x5-5g",

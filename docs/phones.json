@@ -3667,10 +3667,12 @@
   "name": "Oppo A7 Ultra (China)",
   "brand": "Oppo",
   "cat": "Smartphones",
-  "price": null,
-  "price_pkr": null,
+  "price": 492,
+  "price_pkr": 135999,
   "path": "phones/oppo-a7-ultra.html",
-  "sb": 12
+  "sb": 12,
+  "exp": 1,
+  "pl": "Expected price"
  },
  {
   "slug": "honor-play11m-5g",
@@ -3765,6 +3767,46 @@
   "price_pkr": null,
   "path": "phones/nothing-phone-(5a)-lite-5g.html",
   "sb": 18
+ },
+ {
+  "slug": "huawei-nova-17-view-5g",
+  "name": "Huawei nova 17 View",
+  "brand": "Huawei",
+  "cat": "Smartphones",
+  "price": null,
+  "price_pkr": null,
+  "path": "phones/huawei-nova-17-view-5g.html",
+  "sb": 18
+ },
+ {
+  "slug": "huawei-nova-17-5g",
+  "name": "Huawei nova 17",
+  "brand": "Huawei",
+  "cat": "Smartphones",
+  "price": null,
+  "price_pkr": null,
+  "path": "phones/huawei-nova-17-5g.html",
+  "sb": 16
+ },
+ {
+  "slug": "huawei-nova-17-se-5g",
+  "name": "Huawei nova 17 SE",
+  "brand": "Huawei",
+  "cat": "Smartphones",
+  "price": null,
+  "price_pkr": null,
+  "path": "phones/huawei-nova-17-se-5g.html",
+  "sb": 11
+ },
+ {
+  "slug": "nothing-phone-(4c)-5g",
+  "name": "Nothing Phone (4c)",
+  "brand": "Nothing",
+  "cat": "Smartphones",
+  "price": null,
+  "price_pkr": null,
+  "path": "phones/nothing-phone-(4c)-5g.html",
+  "sb": 23
  },
  {
   "slug": "samsung-galaxy-tab-s8",

@@ -7127,17 +7127,21 @@
   "Variants": "Price not announced"
  },
  "oppo-a7-ultra": {
-  "Launch Year": "2026 (Upcoming — Oppo officially confirmed the A7 Ultra China launch on 24 December 2026; microsite live on Oppo China store with pre-orders open; price and Pakistan / global launch not announced; chipset and display not yet confirmed by Oppo, final specs at launch)",
-  "Region": "China (model PNC110 in China MIIT certification; other markets not announced)",
-  "Battery": "12,000 mAh typical (11,640 mAh rated), confirmed by Oppo; about 1,500 charge cycles / seven years at one full charge every two days (Oppo lab claim)",
-  "Charging": "80W wired (reported, not yet confirmed by Oppo)",
-  "Body": "IP69K dust and water resistance; drop resistance certified by Guinness World Records (Oppo); wide horizontal rear camera module; snowflake pattern on the white version",
+  "Launch Year": "2026 (Launched in China on 24 December 2026; on sale in China from 26 December 2026 via the Oppo online store; Pakistan / global launch not announced)",
+  "Region": "China (model PNC110; other markets not announced)",
+  "Network": "GSM / HSPA / LTE / 5G",
+  "Body": "162.84 x 77.84 x 8.74 mm, about 228 g; IP69K dust and water resistance; Ultra Drop-Resistant Crystal Glass (Oppo claim); dual SIM",
+  "Display": "6.78 inches 1.5K AMOLED, 1272 x 2772 pixels, 120Hz, up to 1,800 nits peak brightness, 450 ppi, 240Hz touch sampling, 100% DCI-P3",
   "Platform": "Android 17, ColorOS 17",
-  "Memory": "6 GB / 256 GB, 8 GB / 256 GB, 12 GB / 256 GB, 8 GB / 512 GB, 12 GB / 512 GB",
-  "Main Camera": "50 MP rear camera",
+  "Chipset": "MediaTek Dimensity 7400 Max (octa-core, up to 2.6 GHz), Mali-G615 GPU",
+  "Memory": "8 GB / 256 GB, 12 GB / 256 GB, 8 GB / 512 GB, 12 GB / 512 GB; LPDDR4X RAM, UFS 3.1 storage",
+  "Main Camera": "50 MP (f/1.8) main with dual-axis OIS + 2 MP (f/2.4) macro; video up to 4K/30fps",
   "Selfie Camera": "50 MP front camera",
-  "Colors": "Snow White, Glowing Red, Sand Moon Ash (names machine-translated from Chinese)",
-  "Variants": "Price not announced; chipset not yet confirmed by Oppo (a 22 December leak tips Dimensity 7400 Max and a 6.78-inch 1.5K display — unconfirmed)"
+  "Battery": "12,000 mAh typical (11,640 mAh rated)",
+  "Charging": "80W wired fast charging",
+  "Connectivity": "5G, Wi-Fi 6, Bluetooth, USB Type-C, IR blaster, GPS / GLONASS / Galileo / BeiDou / QZSS; in-display optical fingerprint, face unlock",
+  "Colors": "Moon Gray, Radiant Red, Snow White (names translated from Chinese)",
+  "Variants": "China prices: CNY 3,299 (8 GB / 256 GB), CNY 3,599 (12 GB / 256 GB), CNY 3,799 (8 GB / 512 GB), CNY 3,999 (12 GB / 512 GB)"
  },
  "honor-play11m-5g": {
   "Launch Year": "2026 (launched in China 21 December 2026, listed on Honor official China store; global / Pakistan launch not announced)",
@@ -7270,6 +7274,41 @@
   "Battery": "5,200 mAh (leaked)",
   "Connectivity": "Fingerprint scanner; no NFC and no eSIM support in the leaked listing",
   "Variants": "Price not announced"
+ },
+ "huawei-nova-17-view-5g": {
+  "Launch Year": "2027 (Upcoming - Huawei officially confirmed the nova 17 series China launch on 5 January 2027; pre-orders open in China; Pakistan launch not announced; specs below are confirmed only where noted, rest leaked)",
+  "Region": "China (first; other markets and Pakistan not announced)",
+  "Body": "Widescreen straight-bar design with centred punch-hole front camera (confirmed); horizontally oriented pill-shaped rear camera module with three sensors and LED flash (confirmed)",
+  "Chipset": "Kirin 9015S (leaked, unconfirmed - earlier reports tipped Kirin 8030; Huawei has not confirmed the chipset)",
+  "Memory": "12 GB / 512 GB listed for pre-order (confirmed); other variants may be offered at launch",
+  "Main Camera": "Triple rear camera setup (confirmed); megapixel counts not announced; telephoto lens expected (leaked)",
+  "Colors": "Black, Burgundy, White (confirmed)",
+  "Variants": "Price not announced"
+ },
+ "huawei-nova-17-5g": {
+  "Launch Year": "2027 (Upcoming - Huawei officially confirmed the nova 17 series China launch on 5 January 2027; only the nova 17 View is officially confirmed so far, the standard nova 17 is from leaks; Pakistan launch not announced)",
+  "Region": "China (first; other markets and Pakistan not announced)",
+  "Chipset": "Kirin 9010S (leaked, unconfirmed)",
+  "Variants": "Price not announced; full specifications not yet revealed"
+ },
+ "huawei-nova-17-se-5g": {
+  "Launch Year": "2027 (Upcoming - Huawei officially confirmed the nova 17 series China launch on 5 January 2027; only the nova 17 View is officially confirmed so far, the nova 17 SE / Super Edition is from leaks; Pakistan launch not announced)",
+  "Region": "China (first; other markets and Pakistan not announced)",
+  "Chipset": "Kirin 9010S (leaked, unconfirmed)",
+  "Battery": "10,000 mAh (rumoured, unconfirmed)",
+  "Variants": "Price not announced; full specifications not yet revealed"
+ },
+ "nothing-phone-(4c)-5g": {
+  "Launch Year": "2027 (Upcoming - leaked renders and specs surfaced 23-24 December 2026; India-first launch tipped around the New Year / early January 2027; Nothing has not confirmed the phone, its name or price; Pakistan launch not announced)",
+  "Region": "India (first, leaked; other markets and Pakistan not announced)",
+  "Body": "Plastic frame and plastic rear panel, no transparent back and no Glyph lights (leaked); pill-shaped diagonal rear camera module (leaked)",
+  "Display": "6.7 inches HD+ LCD, 120Hz (leaked)",
+  "Chipset": "MediaTek Dimensity 6300 (leaked)",
+  "Memory": "4 GB / 128 GB (leaked listing)",
+  "Main Camera": "50 MP rear camera (leaked); second sensor details not confirmed",
+  "Battery": "5,000 mAh or more (leaked; a separate DevCheck listing for model A036 shows 5,200 mAh - not proven to be this phone)",
+  "Colors": "Light blue (leaked render); other colours not confirmed",
+  "Variants": "Price not announced; leaks tip under INR 25,000 in India (unconfirmed)"
  },
  "samsung-galaxy-tab-s8": {
   "Launch Year": "2022 (announced 2022, February 09)",

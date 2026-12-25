@@ -2160,7 +2160,7 @@
 <a class="btn alt" href="compare.html?a=oukitel-wp68-air-5g">Compare</a></div>
 </div></div><div class="card" data-name="philips a18 4g philips smartphones" data-brand="Philips" data-price="" data-year="2026">
 <span class="badge cont">Continued</span>
-<div class="cardph">📱</div>
+<picture><source type="image/webp" srcset="img/philips-a18-4g/main.webp"><img class="cardimg" src="img/philips-a18-4g/main.jpg" alt="Philips A18 4G" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/philips-a18-4g.html">Philips A18 4G</a></p>
@@ -3020,7 +3020,7 @@
 <a class="btn alt" href="compare.html?a=vivo-y600">Compare</a></div>
 </div></div><div class="card" data-name="wobble speed 5g wobble smartphones" data-brand="Wobble" data-price="" data-year="2026">
 <span class="badge cont">Continued</span>
-<div class="cardph">📱</div>
+<picture><source type="image/webp" srcset="img/wobble-speed-5g/main.webp"><img class="cardimg" src="img/wobble-speed-5g/main.jpg" alt="Wobble Speed 5G" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/wobble-speed-5g.html">Wobble Speed 5G</a></p>

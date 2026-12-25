@@ -3577,10 +3577,12 @@
   "name": "Honor Tablet X10 Note",
   "brand": "Honor",
   "cat": "Tablets",
-  "price": null,
-  "price_pkr": null,
+  "price": 282,
+  "price_pkr": 77999,
   "path": "tablets/honor-tablet-x10-note.html",
-  "sb": 1
+  "sb": 1,
+  "exp": 1,
+  "pl": "Expected price"
  },
  {
   "slug": "motorola-razr-flex-27-5g",
@@ -3807,6 +3809,26 @@
   "price_pkr": null,
   "path": "phones/nothing-phone-(4c)-5g.html",
   "sb": 23
+ },
+ {
+  "slug": "wobble-speed-5g",
+  "name": "Wobble Speed 5G",
+  "brand": "Wobble",
+  "cat": "Smartphones",
+  "price": null,
+  "price_pkr": null,
+  "path": "phones/wobble-speed-5g.html",
+  "sb": 21
+ },
+ {
+  "slug": "oneplus-16r-5g",
+  "name": "OnePlus 16R",
+  "brand": "OnePlus",
+  "cat": "Smartphones",
+  "price": null,
+  "price_pkr": null,
+  "path": "phones/oneplus-16r-5g.html",
+  "sb": 17
  },
  {
   "slug": "samsung-galaxy-tab-s8",

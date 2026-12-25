@@ -7004,15 +7004,20 @@
   "Variants": "Price not announced; predecessor Honor X80 Pro Max started at CNY 1,999 in China"
  },
  "honor-tablet-x10-note": {
-  "Launch Year": "2026 (Upcoming — reservations open in China on Honor's official store and JD.com; sales scheduled to begin 30 December 2026 at 10:00 China time, launch/full specs expected before then; price and memory configurations not announced; global / Pakistan launch not announced; specs below are leaked unless noted, final specs at launch)",
-  "Region": "China (first; listed as Honor Tablet X10 Note, model YAG-W09 on JD.com; other markets not announced)",
-  "Network": "GSM / HSPA / LTE / 5G (SIM support reported)",
-  "Display": "7.5 inches (confirmed in official listing); LTPS LCD, 1080p, 16:9 aspect ratio, centred punch-hole selfie camera (leaked)",
-  "Chipset": "Entry-level Qualcomm Snapdragon 5G chip (leaked; exact model not confirmed by Honor)",
-  "Main Camera": "50 MP (leaked)",
-  "Battery": "8,800 mAh (leaked)",
-  "Colors": "Obsidian Black, Moonlight White (also reported as Moon Shadow White), Lucky Red (also reported as Dark Red)",
-  "Variants": "Price not announced; 1 yuan reservation package in China is not the device price; dedicated kickstand case and stylus reported in leaked images"
+  "Launch Year": "2026 (Announced in China 25 December 2026, pre-orders open; first sale 30 December 2026; global / Pakistan launch not announced)",
+  "Region": "China (first; other markets and Pakistan not announced)",
+  "Network": "GSM / HSPA / LTE / 5G, dual SIM, SIM voice calling",
+  "Body": "177 x 101 x 7.9 mm, 278 g; IP66/IP68/IP69/IP69K dust and water resistance; side-mounted fingerprint sensor",
+  "Display": "7.5 inches LTPS LCD, 1920 x 1080 pixels, 16:9, 120Hz, 750 nits, centred punch-hole selfie camera",
+  "Chipset": "Qualcomm Snapdragon 4 Gen 4",
+  "Memory": "6 GB / 128 GB, 6 GB / 256 GB, 8 GB / 256 GB, 8 GB / 512 GB",
+  "Main Camera": "50 MP rear camera",
+  "Selfie Camera": "5 MP",
+  "Battery": "9,000 mAh, 45W wired charging",
+  "Sound": "Dual speakers, 400% volume mode",
+  "Features": "NFC",
+  "Colors": "Obsidian Black, Moonlight White, Lucky Red",
+  "Variants": "China prices: CNY 1,899 (6/128), CNY 2,099 (6/256), CNY 2,399 (8/256), CNY 2,799 (8/512); Pakistan price is Expected (converted from CNY 1,899), not officially launched in Pakistan"
  },
  "motorola-razr-flex-27-5g": {
   "Launch Year": "2027 (Upcoming — Motorola officially teased 'a whole new way to flex, coming soon. January 6, 2027' for CES 2027 on 14 December 2026; the Razr Flex 27 name is rumoured and not confirmed by Motorola; price and Pakistan launch not announced; specs below are leaked/rumoured, final specs at launch)",
@@ -7299,7 +7304,7 @@
   "Variants": "Price not announced; full specifications not yet revealed"
  },
  "nothing-phone-(4c)-5g": {
-  "Launch Year": "2027 (Upcoming - leaked renders and specs surfaced 23-24 December 2026; India-first launch tipped around the New Year / early January 2027; Nothing has not confirmed the phone, its name or price; Pakistan launch not announced)",
+  "Launch Year": "2026 (Upcoming - Nothing confirmed the India launch on 28 December 2026; specs below are leaked, price not announced; Pakistan launch not announced)",
   "Region": "India (first, leaked; other markets and Pakistan not announced)",
   "Body": "Plastic frame and plastic rear panel, no transparent back and no Glyph lights (leaked); pill-shaped diagonal rear camera module (leaked)",
   "Display": "6.7 inches HD+ LCD, 120Hz (leaked)",
@@ -7308,7 +7313,30 @@
   "Main Camera": "50 MP rear camera (leaked); second sensor details not confirmed",
   "Battery": "5,000 mAh or more (leaked; a separate DevCheck listing for model A036 shows 5,200 mAh - not proven to be this phone)",
   "Colors": "Light blue (leaked render); other colours not confirmed",
-  "Variants": "Price not announced; leaks tip under INR 25,000 in India (unconfirmed)"
+  "Variants": "Price not announced; Nothing hints under INR 25,000 in India"
+ },
+ "wobble-speed-5g": {
+  "Launch Year": "2026 (Announced in India 23 December 2026 by Indkal Technologies; exact price and sale date not announced; Pakistan launch not announced)",
+  "Region": "India (first; other markets and Pakistan not announced)",
+  "Network": "GSM / HSPA / LTE / 5G",
+  "Display": "FHD+ display (size, panel type and refresh rate not announced)",
+  "Chipset": "MediaTek Dimensity 6300 (6 nm)",
+  "Memory": "Three RAM / storage configurations confirmed, capacities not announced",
+  "Main Camera": "64 MP Sony sensor, circular rear camera module with secondary camera and LED flash (secondary details not announced)",
+  "Battery": "6,000 mAh (charging speed not announced)",
+  "Colors": "Cherry Red, Velocity Blue, Frost Silver",
+  "Variants": "Price not announced; confirmed under INR 20,000 in India, sold via Flipkart and other retail channels"
+ },
+ "oneplus-16r-5g": {
+  "Launch Year": "2027 (Upcoming - India launch tipped for January 2027; OnePlus has not confirmed the phone, its name, date or price; Pakistan launch not announced; specs below are leaked)",
+  "Region": "India / global (tipped; China version reportedly sold as OnePlus Turbo 7 Pro; Pakistan not announced)",
+  "Display": "6.78 inches flat OLED (leaked; up to 185Hz in supported games reported in earlier firmware leak)",
+  "Chipset": "Qualcomm Snapdragon 8 Gen 5, LPDDR5X RAM, UFS 4.1 storage (leaked)",
+  "Main Camera": "200 MP main camera with OIS, 50 MP telephoto with 3.5x optical zoom (leaked 25 Dec; an earlier firmware leak instead listed an 8 MP ultrawide - camera setup not confirmed)",
+  "Selfie Camera": "4K video at 60fps (leaked; megapixels not confirmed)",
+  "Battery": "9,000 mAh (leaked 25 Dec; earlier firmware leak listed 8,700 mAh for the global model - capacity not confirmed)",
+  "Features": "Plus Key, fan cooling case in the box attaching via pins (leaked)",
+  "Variants": "Price not announced"
  },
  "samsung-galaxy-tab-s8": {
   "Launch Year": "2022 (announced 2022, February 09)",

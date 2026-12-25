@@ -358,7 +358,11 @@ EXPECTED_SLUGS = {
     # watch 2026-12-24: Oppo A7 Ultra finalised (China launch 24 Dec 2026,
     # verified list CNY 3,299 -> Expected at CNY x 41.3, floor ...999
     # = Rs 135,999); not officially in Pakistan.
-    "oppo-a7-ultra"}
+    "oppo-a7-ultra",
+    # watch 2026-12-25: Honor Tablet X10 Note finalised (China announced
+    # 25 Dec 2026, first sale 30 Dec, verified list CNY 1,899 -> Expected
+    # at CNY x 41.3, floor ...999 = Rs 77,999); not officially in Pakistan.
+    "honor-tablet-x10-note"}
 for _d in ALL:
     _d["price_expected"] = _d["slug"] in EXPECTED_SLUGS
 

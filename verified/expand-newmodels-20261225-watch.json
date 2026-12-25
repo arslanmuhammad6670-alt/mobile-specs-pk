@@ -1,0 +1,116 @@
+[
+ {
+  "slug": "wobble-speed-5g",
+  "name": "Wobble Speed 5G",
+  "brand": "Wobble",
+  "price": null,
+  "price_src": "approx",
+  "year": 2026,
+  "cat": "Smartphones",
+  "tag": "India mein announce ho gaya: Dimensity 6300, 64 MP Sony camera aur 6,000 mAh battery, price INR 20,000 se kam (exact price not announced)",
+  "hl": [
+   "Dimensity 6300",
+   "64 MP Sony camera",
+   "6,000 mAh battery",
+   "FHD+ display"
+  ],
+  "source": "https://www.notebookcheck.net/Affordable-5G-smartphone-with-64-MP-Sony-camera-and-6-000-mAh-battery-unveiled.1486915.0.html",
+  "rows": [
+   [
+    "Launch Year",
+    "2026 (Announced in India 23 December 2026 by Indkal Technologies; exact price and sale date not announced; Pakistan launch not announced)"
+   ],
+   [
+    "Region",
+    "India (first; other markets and Pakistan not announced)"
+   ],
+   [
+    "Network",
+    "GSM / HSPA / LTE / 5G"
+   ],
+   [
+    "Display",
+    "FHD+ display (size, panel type and refresh rate not announced)"
+   ],
+   [
+    "Chipset",
+    "MediaTek Dimensity 6300 (6 nm)"
+   ],
+   [
+    "Memory",
+    "Three RAM / storage configurations confirmed, capacities not announced"
+   ],
+   [
+    "Main Camera",
+    "64 MP Sony sensor, circular rear camera module with secondary camera and LED flash (secondary details not announced)"
+   ],
+   [
+    "Battery",
+    "6,000 mAh (charging speed not announced)"
+   ],
+   [
+    "Colors",
+    "Cherry Red, Velocity Blue, Frost Silver"
+   ],
+   [
+    "Variants",
+    "Price not announced; confirmed under INR 20,000 in India, sold via Flipkart and other retail channels"
+   ]
+  ]
+ },
+ {
+  "slug": "oneplus-16r-5g",
+  "name": "OnePlus 16R",
+  "brand": "OnePlus",
+  "price": null,
+  "price_src": "approx",
+  "year": 2027,
+  "cat": "Smartphones",
+  "tag": "Upcoming — expected Jan 2027 (India launch tipped; specs leaked, price not announced)",
+  "hl": [
+   "6.78\" flat OLED (leaked)",
+   "Snapdragon 8 Gen 5 (leaked)",
+   "200 MP main camera (leaked)",
+   "9,000 mAh (leaked)"
+  ],
+  "source": "https://www.gsmarena.com/the_realme_17_ultra_and_oneplus_16r_to_be_almost_identical-news-76057.php",
+  "rows": [
+   [
+    "Launch Year",
+    "2027 (Upcoming - India launch tipped for January 2027; OnePlus has not confirmed the phone, its name, date or price; Pakistan launch not announced; specs below are leaked)"
+   ],
+   [
+    "Region",
+    "India / global (tipped; China version reportedly sold as OnePlus Turbo 7 Pro; Pakistan not announced)"
+   ],
+   [
+    "Display",
+    "6.78 inches flat OLED (leaked; up to 185Hz in supported games reported in earlier firmware leak)"
+   ],
+   [
+    "Chipset",
+    "Qualcomm Snapdragon 8 Gen 5, LPDDR5X RAM, UFS 4.1 storage (leaked)"
+   ],
+   [
+    "Main Camera",
+    "200 MP main camera with OIS, 50 MP telephoto with 3.5x optical zoom (leaked 25 Dec; an earlier firmware leak instead listed an 8 MP ultrawide - camera setup not confirmed)"
+   ],
+   [
+    "Selfie Camera",
+    "4K video at 60fps (leaked; megapixels not confirmed)"
+   ],
+   [
+    "Battery",
+    "9,000 mAh (leaked 25 Dec; earlier firmware leak listed 8,700 mAh for the global model - capacity not confirmed)"
+   ],
+   [
+    "Features",
+    "Plus Key, fan cooling case in the box attaching via pins (leaked)"
+   ],
+   [
+    "Variants",
+    "Price not announced"
+   ]
+  ]
+ }
+]

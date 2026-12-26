@@ -209,7 +209,7 @@
 <div class="btnrow"><a class="btn" href="../phones/xiaomi-redmi-5.html">Full Specs</a>
 <a class="btn alt" href="../compare.html?a=xiaomi-redmi-5">Compare</a></div>
 </div></div><div class="card" data-name="xiaomi 10a xiaomi smartphones" data-brand="Xiaomi" data-price="" data-year="0">
-
+<span class="badge disc">Discontinued</span>
 <picture><source type="image/webp" srcset="../img/xiaomi-10a/main-card.webp"><img class="cardimg" src="../img/xiaomi-10a/main-card.jpg" alt="Xiaomi 10a" width="480" height="480" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
@@ -289,7 +289,7 @@
 <div class="btnrow"><a class="btn" href="../phones/xiaomi-redmi-s2.html">Full Specs</a>
 <a class="btn alt" href="../compare.html?a=xiaomi-redmi-s2">Compare</a></div>
 </div></div><div class="card" data-name="xiaomi 15 pro xiaomi smartphones" data-brand="Xiaomi" data-price="249999" data-year="2024">
-<span class="badge cont">Continued</span>
+<span class="badge disc">Discontinued</span>
 <picture><source type="image/webp" srcset="../img/xiaomi-15-pro/main-card.webp"><img class="cardimg" src="../img/xiaomi-15-pro/main-card.jpg" alt="Xiaomi 15 Pro" width="480" height="480" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
@@ -559,7 +559,7 @@
 <div class="btnrow"><a class="btn" href="../phones/xiaomi-mi-11x-5g.html">Full Specs</a>
 <a class="btn alt" href="../compare.html?a=xiaomi-mi-11x-5g">Compare</a></div>
 </div></div><div class="card" data-name="xiaomi 14 ultra xiaomi smartphones" data-brand="Xiaomi" data-price="384999" data-year="2024">
-<span class="badge cont">Continued</span>
+<span class="badge disc">Discontinued</span>
 <picture><source type="image/webp" srcset="../img/xiaomi-14-ultra/main-card.webp"><img class="cardimg" src="../img/xiaomi-14-ultra/main-card.jpg" alt="Xiaomi 14 Ultra" width="480" height="480" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
@@ -979,7 +979,7 @@
 <div class="btnrow"><a class="btn" href="../phones/xiaomi-13-ultra.html">Full Specs</a>
 <a class="btn alt" href="../compare.html?a=xiaomi-13-ultra">Compare</a></div>
 </div></div><div class="card" data-name="xiaomi 14t pro xiaomi smartphones" data-brand="Xiaomi" data-price="236999" data-year="2024">
-<span class="badge cont">Continued</span>
+<span class="badge disc">Discontinued</span>
 <picture><source type="image/webp" srcset="../img/xiaomi-14t-pro/main-card.webp"><img class="cardimg" src="../img/xiaomi-14t-pro/main-card.jpg" alt="Xiaomi 14t Pro" width="480" height="480" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
@@ -989,7 +989,7 @@
 <div class="btnrow"><a class="btn" href="../phones/xiaomi-14t-pro.html">Full Specs</a>
 <a class="btn alt" href="../compare.html?a=xiaomi-14t-pro">Compare</a></div>
 </div></div><div class="card" data-name="xiaomi 15 ultra xiaomi smartphones" data-brand="Xiaomi" data-price="342999" data-year="2025">
-<span class="badge cont">Continued</span>
+<span class="badge disc">Discontinued</span>
 <picture><source type="image/webp" srcset="../img/xiaomi-15-ultra/main-card.webp"><img class="cardimg" src="../img/xiaomi-15-ultra/main-card.jpg" alt="Xiaomi 15 Ultra" width="480" height="480" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
@@ -1099,7 +1099,7 @@
 <div class="btnrow"><a class="btn" href="../phones/xiaomi-civi-3.html">Full Specs</a>
 <a class="btn alt" href="../compare.html?a=xiaomi-civi-3">Compare</a></div>
 </div></div><div class="card" data-name="xiaomi mi max prime xiaomi smartphones" data-brand="Xiaomi" data-price="61999" data-year="0">
-
+<span class="badge disc">Discontinued</span>
 <picture><source type="image/webp" srcset="../img/xiaomi-mi-max-prime/main-card.webp"><img class="cardimg" src="../img/xiaomi-mi-max-prime/main-card.jpg" alt="Xiaomi Mi Max Prime" width="446" height="480" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
@@ -1249,7 +1249,7 @@
 <div class="btnrow"><a class="btn" href="../phones/xiaomi-poco-c50.html">Full Specs</a>
 <a class="btn alt" href="../compare.html?a=xiaomi-poco-c50">Compare</a></div>
 </div></div><div class="card" data-name="xiaomi mix fold 4 xiaomi smartphones" data-brand="Xiaomi" data-price="352999" data-year="2024">
-<span class="badge cont">Continued</span>
+<span class="badge disc">Discontinued</span>
 <picture><source type="image/webp" srcset="../img/xiaomi-mix-fold-4/main-card.webp"><img class="cardimg" src="../img/xiaomi-mix-fold-4/main-card.jpg" alt="Xiaomi Mix Fold 4" width="480" height="480" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
@@ -1349,7 +1349,7 @@
 <div class="btnrow"><a class="btn" href="../phones/xiaomi-poco-x5-5g.html">Full Specs</a>
 <a class="btn alt" href="../compare.html?a=xiaomi-poco-x5-5g">Compare</a></div>
 </div></div><div class="card" data-name="xiaomi poco f6 pro xiaomi smartphones" data-brand="Xiaomi" data-price="127999" data-year="2024">
-<span class="badge cont">Continued</span>
+<span class="badge disc">Discontinued</span>
 <picture><source type="image/webp" srcset="../img/xiaomi-poco-f6-pro/main-card.webp"><img class="cardimg" src="../img/xiaomi-poco-f6-pro/main-card.jpg" alt="Xiaomi Poco F6 Pro" width="480" height="480" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
@@ -1359,7 +1359,7 @@
 <div class="btnrow"><a class="btn" href="../phones/xiaomi-poco-f6-pro.html">Full Specs</a>
 <a class="btn alt" href="../compare.html?a=xiaomi-poco-f6-pro">Compare</a></div>
 </div></div><div class="card" data-name="xiaomi poco m6+ 5g xiaomi smartphones" data-brand="Xiaomi" data-price="40999" data-year="2024">
-<span class="badge cont">Continued</span>
+<span class="badge disc">Discontinued</span>
 <picture><source type="image/webp" srcset="../img/xiaomi-poco-m6+-5g/main-card.webp"><img class="cardimg" src="../img/xiaomi-poco-m6+-5g/main-card.jpg" alt="Xiaomi Poco M6+ 5G" width="480" height="480" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
@@ -1459,7 +1459,7 @@
 <div class="btnrow"><a class="btn" href="../phones/xiaomi-13-lite.html">Full Specs</a>
 <a class="btn alt" href="../compare.html?a=xiaomi-13-lite">Compare</a></div>
 </div></div><div class="card" data-name="xiaomi poco m6 4g xiaomi smartphones" data-brand="Xiaomi" data-price="38999" data-year="2024">
-<span class="badge cont">Continued</span>
+<span class="badge disc">Discontinued</span>
 <picture><source type="image/webp" srcset="../img/xiaomi-poco-m6-4g/main-card.webp"><img class="cardimg" src="../img/xiaomi-poco-m6-4g/main-card.jpg" alt="Xiaomi Poco M6 4G" width="480" height="480" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
@@ -1469,7 +1469,7 @@
 <div class="btnrow"><a class="btn" href="../phones/xiaomi-poco-m6-4g.html">Full Specs</a>
 <a class="btn alt" href="../compare.html?a=xiaomi-poco-m6-4g">Compare</a></div>
 </div></div><div class="card" data-name="xiaomi 14 civi xiaomi smartphones" data-brand="Xiaomi" data-price="117999" data-year="2024">
-<span class="badge cont">Continued</span>
+<span class="badge disc">Discontinued</span>
 <picture><source type="image/webp" srcset="../img/xiaomi-14-civi/main-card.webp"><img class="cardimg" src="../img/xiaomi-14-civi/main-card.jpg" alt="Xiaomi 14 Civi" width="480" height="480" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
@@ -1589,7 +1589,7 @@
 <div class="btnrow"><a class="btn" href="../smartwatches/xiaomi-watch-2-pro.html">Full Specs</a>
 <a class="btn alt" href="../compare.html?a=xiaomi-watch-2-pro">Compare</a></div>
 </div></div><div class="card" data-name="xiaomi redmi note 14s xiaomi smartphones" data-brand="Xiaomi" data-price="68999" data-year="2025">
-<span class="badge cont">Continued</span>
+<span class="badge disc">Discontinued</span>
 <picture><source type="image/webp" srcset="../img/xiaomi-redmi-note-14s/main-card.webp"><img class="cardimg" src="../img/xiaomi-redmi-note-14s/main-card.jpg" alt="Xiaomi Redmi Note 14s" width="480" height="480" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
@@ -1599,7 +1599,7 @@
 <div class="btnrow"><a class="btn" href="../phones/xiaomi-redmi-note-14s.html">Full Specs</a>
 <a class="btn alt" href="../compare.html?a=xiaomi-redmi-note-14s">Compare</a></div>
 </div></div><div class="card" data-name="xiaomi 25069ptebg xiaomi smartphones" data-brand="Xiaomi" data-price="211999" data-year="2025">
-<span class="badge cont">Continued</span>
+<span class="badge disc">Discontinued</span>
 <div class="cardph">📱</div>
 <div class="cbody">
 <span class="cat">Smartphones</span>
@@ -1609,7 +1609,7 @@
 <div class="btnrow"><a class="btn" href="../phones/xiaomi-25069ptebg.html">Full Specs</a>
 <a class="btn alt" href="../compare.html?a=xiaomi-25069ptebg">Compare</a></div>
 </div></div><div class="card" data-name="xiaomi 15t pro xiaomi smartphones" data-brand="Xiaomi" data-price="280999" data-year="0">
-
+<span class="badge disc">Discontinued</span>
 <picture><source type="image/webp" srcset="../img/xiaomi-15t-pro/main-card.webp"><img class="cardimg" src="../img/xiaomi-15t-pro/main-card.jpg" alt="Xiaomi 15t Pro" width="480" height="480" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
@@ -1679,7 +1679,7 @@
 <div class="btnrow"><a class="btn" href="../smartwatches/xiaomi-mi-watch.html">Full Specs</a>
 <a class="btn alt" href="../compare.html?a=xiaomi-mi-watch">Compare</a></div>
 </div></div><div class="card" data-name="xiaomi mix flip 2 xiaomi smartphones" data-brand="Xiaomi" data-price="224999" data-year="2025">
-<span class="badge cont">Continued</span>
+<span class="badge disc">Discontinued</span>
 <picture><source type="image/webp" srcset="../img/xiaomi-mix-flip-2/main-card.webp"><img class="cardimg" src="../img/xiaomi-mix-flip-2/main-card.jpg" alt="Xiaomi Mix Flip 2" width="480" height="480" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
@@ -1719,7 +1719,7 @@
 <div class="btnrow"><a class="btn" href="../phones/xiaomi-mi-cc-9.html">Full Specs</a>
 <a class="btn alt" href="../compare.html?a=xiaomi-mi-cc-9">Compare</a></div>
 </div></div><div class="card" data-name="xiaomi pad 7 xiaomi tablets" data-brand="Xiaomi" data-price="124999" data-year="2024">
-<span class="badge cont">Continued</span>
+<span class="badge disc">Discontinued</span>
 <picture><source type="image/webp" srcset="../img/xiaomi-pad-7/main.webp"><img class="cardimg" src="../img/xiaomi-pad-7/main.jpg" alt="Xiaomi Pad 7" width="300" height="400" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Tablets</span>
@@ -1729,7 +1729,7 @@
 <div class="btnrow"><a class="btn" href="../tablets/xiaomi-pad-7.html">Full Specs</a>
 <a class="btn alt" href="../compare.html?a=xiaomi-pad-7">Compare</a></div>
 </div></div><div class="card" data-name="xiaomi redmi m100 pro xiaomi smartphones" data-brand="Xiaomi" data-price="92999" data-year="2026">
-<span class="badge cont">Continued</span>
+<span class="badge disc">Discontinued</span>
 <picture><source type="image/webp" srcset="../img/xiaomi-redmi-m100-pro-5g/main.webp"><img class="cardimg" src="../img/xiaomi-redmi-m100-pro-5g/main.jpg" alt="Xiaomi Redmi M100 Pro" width="160" height="212" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
@@ -1739,7 +1739,7 @@
 <div class="btnrow"><a class="btn" href="../phones/xiaomi-redmi-m100-pro-5g.html">Full Specs</a>
 <a class="btn alt" href="../compare.html?a=xiaomi-redmi-m100-pro-5g">Compare</a></div>
 </div></div><div class="card" data-name="xiaomi redmi note 17 pro refresh (china) xiaomi smartphones" data-brand="Xiaomi" data-price="64999" data-year="2026">
-<span class="badge cont">Continued</span>
+<span class="badge disc">Discontinued</span>
 <picture><source type="image/webp" srcset="../img/xiaomi-redmi-note-17-pro-refresh-5g-(china/main-card.webp"><img class="cardimg" src="../img/xiaomi-redmi-note-17-pro-refresh-5g-(china/main-card.jpg" alt="Xiaomi Redmi Note 17 Pro Refresh (China)" width="480" height="480" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
@@ -1749,7 +1749,7 @@
 <div class="btnrow"><a class="btn" href="../phones/xiaomi-redmi-note-17-pro-refresh-5g-(china.html">Full Specs</a>
 <a class="btn alt" href="../compare.html?a=xiaomi-redmi-note-17-pro-refresh-5g-(china">Compare</a></div>
 </div></div><div class="card" data-name="xiaomi 18 pro max xiaomi smartphones" data-brand="Xiaomi" data-price="511999" data-year="2026">
-<span class="badge cont">Continued</span>
+<span class="badge disc">Discontinued</span>
 <picture><source type="image/webp" srcset="../img/xiaomi-18-pro-max-5g/main-card.webp"><img class="cardimg" src="../img/xiaomi-18-pro-max-5g/main-card.jpg" alt="Xiaomi 18 Pro Max" width="480" height="480" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
@@ -1759,7 +1759,7 @@
 <div class="btnrow"><a class="btn" href="../phones/xiaomi-18-pro-max-5g.html">Full Specs</a>
 <a class="btn alt" href="../compare.html?a=xiaomi-18-pro-max-5g">Compare</a></div>
 </div></div><div class="card" data-name="xiaomi poco c95 pro xiaomi smartphones" data-brand="Xiaomi" data-price="76999" data-year="2026">
-<span class="badge cont">Continued</span>
+<span class="badge disc">Discontinued</span>
 <picture><source type="image/webp" srcset="../img/xiaomi-poco-c95-pro/main-card.webp"><img class="cardimg" src="../img/xiaomi-poco-c95-pro/main-card.jpg" alt="Xiaomi Poco C95 Pro" width="480" height="480" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
@@ -1769,7 +1769,7 @@
 <div class="btnrow"><a class="btn" href="../phones/xiaomi-poco-c95-pro.html">Full Specs</a>
 <a class="btn alt" href="../compare.html?a=xiaomi-poco-c95-pro">Compare</a></div>
 </div></div><div class="card" data-name="xiaomi 18 fold xiaomi smartphones" data-brand="Xiaomi" data-price="433999" data-year="2026">
-<span class="badge cont">Continued</span>
+<span class="badge disc">Discontinued</span>
 <picture><source type="image/webp" srcset="../img/xiaomi-18-fold-5g/main-card.webp"><img class="cardimg" src="../img/xiaomi-18-fold-5g/main-card.jpg" alt="Xiaomi 18 Fold" width="480" height="480" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
@@ -1779,7 +1779,7 @@
 <div class="btnrow"><a class="btn" href="../phones/xiaomi-18-fold-5g.html">Full Specs</a>
 <a class="btn alt" href="../compare.html?a=xiaomi-18-fold-5g">Compare</a></div>
 </div></div><div class="card" data-name="xiaomi poco f9 ultra xiaomi smartphones" data-brand="Xiaomi" data-price="240999" data-year="2026">
-<span class="badge cont">Continued</span>
+<span class="badge disc">Discontinued</span>
 <picture><source type="image/webp" srcset="../img/xiaomi-poco-f9-ultra-5g/main-card.webp"><img class="cardimg" src="../img/xiaomi-poco-f9-ultra-5g/main-card.jpg" alt="Xiaomi Poco F9 Ultra" width="480" height="480" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
@@ -1789,7 +1789,7 @@
 <div class="btnrow"><a class="btn" href="../phones/xiaomi-poco-f9-ultra-5g.html">Full Specs</a>
 <a class="btn alt" href="../compare.html?a=xiaomi-poco-f9-ultra-5g">Compare</a></div>
 </div></div><div class="card" data-name="xiaomi redmi 17c xiaomi smartphones" data-brand="Xiaomi" data-price="61999" data-year="2026">
-<span class="badge cont">Continued</span>
+<span class="badge disc">Discontinued</span>
 <picture><source type="image/webp" srcset="../img/xiaomi-redmi-17c-5g/main-card.webp"><img class="cardimg" src="../img/xiaomi-redmi-17c-5g/main-card.jpg" alt="Xiaomi Redmi 17C" width="480" height="480" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
@@ -1799,7 +1799,7 @@
 <div class="btnrow"><a class="btn" href="../phones/xiaomi-redmi-17c-5g.html">Full Specs</a>
 <a class="btn alt" href="../compare.html?a=xiaomi-redmi-17c-5g">Compare</a></div>
 </div></div><div class="card" data-name="xiaomi poco m8x xiaomi smartphones" data-brand="Xiaomi" data-price="58999" data-year="2026">
-<span class="badge cont">Continued</span>
+<span class="badge disc">Discontinued</span>
 <picture><source type="image/webp" srcset="../img/xiaomi-poco-m8x-5g/main-card.webp"><img class="cardimg" src="../img/xiaomi-poco-m8x-5g/main-card.jpg" alt="Xiaomi Poco M8x" width="480" height="480" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
@@ -1809,7 +1809,7 @@
 <div class="btnrow"><a class="btn" href="../phones/xiaomi-poco-m8x-5g.html">Full Specs</a>
 <a class="btn alt" href="../compare.html?a=xiaomi-poco-m8x-5g">Compare</a></div>
 </div></div><div class="card" data-name="xiaomi redmi m100 xiaomi smartphones" data-brand="Xiaomi" data-price="70999" data-year="2026">
-<span class="badge cont">Continued</span>
+<span class="badge disc">Discontinued</span>
 <picture><source type="image/webp" srcset="../img/xiaomi-redmi-m100-5g/main-card.webp"><img class="cardimg" src="../img/xiaomi-redmi-m100-5g/main-card.jpg" alt="Xiaomi Redmi M100" width="480" height="480" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
@@ -1819,7 +1819,7 @@
 <div class="btnrow"><a class="btn" href="../phones/xiaomi-redmi-m100-5g.html">Full Specs</a>
 <a class="btn alt" href="../compare.html?a=xiaomi-redmi-m100-5g">Compare</a></div>
 </div></div><div class="card" data-name="xiaomi redmi k100 pro max xiaomi smartphones" data-brand="Xiaomi" data-price="166999" data-year="2026">
-<span class="badge cont">Continued</span>
+<span class="badge disc">Discontinued</span>
 <picture><source type="image/webp" srcset="../img/xiaomi-redmi-k100-pro-max-5g/main-card.webp"><img class="cardimg" src="../img/xiaomi-redmi-k100-pro-max-5g/main-card.jpg" alt="Xiaomi Redmi K100 Pro Max" width="480" height="480" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
@@ -1829,7 +1829,7 @@
 <div class="btnrow"><a class="btn" href="../phones/xiaomi-redmi-k100-pro-max-5g.html">Full Specs</a>
 <a class="btn alt" href="../compare.html?a=xiaomi-redmi-k100-pro-max-5g">Compare</a></div>
 </div></div><div class="card" data-name="xiaomi redmi k100 pro xiaomi smartphones" data-brand="Xiaomi" data-price="148999" data-year="2026">
-<span class="badge cont">Continued</span>
+<span class="badge disc">Discontinued</span>
 <picture><source type="image/webp" srcset="../img/xiaomi-redmi-k100-pro-5g/main-card.webp"><img class="cardimg" src="../img/xiaomi-redmi-k100-pro-5g/main-card.jpg" alt="Xiaomi Redmi K100 Pro" width="480" height="480" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
@@ -1859,7 +1859,7 @@
 <div class="btnrow"><a class="btn" href="../phones/xiaomi-redmi-17.html">Full Specs</a>
 <a class="btn alt" href="../compare.html?a=xiaomi-redmi-17">Compare</a></div>
 </div></div><div class="card" data-name="xiaomi poco m8 power xiaomi smartphones" data-brand="Xiaomi" data-price="67999" data-year="2026">
-<span class="badge cont">Continued</span>
+<span class="badge disc">Discontinued</span>
 <picture><source type="image/webp" srcset="../img/xiaomi-poco-m8-power-5g/main-card.webp"><img class="cardimg" src="../img/xiaomi-poco-m8-power-5g/main-card.jpg" alt="Xiaomi Poco M8 Power" width="480" height="480" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
@@ -1869,7 +1869,7 @@
 <div class="btnrow"><a class="btn" href="../phones/xiaomi-poco-m8-power-5g.html">Full Specs</a>
 <a class="btn alt" href="../compare.html?a=xiaomi-poco-m8-power-5g">Compare</a></div>
 </div></div><div class="card" data-name="xiaomi redmi note 17 (india/china) xiaomi smartphones" data-brand="Xiaomi" data-price="80999" data-year="2026">
-<span class="badge cont">Continued</span>
+<span class="badge disc">Discontinued</span>
 <picture><source type="image/webp" srcset="../img/xiaomi-redmi-note-17-5g-(china)/main.webp"><img class="cardimg" src="../img/xiaomi-redmi-note-17-5g-(china)/main.jpg" alt="Xiaomi Redmi Note 17 (India/China)" width="160" height="212" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
@@ -1879,7 +1879,7 @@
 <div class="btnrow"><a class="btn" href="../phones/xiaomi-redmi-note-17-5g-(china).html">Full Specs</a>
 <a class="btn alt" href="../compare.html?a=xiaomi-redmi-note-17-5g-(china)">Compare</a></div>
 </div></div><div class="card" data-name="xiaomi redmi k90 ultra xiaomi smartphones" data-brand="Xiaomi" data-price="120999" data-year="2026">
-<span class="badge cont">Continued</span>
+<span class="badge disc">Discontinued</span>
 <picture><source type="image/webp" srcset="../img/xiaomi-redmi-k90-ultra-5g/main-card.webp"><img class="cardimg" src="../img/xiaomi-redmi-k90-ultra-5g/main-card.jpg" alt="Xiaomi Redmi K90 Ultra" width="480" height="480" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
@@ -1889,7 +1889,7 @@
 <div class="btnrow"><a class="btn" href="../phones/xiaomi-redmi-k90-ultra-5g.html">Full Specs</a>
 <a class="btn alt" href="../compare.html?a=xiaomi-redmi-k90-ultra-5g">Compare</a></div>
 </div></div><div class="card" data-name="xiaomi redmi 17c 4g xiaomi smartphones" data-brand="Xiaomi" data-price="30999" data-year="2026">
-<span class="badge cont">Continued</span>
+<span class="badge disc">Discontinued</span>
 <picture><source type="image/webp" srcset="../img/xiaomi-redmi-17c-(china)/main-card.webp"><img class="cardimg" src="../img/xiaomi-redmi-17c-(china)/main-card.jpg" alt="Xiaomi Redmi 17C 4G" width="480" height="480" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
@@ -1899,7 +1899,7 @@
 <div class="btnrow"><a class="btn" href="../phones/xiaomi-redmi-17c-(china).html">Full Specs</a>
 <a class="btn alt" href="../compare.html?a=xiaomi-redmi-17c-(china)">Compare</a></div>
 </div></div><div class="card" data-name="xiaomi 17t xiaomi smartphones" data-brand="Xiaomi" data-price="239999" data-year="2026">
-<span class="badge cont">Continued</span>
+<span class="badge disc">Discontinued</span>
 <picture><source type="image/webp" srcset="../img/xiaomi-17t-5g/main-card.webp"><img class="cardimg" src="../img/xiaomi-17t-5g/main-card.jpg" alt="Xiaomi 17T" width="480" height="480" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
@@ -1909,7 +1909,7 @@
 <div class="btnrow"><a class="btn" href="../phones/xiaomi-17t-5g.html">Full Specs</a>
 <a class="btn alt" href="../compare.html?a=xiaomi-17t-5g">Compare</a></div>
 </div></div><div class="card" data-name="xiaomi poco pad c1 xiaomi tablets" data-brand="Xiaomi" data-price="37999" data-year="2026">
-<span class="badge cont">Continued</span>
+<span class="badge disc">Discontinued</span>
 <picture><source type="image/webp" srcset="../img/xiaomi-poco-pad-c1/main-card.webp"><img class="cardimg" src="../img/xiaomi-poco-pad-c1/main-card.jpg" alt="Xiaomi Poco Pad C1" width="480" height="321" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Tablets</span>
@@ -1919,7 +1919,7 @@
 <div class="btnrow"><a class="btn" href="../tablets/xiaomi-poco-pad-c1.html">Full Specs</a>
 <a class="btn alt" href="../compare.html?a=xiaomi-poco-pad-c1">Compare</a></div>
 </div></div><div class="card" data-name="xiaomi poco c81x xiaomi smartphones" data-brand="Xiaomi" data-price="27999" data-year="2026">
-<span class="badge cont">Continued</span>
+<span class="badge disc">Discontinued</span>
 <picture><source type="image/webp" srcset="../img/xiaomi-poco-c81x/main.webp"><img class="cardimg" src="../img/xiaomi-poco-c81x/main.jpg" alt="Xiaomi Poco C81x" width="160" height="212" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
@@ -1929,7 +1929,7 @@
 <div class="btnrow"><a class="btn" href="../phones/xiaomi-poco-c81x.html">Full Specs</a>
 <a class="btn alt" href="../compare.html?a=xiaomi-poco-c81x">Compare</a></div>
 </div></div><div class="card" data-name="xiaomi redmi k90 max xiaomi smartphones" data-brand="Xiaomi" data-price="135999" data-year="2026">
-<span class="badge cont">Continued</span>
+<span class="badge disc">Discontinued</span>
 <picture><source type="image/webp" srcset="../img/xiaomi-redmi-k90-max-5g/main-card.webp"><img class="cardimg" src="../img/xiaomi-redmi-k90-max-5g/main-card.jpg" alt="Xiaomi Redmi K90 Max" width="480" height="480" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
@@ -1939,7 +1939,7 @@
 <div class="btnrow"><a class="btn" href="../phones/xiaomi-redmi-k90-max-5g.html">Full Specs</a>
 <a class="btn alt" href="../compare.html?a=xiaomi-redmi-k90-max-5g">Compare</a></div>
 </div></div><div class="card" data-name="xiaomi redmi k pad 2 xiaomi tablets" data-brand="Xiaomi" data-price="132999" data-year="2026">
-<span class="badge cont">Continued</span>
+<span class="badge disc">Discontinued</span>
 <picture><source type="image/webp" srcset="../img/xiaomi-redmi-k-pad-2/main.webp"><img class="cardimg" src="../img/xiaomi-redmi-k-pad-2/main.jpg" alt="Xiaomi Redmi K Pad 2" width="160" height="212" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Tablets</span>
@@ -1949,7 +1949,7 @@
 <div class="btnrow"><a class="btn" href="../tablets/xiaomi-redmi-k-pad-2.html">Full Specs</a>
 <a class="btn alt" href="../compare.html?a=xiaomi-redmi-k-pad-2">Compare</a></div>
 </div></div><div class="card" data-name="xiaomi redmi pad 2 9.7 xiaomi tablets" data-brand="Xiaomi" data-price="49999" data-year="2026">
-<span class="badge cont">Continued</span>
+<span class="badge disc">Discontinued</span>
 <picture><source type="image/webp" srcset="../img/xiaomi-redmi-pad-2-9-7/main-card.webp"><img class="cardimg" src="../img/xiaomi-redmi-pad-2-9-7/main-card.jpg" alt="Xiaomi Redmi Pad 2 9.7" width="480" height="447" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Tablets</span>
@@ -1979,7 +1979,7 @@
 <div class="btnrow"><a class="btn" href="../phones/xiaomi-redmi-a7.html">Full Specs</a>
 <a class="btn alt" href="../compare.html?a=xiaomi-redmi-a7">Compare</a></div>
 </div></div><div class="card" data-name="xiaomi poco m8s xiaomi smartphones" data-brand="Xiaomi" data-price="49999" data-year="2026">
-<span class="badge cont">Continued</span>
+<span class="badge disc">Discontinued</span>
 <picture><source type="image/webp" srcset="../img/xiaomi-poco-m8s-5g/main-card.webp"><img class="cardimg" src="../img/xiaomi-poco-m8s-5g/main-card.jpg" alt="Xiaomi Poco M8s" width="480" height="480" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
@@ -1989,7 +1989,7 @@
 <div class="btnrow"><a class="btn" href="../phones/xiaomi-poco-m8s-5g.html">Full Specs</a>
 <a class="btn alt" href="../compare.html?a=xiaomi-poco-m8s-5g">Compare</a></div>
 </div></div><div class="card" data-name="xiaomi redmi r70m xiaomi smartphones" data-brand="Xiaomi" data-price="67999" data-year="2026">
-<span class="badge cont">Continued</span>
+<span class="badge disc">Discontinued</span>
 <picture><source type="image/webp" srcset="../img/xiaomi-redmi-r70m-5g/main-card.webp"><img class="cardimg" src="../img/xiaomi-redmi-r70m-5g/main-card.jpg" alt="Xiaomi Redmi R70m" width="480" height="480" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
@@ -1999,7 +1999,7 @@
 <div class="btnrow"><a class="btn" href="../phones/xiaomi-redmi-r70m-5g.html">Full Specs</a>
 <a class="btn alt" href="../compare.html?a=xiaomi-redmi-r70m-5g">Compare</a></div>
 </div></div><div class="card" data-name="xiaomi redmi r70 xiaomi smartphones" data-brand="Xiaomi" data-price="61999" data-year="2026">
-<span class="badge cont">Continued</span>
+<span class="badge disc">Discontinued</span>
 <picture><source type="image/webp" srcset="../img/xiaomi-redmi-r70-5g/main-card.webp"><img class="cardimg" src="../img/xiaomi-redmi-r70-5g/main-card.jpg" alt="Xiaomi Redmi R70" width="480" height="480" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
@@ -2009,7 +2009,7 @@
 <div class="btnrow"><a class="btn" href="../phones/xiaomi-redmi-r70-5g.html">Full Specs</a>
 <a class="btn alt" href="../compare.html?a=xiaomi-redmi-r70-5g">Compare</a></div>
 </div></div><div class="card" data-name="xiaomi poco x8s xiaomi smartphones" data-brand="Xiaomi" data-price="111999" data-year="2026">
-<span class="badge cont">Continued</span>
+<span class="badge disc">Discontinued</span>
 <picture><source type="image/webp" srcset="../img/xiaomi-poco-x8s-5g/main-card.webp"><img class="cardimg" src="../img/xiaomi-poco-x8s-5g/main-card.jpg" alt="Xiaomi Poco X8s" width="480" height="480" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
@@ -2019,7 +2019,7 @@
 <div class="btnrow"><a class="btn" href="../phones/xiaomi-poco-x8s-5g.html">Full Specs</a>
 <a class="btn alt" href="../compare.html?a=xiaomi-poco-x8s-5g">Compare</a></div>
 </div></div><div class="card" data-name="xiaomi 18 pro xiaomi smartphones" data-brand="Xiaomi" data-price="447999" data-year="2026">
-<span class="badge cont">Continued</span>
+<span class="badge disc">Discontinued</span>
 <picture><source type="image/webp" srcset="../img/xiaomi-18-pro-5g/main-card.webp"><img class="cardimg" src="../img/xiaomi-18-pro-5g/main-card.jpg" alt="Xiaomi 18 Pro" width="480" height="480" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
@@ -2029,7 +2029,7 @@
 <div class="btnrow"><a class="btn" href="../phones/xiaomi-18-pro-5g.html">Full Specs</a>
 <a class="btn alt" href="../compare.html?a=xiaomi-18-pro-5g">Compare</a></div>
 </div></div><div class="card" data-name="xiaomi pad 9 pro xiaomi tablets" data-brand="Xiaomi" data-price="154999" data-year="2026">
-<span class="badge cont">Continued</span>
+<span class="badge disc">Discontinued</span>
 <picture><source type="image/webp" srcset="../img/xiaomi-pad-9-pro/main-card.webp"><img class="cardimg" src="../img/xiaomi-pad-9-pro/main-card.jpg" alt="Xiaomi Pad 9 Pro" width="480" height="480" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Tablets</span>
@@ -2039,7 +2039,7 @@
 <div class="btnrow"><a class="btn" href="../tablets/xiaomi-pad-9-pro.html">Full Specs</a>
 <a class="btn alt" href="../compare.html?a=xiaomi-pad-9-pro">Compare</a></div>
 </div></div><div class="card" data-name="xiaomi poco f9 pro xiaomi smartphones" data-brand="Xiaomi" data-price="216999" data-year="2026">
-<span class="badge cont">Continued</span>
+<span class="badge disc">Discontinued</span>
 <picture><source type="image/webp" srcset="../img/xiaomi-poco-f9-pro-5g/main-card.webp"><img class="cardimg" src="../img/xiaomi-poco-f9-pro-5g/main-card.jpg" alt="Xiaomi Poco F9 Pro" width="480" height="480" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
@@ -2049,7 +2049,7 @@
 <div class="btnrow"><a class="btn" href="../phones/xiaomi-poco-f9-pro-5g.html">Full Specs</a>
 <a class="btn alt" href="../compare.html?a=xiaomi-poco-f9-pro-5g">Compare</a></div>
 </div></div><div class="card" data-name="xiaomi redmi note 17 pro (china) xiaomi smartphones" data-brand="Xiaomi" data-price="64999" data-year="2026">
-<span class="badge cont">Continued</span>
+<span class="badge disc">Discontinued</span>
 <picture><source type="image/webp" srcset="../img/xiaomi-redmi-note-17-pro-5g-(china)/main-card.webp"><img class="cardimg" src="../img/xiaomi-redmi-note-17-pro-5g-(china)/main-card.jpg" alt="Xiaomi Redmi Note 17 Pro (China)" width="480" height="480" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
@@ -2059,7 +2059,7 @@
 <div class="btnrow"><a class="btn" href="../phones/xiaomi-redmi-note-17-pro-5g-(china).html">Full Specs</a>
 <a class="btn alt" href="../compare.html?a=xiaomi-redmi-note-17-pro-5g-(china)">Compare</a></div>
 </div></div><div class="card" data-name="xiaomi poco c81 pro xiaomi smartphones" data-brand="Xiaomi" data-price="36999" data-year="2026">
-<span class="badge cont">Continued</span>
+<span class="badge disc">Discontinued</span>
 <picture><source type="image/webp" srcset="../img/xiaomi-poco-c81-pro/main-card.webp"><img class="cardimg" src="../img/xiaomi-poco-c81-pro/main-card.jpg" alt="Xiaomi Poco C81 Pro" width="480" height="480" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
@@ -2069,7 +2069,7 @@
 <div class="btnrow"><a class="btn" href="../phones/xiaomi-poco-c81-pro.html">Full Specs</a>
 <a class="btn alt" href="../compare.html?a=xiaomi-poco-c81-pro">Compare</a></div>
 </div></div><div class="card" data-name="xiaomi 17t pro xiaomi smartphones" data-brand="Xiaomi" data-price="289999" data-year="2026">
-<span class="badge cont">Continued</span>
+<span class="badge disc">Discontinued</span>
 <picture><source type="image/webp" srcset="../img/xiaomi-17t-pro-5g/main-card.webp"><img class="cardimg" src="../img/xiaomi-17t-pro-5g/main-card.jpg" alt="Xiaomi 17T Pro" width="480" height="480" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
@@ -2089,7 +2089,7 @@
 <div class="btnrow"><a class="btn" href="../phones/xiaomi-redmi-k100-5g.html">Full Specs</a>
 <a class="btn alt" href="../compare.html?a=xiaomi-redmi-k100-5g">Compare</a></div>
 </div></div><div class="card" data-name="xiaomi pad 9 xiaomi tablets" data-brand="Xiaomi" data-price="120999" data-year="2026">
-<span class="badge cont">Continued</span>
+<span class="badge disc">Discontinued</span>
 <picture><source type="image/webp" srcset="../img/xiaomi-pad-9/main-card.webp"><img class="cardimg" src="../img/xiaomi-pad-9/main-card.jpg" alt="Xiaomi Pad 9" width="480" height="480" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Tablets</span>
@@ -2099,7 +2099,7 @@
 <div class="btnrow"><a class="btn" href="../tablets/xiaomi-pad-9.html">Full Specs</a>
 <a class="btn alt" href="../compare.html?a=xiaomi-pad-9">Compare</a></div>
 </div></div><div class="card" data-name="xiaomi pad 9 pro max xiaomi tablets" data-brand="Xiaomi" data-price="191999" data-year="2026">
-<span class="badge cont">Continued</span>
+<span class="badge disc">Discontinued</span>
 <picture><source type="image/webp" srcset="../img/xiaomi-pad-9-pro-max/main-card.webp"><img class="cardimg" src="../img/xiaomi-pad-9-pro-max/main-card.jpg" alt="Xiaomi Pad 9 Pro Max" width="480" height="480" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Tablets</span>
@@ -2109,7 +2109,7 @@
 <div class="btnrow"><a class="btn" href="../tablets/xiaomi-pad-9-pro-max.html">Full Specs</a>
 <a class="btn alt" href="../compare.html?a=xiaomi-pad-9-pro-max">Compare</a></div>
 </div></div><div class="card" data-name="xiaomi poco x8 power xiaomi smartphones" data-brand="Xiaomi" data-price="108999" data-year="2026">
-<span class="badge cont">Continued</span>
+<span class="badge disc">Discontinued</span>
 <picture><source type="image/webp" srcset="../img/xiaomi-poco-x8-power-5g/main-card.webp"><img class="cardimg" src="../img/xiaomi-poco-x8-power-5g/main-card.jpg" alt="Xiaomi Poco X8 Power" width="480" height="480" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
@@ -2129,7 +2129,7 @@
 <div class="btnrow"><a class="btn" href="../phones/xiaomi-poco-x8-5g.html">Full Specs</a>
 <a class="btn alt" href="../compare.html?a=xiaomi-poco-x8-5g">Compare</a></div>
 </div></div><div class="card" data-name="xiaomi redmi note 17 pro max xiaomi smartphones" data-brand="Xiaomi" data-price="155999" data-year="2026">
-<span class="badge cont">Continued</span>
+<span class="badge disc">Discontinued</span>
 <picture><source type="image/webp" srcset="../img/xiaomi-redmi-note-17-pro-max-5g/main-card.webp"><img class="cardimg" src="../img/xiaomi-redmi-note-17-pro-max-5g/main-card.jpg" alt="Xiaomi Redmi Note 17 Pro Max" width="480" height="480" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
@@ -2139,7 +2139,7 @@
 <div class="btnrow"><a class="btn" href="../phones/xiaomi-redmi-note-17-pro-max-5g.html">Full Specs</a>
 <a class="btn alt" href="../compare.html?a=xiaomi-redmi-note-17-pro-max-5g">Compare</a></div>
 </div></div><div class="card" data-name="xiaomi redmi note 17 pro xiaomi smartphones" data-brand="Xiaomi" data-price="122999" data-year="2026">
-<span class="badge cont">Continued</span>
+<span class="badge disc">Discontinued</span>
 <picture><source type="image/webp" srcset="../img/xiaomi-redmi-note-17-pro-5g/main-card.webp"><img class="cardimg" src="../img/xiaomi-redmi-note-17-pro-5g/main-card.jpg" alt="Xiaomi Redmi Note 17 Pro" width="480" height="480" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
@@ -2149,7 +2149,7 @@
 <div class="btnrow"><a class="btn" href="../phones/xiaomi-redmi-note-17-pro-5g.html">Full Specs</a>
 <a class="btn alt" href="../compare.html?a=xiaomi-redmi-note-17-pro-5g">Compare</a></div>
 </div></div><div class="card" data-name="xiaomi redmi note 17 xiaomi smartphones" data-brand="Xiaomi" data-price="76999" data-year="2026">
-<span class="badge cont">Continued</span>
+<span class="badge disc">Discontinued</span>
 <picture><source type="image/webp" srcset="../img/xiaomi-redmi-note-17-5g/main-card.webp"><img class="cardimg" src="../img/xiaomi-redmi-note-17-5g/main-card.jpg" alt="Xiaomi Redmi Note 17" width="480" height="480" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
@@ -2159,7 +2159,7 @@
 <div class="btnrow"><a class="btn" href="../phones/xiaomi-redmi-note-17-5g.html">Full Specs</a>
 <a class="btn alt" href="../compare.html?a=xiaomi-redmi-note-17-5g">Compare</a></div>
 </div></div><div class="card" data-name="xiaomi redmi note 17 4g xiaomi smartphones" data-brand="Xiaomi" data-price="73999" data-year="2026">
-<span class="badge cont">Continued</span>
+<span class="badge disc">Discontinued</span>
 <picture><source type="image/webp" srcset="../img/xiaomi-redmi-note-17/main-card.webp"><img class="cardimg" src="../img/xiaomi-redmi-note-17/main-card.jpg" alt="Xiaomi Redmi Note 17 4G" width="480" height="480" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
@@ -2169,7 +2169,7 @@
 <div class="btnrow"><a class="btn" href="../phones/xiaomi-redmi-note-17.html">Full Specs</a>
 <a class="btn alt" href="../compare.html?a=xiaomi-redmi-note-17">Compare</a></div>
 </div></div><div class="card" data-name="xiaomi 17 max xiaomi smartphones" data-brand="Xiaomi" data-price="188999" data-year="2026">
-<span class="badge cont">Continued</span>
+<span class="badge disc">Discontinued</span>
 <picture><source type="image/webp" srcset="../img/xiaomi-17-max-5g/main-card.webp"><img class="cardimg" src="../img/xiaomi-17-max-5g/main-card.jpg" alt="Xiaomi 17 Max" width="480" height="480" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
@@ -2179,7 +2179,7 @@
 <div class="btnrow"><a class="btn" href="../phones/xiaomi-17-max-5g.html">Full Specs</a>
 <a class="btn alt" href="../compare.html?a=xiaomi-17-max-5g">Compare</a></div>
 </div></div><div class="card" data-name="xiaomi black shark pad se xiaomi tablets" data-brand="Xiaomi" data-price="61999" data-year="2026">
-<span class="badge cont">Continued</span>
+<span class="badge disc">Discontinued</span>
 <picture><source type="image/webp" srcset="../img/xiaomi-black-shark-pad-se/main.webp"><img class="cardimg" src="../img/xiaomi-black-shark-pad-se/main.jpg" alt="Xiaomi Black Shark Pad SE" width="160" height="212" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Tablets</span>
@@ -2189,7 +2189,7 @@
 <div class="btnrow"><a class="btn" href="../tablets/xiaomi-black-shark-pad-se.html">Full Specs</a>
 <a class="btn alt" href="../compare.html?a=xiaomi-black-shark-pad-se">Compare</a></div>
 </div></div><div class="card" data-name="xiaomi poco c81 xiaomi smartphones" data-brand="Xiaomi" data-price="30999" data-year="2026">
-<span class="badge cont">Continued</span>
+<span class="badge disc">Discontinued</span>
 <picture><source type="image/webp" srcset="../img/xiaomi-poco-c81/main-card.webp"><img class="cardimg" src="../img/xiaomi-poco-c81/main-card.jpg" alt="Xiaomi Poco C81" width="480" height="480" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>

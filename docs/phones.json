@@ -32222,11 +32222,11 @@
   "name": "Honor X5c+",
   "brand": "Honor",
   "cat": "Smartphones",
-  "price": 90,
-  "price_pkr": 24999,
+  "price": 145,
+  "price_pkr": 39999,
   "path": "phones/honor-x5c+.html",
   "sb": 1,
-  "pl": "Estimated price"
+  "pl": "Official price"
  },
  {
   "slug": "huawei-nova-y72s",
@@ -32508,11 +32508,11 @@
   "name": "Tecno Camon 16 Pro",
   "brand": "Tecno",
   "cat": "Smartphones",
-  "price": 166,
-  "price_pkr": 45999,
+  "price": 108,
+  "price_pkr": 29999,
   "path": "phones/tecno-camon-16-pro.html",
   "sb": 6,
-  "pl": "Estimated price"
+  "pl": "Official price"
  },
  {
   "slug": "tecno-phantom-x2-pro-5g",

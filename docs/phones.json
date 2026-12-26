@@ -3831,6 +3831,36 @@
   "sb": 17
  },
  {
+  "slug": "oppo-reno17c-5g",
+  "name": "Oppo Reno17c",
+  "brand": "Oppo",
+  "cat": "Smartphones",
+  "price": null,
+  "price_pkr": null,
+  "path": "phones/oppo-reno17c-5g.html",
+  "sb": 23
+ },
+ {
+  "slug": "lava-virat-v2-5g",
+  "name": "Lava Virat V2 5G",
+  "brand": "Lava",
+  "cat": "Smartphones",
+  "price": null,
+  "price_pkr": null,
+  "path": "phones/lava-virat-v2-5g.html",
+  "sb": 8
+ },
+ {
+  "slug": "lava-virat-v2-power",
+  "name": "Lava Virat V2 Power",
+  "brand": "Lava",
+  "cat": "Smartphones",
+  "price": null,
+  "price_pkr": null,
+  "path": "phones/lava-virat-v2-power.html",
+  "sb": 11
+ },
+ {
   "slug": "samsung-galaxy-tab-s8",
   "name": "Samsung Galaxy Tab S8",
   "brand": "Samsung",

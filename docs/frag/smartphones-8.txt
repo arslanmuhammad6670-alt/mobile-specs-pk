@@ -1,6 +1,36 @@
-<div class="card" data-name="samsung galaxy j4 samsung smartphones" data-brand="Samsung" data-price="42999" data-year="2018">
+<div class="card" data-name="samsung galaxy a9 (2018) samsung smartphones" data-brand="Samsung" data-price="169999" data-year="2018">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/samsung-galaxy-j4/main.webp"><img class="cardimg" src="img/samsung-galaxy-j4/main.jpg" alt="Samsung Galaxy J4" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/samsung-galaxy-a9-(2018)/main-card.webp"><img class="cardimg" src="img/samsung-galaxy-a9-(2018)/main-card.jpg" alt="Samsung Galaxy A9 (2018)" width="480" height="480" loading="lazy"></picture>
+<div class="cbody">
+<span class="cat">Smartphones</span>
+<p class="ct"><a href="phones/samsung-galaxy-a9-(2018).html">Samsung Galaxy A9 (2018)</a></p>
+<div class="price"><span class="prc" data-pkr="169999"><b class="pkrv">Rs 169,999</b> <span class="usdv">$614</span></span><span class="plabel">Estimated price</span></div><div class="spec">6.3&quot; display</div><div class="spec">Qualcomm SDM660 Snapdragon 660</div><div class="spec">6 / 8 GB RAM</div><div class="spec">3800 mAh</div>
+<div class="spec">6.3&quot; display · Qualcomm SDM660 Snapdragon 660 · 6 / 8 GB RAM · 3800 mAh</div>
+<div class="btnrow"><a class="btn" href="phones/samsung-galaxy-a9-(2018).html">Full Specs</a>
+<a class="btn alt" href="compare.html?a=samsung-galaxy-a9-(2018)">Compare</a></div>
+</div></div><div class="card" data-name="samsung galaxy j2 (2018) samsung smartphones" data-brand="Samsung" data-price="20999" data-year="2018">
+<span class="badge disc">Discontinued</span>
+<picture><source type="image/webp" srcset="img/samsung-galaxy-j2-(2018)/main-card.webp"><img class="cardimg" src="img/samsung-galaxy-j2-(2018)/main-card.jpg" alt="Samsung Galaxy J2 (2018)" width="480" height="480" loading="lazy"></picture>
+<div class="cbody">
+<span class="cat">Smartphones</span>
+<p class="ct"><a href="phones/samsung-galaxy-j2-(2018).html">Samsung Galaxy J2 (2018)</a></p>
+<div class="price"><span class="prc" data-pkr="20999"><b class="pkrv">Rs 20,999</b> <span class="usdv">$76</span></span><span class="plabel">Estimated price</span></div><div class="spec">5&quot; display</div><div class="spec">Quad-core</div><div class="spec">2 GB RAM</div><div class="spec">2600 mAh</div>
+<div class="spec">5&quot; display · Quad-core · 2 GB RAM · 2600 mAh</div>
+<div class="btnrow"><a class="btn" href="phones/samsung-galaxy-j2-(2018).html">Full Specs</a>
+<a class="btn alt" href="compare.html?a=samsung-galaxy-j2-(2018)">Compare</a></div>
+</div></div><div class="card" data-name="samsung galaxy j2 core samsung smartphones" data-brand="Samsung" data-price="36999" data-year="2018">
+<span class="badge disc">Discontinued</span>
+<picture><source type="image/webp" srcset="img/samsung-galaxy-j2-core/main-card.webp"><img class="cardimg" src="img/samsung-galaxy-j2-core/main-card.jpg" alt="Samsung Galaxy J2 Core" width="480" height="480" loading="lazy"></picture>
+<div class="cbody">
+<span class="cat">Smartphones</span>
+<p class="ct"><a href="phones/samsung-galaxy-j2-core.html">Samsung Galaxy J2 Core</a></p>
+<div class="price"><span class="prc" data-pkr="36999"><b class="pkrv">Rs 36,999</b> <span class="usdv">$134</span></span><span class="plabel">Estimated price</span></div><div class="spec">5.0&quot; display</div><div class="spec">Exynos 7570 Quad</div><div class="spec">1 GB RAM</div><div class="spec">2600 mAh</div>
+<div class="spec">5.0&quot; display · Exynos 7570 Quad · 1 GB RAM · 2600 mAh</div>
+<div class="btnrow"><a class="btn" href="phones/samsung-galaxy-j2-core.html">Full Specs</a>
+<a class="btn alt" href="compare.html?a=samsung-galaxy-j2-core">Compare</a></div>
+</div></div><div class="card" data-name="samsung galaxy j4 samsung smartphones" data-brand="Samsung" data-price="42999" data-year="2018">
+<span class="badge disc">Discontinued</span>
+<picture><source type="image/webp" srcset="img/samsung-galaxy-j4/main-card.webp"><img class="cardimg" src="img/samsung-galaxy-j4/main-card.jpg" alt="Samsung Galaxy J4" width="480" height="480" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/samsung-galaxy-j4.html">Samsung Galaxy J4</a></p>
@@ -10,7 +40,7 @@
 <a class="btn alt" href="compare.html?a=samsung-galaxy-j4">Compare</a></div>
 </div></div><div class="card" data-name="samsung galaxy j4 core samsung smartphones" data-brand="Samsung" data-price="45999" data-year="2018">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/samsung-galaxy-j4-core/main.webp"><img class="cardimg" src="img/samsung-galaxy-j4-core/main.jpg" alt="Samsung Galaxy J4 Core" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/samsung-galaxy-j4-core/main-card.webp"><img class="cardimg" src="img/samsung-galaxy-j4-core/main-card.jpg" alt="Samsung Galaxy J4 Core" width="480" height="480" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/samsung-galaxy-j4-core.html">Samsung Galaxy J4 Core</a></p>
@@ -1250,7 +1280,7 @@
 <a class="btn alt" href="compare.html?a=huawei-y7-prime">Compare</a></div>
 </div></div><div class="card" data-name="hyma a10 hyma smartphones" data-brand="Hyma" data-price="" data-year="2017">
 <span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/hyma-a10/main.webp"><img class="cardimg" src="img/hyma-a10/main.jpg" alt="Hyma A10" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/hyma-a10/main-card.webp"><img class="cardimg" src="img/hyma-a10/main-card.jpg" alt="Hyma A10" width="480" height="628" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/hyma-a10.html">Hyma A10</a></p>
@@ -3968,34 +3998,4 @@
 <div class="spec">5.5&quot; display · Qualcomm MSM8939v2 Snapdragon 616 · 2 / 3 GB RAM · 3000 mAh</div>
 <div class="btnrow"><a class="btn" href="phones/huawei-honor-5x.html">Full Specs</a>
 <a class="btn alt" href="compare.html?a=huawei-honor-5x">Compare</a></div>
-</div></div><div class="card" data-name="huawei honor 7 huawei smartphones" data-brand="Huawei" data-price="42999" data-year="2015">
-<span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/huawei-honor-7/main-card.webp"><img class="cardimg" src="img/huawei-honor-7/main-card.jpg" alt="Huawei Honor 7" width="480" height="480" loading="lazy"></picture>
-<div class="cbody">
-<span class="cat">Smartphones</span>
-<p class="ct"><a href="phones/huawei-honor-7.html">Huawei Honor 7</a></p>
-<div class="price"><span class="prc" data-pkr="42999"><b class="pkrv">Rs 42,999</b> <span class="usdv">$155</span></span><span class="plabel">Official price · Pakistan</span></div><div class="spec">5.2&quot; display</div><div class="spec">Kirin 935</div><div class="spec">3 GB RAM</div><div class="spec">3100 mAh</div>
-<div class="spec">5.2&quot; display · Kirin 935 · 3 GB RAM · 3100 mAh</div>
-<div class="btnrow"><a class="btn" href="phones/huawei-honor-7.html">Full Specs</a>
-<a class="btn alt" href="compare.html?a=huawei-honor-7">Compare</a></div>
-</div></div><div class="card" data-name="huawei honor 7i huawei smartphones" data-brand="Huawei" data-price="33999" data-year="2015">
-<span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/huawei-honor-7i/main-card.webp"><img class="cardimg" src="img/huawei-honor-7i/main-card.jpg" alt="Huawei Honor 7i" width="480" height="480" loading="lazy"></picture>
-<div class="cbody">
-<span class="cat">Smartphones</span>
-<p class="ct"><a href="phones/huawei-honor-7i.html">Huawei Honor 7i</a></p>
-<div class="price"><span class="prc" data-pkr="33999"><b class="pkrv">Rs 33,999</b> <span class="usdv">$123</span></span><span class="plabel">Official price · Pakistan</span></div><div class="spec">5.2&quot; display</div><div class="spec">Qualcomm MSM8939v2 Snapdragon 616</div><div class="spec">2 / 3 GB RAM</div><div class="spec">3100 mAh</div>
-<div class="spec">5.2&quot; display · Qualcomm MSM8939v2 Snapdragon 616 · 2 / 3 GB RAM · 3100 mAh</div>
-<div class="btnrow"><a class="btn" href="phones/huawei-honor-7i.html">Full Specs</a>
-<a class="btn alt" href="compare.html?a=huawei-honor-7i">Compare</a></div>
-</div></div><div class="card" data-name="huawei honor bee huawei smartphones" data-brand="Huawei" data-price="" data-year="2015">
-<span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/huawei-honor-bee/main-card.webp"><img class="cardimg" src="img/huawei-honor-bee/main-card.jpg" alt="Huawei Honor Bee" width="480" height="480" loading="lazy"></picture>
-<div class="cbody">
-<span class="cat">Smartphones</span>
-<p class="ct"><a href="phones/huawei-honor-bee.html">Huawei Honor Bee</a></p>
-<div class="price"><span class="usdv">Price not verified</span></div><div class="spec">4.5&quot; display</div><div class="spec">Spreadtrum SC7731</div><div class="spec">1 GB RAM</div><div class="spec">1730 mAh</div>
-<div class="spec">4.5&quot; display · Spreadtrum SC7731 · 1 GB RAM · 1730 mAh</div>
-<div class="btnrow"><a class="btn" href="phones/huawei-honor-bee.html">Full Specs</a>
-<a class="btn alt" href="compare.html?a=huawei-honor-bee">Compare</a></div>
 </div></div>

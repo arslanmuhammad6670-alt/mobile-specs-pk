@@ -1,4 +1,54 @@
-<div class="card" data-name="sony xperia 1 iv sony smartphones" data-brand="Sony" data-price="184999" data-year="2022">
+<div class="card" data-name="samsung galaxy s22+ 5g samsung smartphones" data-brand="Samsung" data-price="135999" data-year="2022">
+<span class="badge disc">Discontinued</span>
+<picture><source type="image/webp" srcset="img/samsung-galaxy-s22+-5g/main-card.webp"><img class="cardimg" src="img/samsung-galaxy-s22+-5g/main-card.jpg" alt="Samsung Galaxy S22+ 5G" width="480" height="480" loading="lazy"></picture>
+<div class="cbody">
+<span class="cat">Smartphones</span>
+<p class="ct"><a href="phones/samsung-galaxy-s22+-5g.html">Samsung Galaxy S22+ 5G</a></p>
+<div class="price"><span class="prc" data-pkr="135999"><b class="pkrv">Rs 135,999</b> <span class="usdv">$492</span></span><span class="plabel">Estimated price</span></div><div class="spec">6.6&quot; display</div><div class="spec">Exynos 2200</div><div class="spec">8 GB RAM</div><div class="spec">4500 mAh</div>
+<div class="spec">6.6&quot; display · Exynos 2200 · 8 GB RAM · 4500 mAh</div>
+<div class="btnrow"><a class="btn" href="phones/samsung-galaxy-s22+-5g.html">Full Specs</a>
+<a class="btn alt" href="compare.html?a=samsung-galaxy-s22+-5g">Compare</a></div>
+</div></div><div class="card" data-name="samsung galaxy xcover6 pro samsung smartphones" data-brand="Samsung" data-price="124999" data-year="2022">
+<span class="badge disc">Discontinued</span>
+<picture><source type="image/webp" srcset="img/samsung-galaxy-xcover6-pro/main-card.webp"><img class="cardimg" src="img/samsung-galaxy-xcover6-pro/main-card.jpg" alt="Samsung Galaxy Xcover6 Pro" width="480" height="480" loading="lazy"></picture>
+<div class="cbody">
+<span class="cat">Smartphones</span>
+<p class="ct"><a href="phones/samsung-galaxy-xcover6-pro.html">Samsung Galaxy Xcover6 Pro</a></p>
+<div class="price"><span class="prc" data-pkr="124999"><b class="pkrv">Rs 124,999</b> <span class="usdv">$452</span></span><span class="plabel">Estimated price</span></div><div class="spec">6.6&quot; display</div><div class="spec">Qualcomm SM7325 Snapdragon 778G 5G</div><div class="spec">6 GB RAM</div><div class="spec">4050 mAh</div>
+<div class="spec">6.6&quot; display · Qualcomm SM7325 Snapdragon 778G 5G · 6 GB RAM · 4050 mAh</div>
+<div class="btnrow"><a class="btn" href="phones/samsung-galaxy-xcover6-pro.html">Full Specs</a>
+<a class="btn alt" href="compare.html?a=samsung-galaxy-xcover6-pro">Compare</a></div>
+</div></div><div class="card" data-name="samsung galaxy z fold4-5g samsung smartphones" data-brand="Samsung" data-price="244999" data-year="2022">
+<span class="badge disc">Discontinued</span>
+<picture><source type="image/webp" srcset="img/samsung-galaxy-z-fold4-5g/main-card.webp"><img class="cardimg" src="img/samsung-galaxy-z-fold4-5g/main-card.jpg" alt="Samsung Galaxy Z FOLD4-5G" width="480" height="480" loading="lazy"></picture>
+<div class="cbody">
+<span class="cat">Smartphones</span>
+<p class="ct"><a href="phones/samsung-galaxy-z-fold4-5g.html">Samsung Galaxy Z FOLD4-5G</a></p>
+<div class="price"><span class="prc" data-pkr="244999"><b class="pkrv">Rs 244,999</b> <span class="usdv">$885</span></span><span class="plabel">Estimated price</span></div><div class="spec">7.6&quot; display</div><div class="spec">Qualcomm Snapdragon 8+ Gen 1</div><div class="spec">12 GB RAM</div><div class="spec">4400 mAh</div>
+<div class="spec">7.6&quot; display · Qualcomm Snapdragon 8+ Gen 1 · 12 GB RAM · 4400 mAh</div>
+<div class="btnrow"><a class="btn" href="phones/samsung-galaxy-z-fold4-5g.html">Full Specs</a>
+<a class="btn alt" href="compare.html?a=samsung-galaxy-z-fold4-5g">Compare</a></div>
+</div></div><div class="card" data-name="samsung galaxy z flip4 5g samsung smartphones" data-brand="Samsung" data-price="120999" data-year="2022">
+<span class="badge disc">Discontinued</span>
+<picture><source type="image/webp" srcset="img/samsung-galaxy-z-flip4-5g/main-card.webp"><img class="cardimg" src="img/samsung-galaxy-z-flip4-5g/main-card.jpg" alt="Samsung Galaxy Z Flip4 5G" width="480" height="480" loading="lazy"></picture>
+<div class="cbody">
+<span class="cat">Smartphones</span>
+<p class="ct"><a href="phones/samsung-galaxy-z-flip4-5g.html">Samsung Galaxy Z Flip4 5G</a></p>
+<div class="price"><span class="prc" data-pkr="120999"><b class="pkrv">Rs 120,999</b> <span class="usdv">$437</span></span><span class="plabel">Estimated price</span></div><div class="spec">6.7&quot; display</div><div class="spec">Qualcomm SM8475 Snapdragon 8+ Gen 1</div><div class="spec">8 GB RAM</div><div class="spec">3700 mAh</div>
+<div class="spec">6.7&quot; display · Qualcomm SM8475 Snapdragon 8+ Gen 1 · 8 GB RAM · 3700 mAh</div>
+<div class="btnrow"><a class="btn" href="phones/samsung-galaxy-z-flip4-5g.html">Full Specs</a>
+<a class="btn alt" href="compare.html?a=samsung-galaxy-z-flip4-5g">Compare</a></div>
+</div></div><div class="card" data-name="samsung galaxy z fold4 samsung smartphones" data-brand="Samsung" data-price="244999" data-year="2022">
+<span class="badge disc">Discontinued</span>
+<picture><source type="image/webp" srcset="img/samsung-galaxy-z-fold4/main-card.webp"><img class="cardimg" src="img/samsung-galaxy-z-fold4/main-card.jpg" alt="Samsung Galaxy Z Fold4" width="480" height="480" loading="lazy"></picture>
+<div class="cbody">
+<span class="cat">Smartphones</span>
+<p class="ct"><a href="phones/samsung-galaxy-z-fold4.html">Samsung Galaxy Z Fold4</a></p>
+<div class="price"><span class="prc" data-pkr="244999"><b class="pkrv">Rs 244,999</b> <span class="usdv">$885</span></span><span class="plabel">Estimated price</span></div><div class="spec">7.6&quot; display</div><div class="spec">Qualcomm SM8475 Snapdragon 8+ Gen 1</div><div class="spec">12 GB RAM</div><div class="spec">4400 mAh</div>
+<div class="spec">7.6&quot; display · Qualcomm SM8475 Snapdragon 8+ Gen 1 · 12 GB RAM · 4400 mAh</div>
+<div class="btnrow"><a class="btn" href="phones/samsung-galaxy-z-fold4.html">Full Specs</a>
+<a class="btn alt" href="compare.html?a=samsung-galaxy-z-fold4">Compare</a></div>
+</div></div><div class="card" data-name="sony xperia 1 iv sony smartphones" data-brand="Sony" data-price="184999" data-year="2022">
 <span class="badge disc">Discontinued</span>
 <picture><source type="image/webp" srcset="img/sony-xperia-1-iv/main-card.webp"><img class="cardimg" src="img/sony-xperia-1-iv/main-card.jpg" alt="Sony Xperia 1 Iv" width="480" height="480" loading="lazy"></picture>
 <div class="cbody">
@@ -3948,54 +3998,4 @@
 <div class="spec">5.7&quot; display · Mediatek MT6762D Helio A25 · 3 GB RAM · 5080 mAh</div>
 <div class="btnrow"><a class="btn" href="phones/ulefone-armor-x8i.html">Full Specs</a>
 <a class="btn alt" href="compare.html?a=ulefone-armor-x8i">Compare</a></div>
-</div></div><div class="card" data-name="ulefone armor x9 ulefone smartphones" data-brand="Ulefone" data-price="" data-year="2021">
-<span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/ulefone-armor-x9/main-card.webp"><img class="cardimg" src="img/ulefone-armor-x9/main-card.jpg" alt="Ulefone Armor X9" width="480" height="480" loading="lazy"></picture>
-<div class="cbody">
-<span class="cat">Smartphones</span>
-<p class="ct"><a href="phones/ulefone-armor-x9.html">Ulefone Armor X9</a></p>
-<div class="price"><span class="usdv">Price not verified</span></div><div class="spec">5.5&quot; display</div><div class="spec">Mediatek MT6762D Helio A25</div><div class="spec">3 GB RAM</div><div class="spec">5000 mAh</div>
-<div class="spec">5.5&quot; display · Mediatek MT6762D Helio A25 · 3 GB RAM · 5000 mAh</div>
-<div class="btnrow"><a class="btn" href="phones/ulefone-armor-x9.html">Full Specs</a>
-<a class="btn alt" href="compare.html?a=ulefone-armor-x9">Compare</a></div>
-</div></div><div class="card" data-name="ulefone armor x9 pro ulefone smartphones" data-brand="Ulefone" data-price="" data-year="2021">
-<span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/ulefone-armor-x9-pro/main-card.webp"><img class="cardimg" src="img/ulefone-armor-x9-pro/main-card.jpg" alt="Ulefone Armor X9 Pro" width="480" height="480" loading="lazy"></picture>
-<div class="cbody">
-<span class="cat">Smartphones</span>
-<p class="ct"><a href="phones/ulefone-armor-x9-pro.html">Ulefone Armor X9 Pro</a></p>
-<div class="price"><span class="usdv">Price not verified</span></div><div class="spec">5.5&quot; display</div><div class="spec">Mediatek MT6762D Helio A25</div><div class="spec">4 GB RAM</div><div class="spec">5000 mAh</div>
-<div class="spec">5.5&quot; display · Mediatek MT6762D Helio A25 · 4 GB RAM · 5000 mAh</div>
-<div class="btnrow"><a class="btn" href="phones/ulefone-armor-x9-pro.html">Full Specs</a>
-<a class="btn alt" href="compare.html?a=ulefone-armor-x9-pro">Compare</a></div>
-</div></div><div class="card" data-name="ulefone note 11p ulefone smartphones" data-brand="Ulefone" data-price="" data-year="2021">
-<span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/ulefone-note-11p/main-card.webp"><img class="cardimg" src="img/ulefone-note-11p/main-card.jpg" alt="Ulefone Note 11p" width="480" height="480" loading="lazy"></picture>
-<div class="cbody">
-<span class="cat">Smartphones</span>
-<p class="ct"><a href="phones/ulefone-note-11p.html">Ulefone Note 11p</a></p>
-<div class="price"><span class="usdv">Price not verified</span></div><div class="spec">6.55&quot; display</div><div class="spec">Mediatek MT6771 Helio P60</div><div class="spec">8 GB RAM</div><div class="spec">4500 mAh</div>
-<div class="spec">6.55&quot; display · Mediatek MT6771 Helio P60 · 8 GB RAM · 4500 mAh</div>
-<div class="btnrow"><a class="btn" href="phones/ulefone-note-11p.html">Full Specs</a>
-<a class="btn alt" href="compare.html?a=ulefone-note-11p">Compare</a></div>
-</div></div><div class="card" data-name="ulefone note 13p ulefone smartphones" data-brand="Ulefone" data-price="" data-year="2021">
-<span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/ulefone-note-13p/main-card.webp"><img class="cardimg" src="img/ulefone-note-13p/main-card.jpg" alt="Ulefone Note 13p" width="480" height="480" loading="lazy"></picture>
-<div class="cbody">
-<span class="cat">Smartphones</span>
-<p class="ct"><a href="phones/ulefone-note-13p.html">Ulefone Note 13p</a></p>
-<div class="price"><span class="usdv">Price not verified</span></div><div class="spec">6.5&quot; display</div><div class="spec">Mediatek MT6765G Helio G35</div><div class="spec">4 GB RAM</div><div class="spec">5180 mAh</div>
-<div class="spec">6.5&quot; display · Mediatek MT6765G Helio G35 · 4 GB RAM · 5180 mAh</div>
-<div class="btnrow"><a class="btn" href="phones/ulefone-note-13p.html">Full Specs</a>
-<a class="btn alt" href="compare.html?a=ulefone-note-13p">Compare</a></div>
-</div></div><div class="card" data-name="ulefone note 6 ulefone smartphones" data-brand="Ulefone" data-price="" data-year="2021">
-<span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/ulefone-note-6/main-card.webp"><img class="cardimg" src="img/ulefone-note-6/main-card.jpg" alt="Ulefone Note 6" width="480" height="480" loading="lazy"></picture>
-<div class="cbody">
-<span class="cat">Smartphones</span>
-<p class="ct"><a href="phones/ulefone-note-6.html">Ulefone Note 6</a></p>
-<div class="price"><span class="usdv">Price not verified</span></div><div class="spec">6.1&quot; display</div><div class="spec">Unisoc SC7731e</div><div class="spec">1 GB RAM</div><div class="spec">3300 mAh</div>
-<div class="spec">6.1&quot; display · Unisoc SC7731e · 1 GB RAM · 3300 mAh</div>
-<div class="btnrow"><a class="btn" href="phones/ulefone-note-6.html">Full Specs</a>
-<a class="btn alt" href="compare.html?a=ulefone-note-6">Compare</a></div>
 </div></div>

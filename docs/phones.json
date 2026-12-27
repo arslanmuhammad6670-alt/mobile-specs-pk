@@ -3861,6 +3861,56 @@
   "sb": 11
  },
  {
+  "slug": "samsung-galaxy-s27-ultra-5g",
+  "name": "Samsung Galaxy S27 Ultra",
+  "brand": "Samsung",
+  "cat": "Smartphones",
+  "price": null,
+  "price_pkr": null,
+  "path": "phones/samsung-galaxy-s27-ultra-5g.html",
+  "sb": 9
+ },
+ {
+  "slug": "samsung-galaxy-s27-pro-5g",
+  "name": "Samsung Galaxy S27 Pro",
+  "brand": "Samsung",
+  "cat": "Smartphones",
+  "price": null,
+  "price_pkr": null,
+  "path": "phones/samsung-galaxy-s27-pro-5g.html",
+  "sb": 16
+ },
+ {
+  "slug": "samsung-galaxy-s27-plus-5g",
+  "name": "Samsung Galaxy S27+",
+  "brand": "Samsung",
+  "cat": "Smartphones",
+  "price": null,
+  "price_pkr": null,
+  "path": "phones/samsung-galaxy-s27-plus-5g.html",
+  "sb": 4
+ },
+ {
+  "slug": "samsung-galaxy-s27-5g",
+  "name": "Samsung Galaxy S27",
+  "brand": "Samsung",
+  "cat": "Smartphones",
+  "price": null,
+  "price_pkr": null,
+  "path": "phones/samsung-galaxy-s27-5g.html",
+  "sb": 3
+ },
+ {
+  "slug": "oneplus-n7-lite-5g",
+  "name": "OnePlus N7 Lite",
+  "brand": "OnePlus",
+  "cat": "Smartphones",
+  "price": null,
+  "price_pkr": null,
+  "path": "phones/oneplus-n7-lite-5g.html",
+  "sb": 11
+ },
+ {
   "slug": "samsung-galaxy-tab-s8",
   "name": "Samsung Galaxy Tab S8",
   "brand": "Samsung",

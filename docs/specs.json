@@ -6993,15 +6993,15 @@
   "Variants": "Indonesia regular price Rp9,499,000 (8 GB / 128 GB) and Rp10,999,000 (8 GB / 256 GB); launch cashback to 3 January 2027 brings them to Rp8,999,000 / Rp9,999,000. Pakistan price is the regular Indonesia price converted at the site IDR rate, labelled Expected"
  },
  "honor-x90-pro-max-5g": {
-  "Launch Year": "2026 (Upcoming — China launch tentatively tipped for December 2026, possibly second half of the month; Honor has not officially confirmed the phone, date or price; global / Pakistan launch not announced; specs below are leaked, final specs at launch)",
+  "Launch Year": "2027 (Upcoming — Honor officially confirmed the China launch on 4 January 2027 at 2:30 PM local time; reservations open in China; price not announced; global / Pakistan launch not announced; specs below are leaked unless noted, final specs at launch)",
   "Region": "China (first; supports China 5G band n79; other markets not announced)",
   "Network": "GSM / HSPA / LTE / 5G",
-  "Display": "6.96 inches, 1.5K resolution (leaked)",
+  "Display": "7 inches, 1.5K resolution, 94% screen-to-body ratio (Honor reveal 28 Dec 2026; earlier leaks said 6.96 inches)",
   "Chipset": "Mid-to-lower-range chipset, model not named in leaks",
-  "Battery": "About 13,500 mAh typical (13,300 mAh rated cell in China 3C certification; leaked)",
+  "Battery": "13,500 mAh Qinghai Lake battery (Honor reveal 28 Dec 2026; 13,300 mAh rated cell in China 3C certification)",
   "Charging": "90W wired (leaked)",
-  "Colors": "Phantom Black, Moonlight White, festive red edition (leaked)",
-  "Variants": "Price not announced; predecessor Honor X80 Pro Max started at CNY 1,999 in China"
+  "Colors": "Black, White, Red (confirmed by Honor China store listing)",
+  "Variants": "Price not announced; 8 GB / 128 GB version listed for reservations in China; predecessor Honor X80 Pro Max started at CNY 1,999 in China"
  },
  "honor-tablet-x10-note": {
   "Launch Year": "2026 (Announced in China 25 December 2026, pre-orders open; first sale 30 December 2026; global / Pakistan launch not announced)",
@@ -7304,16 +7304,21 @@
   "Variants": "Price not announced; full specifications not yet revealed"
  },
  "nothing-phone-(4c)-5g": {
-  "Launch Year": "2026 (Upcoming - Nothing confirmed the India launch on 28 December 2026; specs below are leaked, price not announced; Pakistan launch not announced)",
-  "Region": "India (first, leaked; other markets and Pakistan not announced)",
-  "Body": "Plastic frame and plastic rear panel, no transparent back and no Glyph lights (leaked); pill-shaped diagonal rear camera module (leaked)",
-  "Display": "6.7 inches HD+ LCD, 120Hz (leaked)",
-  "Chipset": "MediaTek Dimensity 6300 (leaked)",
-  "Memory": "4 GB / 128 GB (leaked listing)",
-  "Main Camera": "50 MP rear camera (leaked); second sensor details not confirmed",
-  "Battery": "5,000 mAh or more (leaked; a separate DevCheck listing for model A036 shows 5,200 mAh - not proven to be this phone)",
-  "Colors": "Light blue (leaked render); other colours not confirmed",
-  "Variants": "Price not announced; Nothing hints under INR 25,000 in India"
+  "Launch Year": "2026 (Launched in India on 28 December 2026; on sale in India from 8 January 2027 via Flipkart, Croma, Reliance Digital and Vijay Sales; Pakistan / global launch not announced)",
+  "Region": "India (only market announced so far; Pakistan launch not announced)",
+  "Network": "GSM / HSPA / LTE / 5G",
+  "Body": "166.0 x 76.6 x 8.2 mm, 186 g; thermoformed composite rear panel with metallic-coated frame, no transparent back and no Glyph lights; IP52 dust and splash resistance (Nothing spec sheet; launch release said IP54); dual SIM (hybrid SIM / microSD slot)",
+  "Display": "6.67 inches HD+ LCD, 720 x 1600 pixels, 120Hz, 240Hz touch sampling, up to 550 nits peak brightness, 263 ppi",
+  "Platform": "Android 16, Nothing OS 4.1 (2 years of OS upgrades, 4 years of security updates promised)",
+  "Chipset": "MediaTek Dimensity 6300 (6 nm, octa-core up to 2.4 GHz), Mali-G57 MC2 GPU",
+  "Memory": "4 GB / 128 GB; LPDDR4x RAM, UFS 2.2 storage, microSD expandable up to 2 TB (hybrid slot)",
+  "Main Camera": "50 MP (f/1.8, 1/2.5-inch sensor, autofocus) + 5 MP (f/2.2) ultrawide, 115-degree field of view",
+  "Selfie Camera": "8 MP (f/2.0) front camera",
+  "Battery": "5,200 mAh",
+  "Charging": "18W wired fast charging, 7.5W reverse wired charging",
+  "Connectivity": "Wi-Fi 5, Bluetooth 5.4, USB Type-C, GPS; dual stereo speakers, 3.5mm headphone jack",
+  "Colors": "Black, White, Blue",
+  "Variants": "4 GB / 128 GB - INR 23,999 in India (INR 21,999 effective with bank offer); Pakistan price Expected (converted from India price, not officially launched in Pakistan)"
  },
  "wobble-speed-5g": {
   "Launch Year": "2026 (Announced in India 23 December 2026 by Indkal Technologies; exact price and sale date not announced; Pakistan launch not announced)",

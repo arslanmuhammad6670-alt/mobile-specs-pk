@@ -3805,10 +3805,12 @@
   "name": "Nothing Phone (4c)",
   "brand": "Nothing",
   "cat": "Smartphones",
-  "price": null,
-  "price_pkr": null,
+  "price": 260,
+  "price_pkr": 71999,
   "path": "phones/nothing-phone-(4c)-5g.html",
-  "sb": 23
+  "sb": 23,
+  "exp": 1,
+  "pl": "Expected price"
  },
  {
   "slug": "wobble-speed-5g",

@@ -161,10 +161,10 @@
   "brand": "Honor",
   "cat": "Smartphones",
   "hl": [
-   "6.96\" 1.5K display (leaked)",
-   "~13,500 mAh battery (leaked)",
+   "7\" 1.5K display (Honor reveal)",
+   "13,500 mAh Qinghai Lake battery (Honor reveal)",
    "90W charging (leaked)",
-   "Dec 2026 (China, tipped)"
+   "4 Jan 2027 (China, confirmed)"
   ],
   "name": "Honor X90 Pro Max",
   "price": null,
@@ -172,7 +172,7 @@
   "rows": [
    [
     "Launch Year",
-    "2026 (Upcoming — China launch tentatively tipped for December 2026, possibly second half of the month; Honor has not officially confirmed the phone, date or price; global / Pakistan launch not announced; specs below are leaked, final specs at launch)"
+    "2027 (Upcoming — Honor officially confirmed the China launch on 4 January 2027 at 2:30 PM local time; reservations open in China; price not announced; global / Pakistan launch not announced; specs below are leaked unless noted, final specs at launch)"
    ],
    [
     "Region",
@@ -184,7 +184,7 @@
    ],
    [
     "Display",
-    "6.96 inches, 1.5K resolution (leaked)"
+    "7 inches, 1.5K resolution, 94% screen-to-body ratio (Honor reveal 28 Dec 2026; earlier leaks said 6.96 inches)"
    ],
    [
     "Chipset",
@@ -192,7 +192,7 @@
    ],
    [
     "Battery",
-    "About 13,500 mAh typical (13,300 mAh rated cell in China 3C certification; leaked)"
+    "13,500 mAh Qinghai Lake battery (Honor reveal 28 Dec 2026; 13,300 mAh rated cell in China 3C certification)"
    ],
    [
     "Charging",
@@ -200,16 +200,16 @@
    ],
    [
     "Colors",
-    "Phantom Black, Moonlight White, festive red edition (leaked)"
+    "Black, White, Red (confirmed by Honor China store listing)"
    ],
    [
     "Variants",
-    "Price not announced; predecessor Honor X80 Pro Max started at CNY 1,999 in China"
+    "Price not announced; 8 GB / 128 GB version listed for reservations in China; predecessor Honor X80 Pro Max started at CNY 1,999 in China"
    ]
   ],
   "slug": "honor-x90-pro-max-5g",
-  "source": "https://www.91mobiles.com/hub/honor-x90-pro-max-launch-tipped-december-13500mah-battery/",
-  "tag": "Upcoming — expected Dec 2026 (China launch tipped; specs leaked, price not announced)",
-  "year": 2026
+  "source": "https://gsmchina.com/honor-x90-pro-max-launch-set-for-january-4-with-13500mah-battery-tipped-17924/",
+  "tag": "Upcoming — China launch 4 Jan 2027 (date officially confirmed by Honor; specs leaked, price not announced)",
+  "year": 2027
  }
 ]

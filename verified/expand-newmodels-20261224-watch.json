@@ -126,58 +126,78 @@
   "slug": "nothing-phone-(4c)-5g",
   "name": "Nothing Phone (4c)",
   "brand": "Nothing",
-  "price": null,
+  "price": 71999,
   "price_src": "approx",
   "year": 2026,
   "cat": "Smartphones",
-  "tag": "Upcoming — expected 28 Dec 2026 (India launch confirmed by Nothing; specs leaked, price not announced)",
+  "tag": "India mein launch ho gaya: 6.67\" 120Hz LCD, Dimensity 6300 aur 5,200 mAh battery wala budget 5G phone",
   "hl": [
-   "6.7\" HD+ 120Hz LCD (leaked)",
-   "Dimensity 6300 (leaked)",
-   "50MP rear camera (leaked)",
-   "5,000 mAh+ battery (leaked)"
+   "6.67\" HD+ 120Hz LCD",
+   "Dimensity 6300",
+   "50MP + 5MP ultrawide camera",
+   "5,200 mAh, 18W charging"
   ],
-  "source": "https://www.gadgets360.com/mobiles/news/nothing-phone-4c-india-launch-date-announced-design-revealed-specifications-features-12507677/amp",
+  "source": "https://www.gadgets360.com/mobiles/news/nothing-phone-4c-price-in-india-launch-sale-date-specifications-features-12520367",
   "rows": [
    [
     "Launch Year",
-    "2026 (Upcoming - Nothing confirmed the India launch on 28 December 2026; specs below are leaked, price not announced; Pakistan launch not announced)"
+    "2026 (Launched in India on 28 December 2026; on sale in India from 8 January 2027 via Flipkart, Croma, Reliance Digital and Vijay Sales; Pakistan / global launch not announced)"
    ],
    [
     "Region",
-    "India (first, leaked; other markets and Pakistan not announced)"
+    "India (only market announced so far; Pakistan launch not announced)"
+   ],
+   [
+    "Network",
+    "GSM / HSPA / LTE / 5G"
    ],
    [
     "Body",
-    "Plastic frame and plastic rear panel, no transparent back and no Glyph lights (leaked); pill-shaped diagonal rear camera module (leaked)"
+    "166.0 x 76.6 x 8.2 mm, 186 g; thermoformed composite rear panel with metallic-coated frame, no transparent back and no Glyph lights; IP52 dust and splash resistance (Nothing spec sheet; launch release said IP54); dual SIM (hybrid SIM / microSD slot)"
    ],
    [
     "Display",
-    "6.7 inches HD+ LCD, 120Hz (leaked)"
+    "6.67 inches HD+ LCD, 720 x 1600 pixels, 120Hz, 240Hz touch sampling, up to 550 nits peak brightness, 263 ppi"
+   ],
+   [
+    "Platform",
+    "Android 16, Nothing OS 4.1 (2 years of OS upgrades, 4 years of security updates promised)"
    ],
    [
     "Chipset",
-    "MediaTek Dimensity 6300 (leaked)"
+    "MediaTek Dimensity 6300 (6 nm, octa-core up to 2.4 GHz), Mali-G57 MC2 GPU"
    ],
    [
     "Memory",
-    "4 GB / 128 GB (leaked listing)"
+    "4 GB / 128 GB; LPDDR4x RAM, UFS 2.2 storage, microSD expandable up to 2 TB (hybrid slot)"
    ],
    [
     "Main Camera",
-    "50 MP rear camera (leaked); second sensor details not confirmed"
+    "50 MP (f/1.8, 1/2.5-inch sensor, autofocus) + 5 MP (f/2.2) ultrawide, 115-degree field of view"
+   ],
+   [
+    "Selfie Camera",
+    "8 MP (f/2.0) front camera"
    ],
    [
     "Battery",
-    "5,000 mAh or more (leaked; a separate DevCheck listing for model A036 shows 5,200 mAh - not proven to be this phone)"
+    "5,200 mAh"
+   ],
+   [
+    "Charging",
+    "18W wired fast charging, 7.5W reverse wired charging"
+   ],
+   [
+    "Connectivity",
+    "Wi-Fi 5, Bluetooth 5.4, USB Type-C, GPS; dual stereo speakers, 3.5mm headphone jack"
    ],
    [
     "Colors",
-    "Light blue (leaked render); other colours not confirmed"
+    "Black, White, Blue"
    ],
    [
     "Variants",
-    "Price not announced; Nothing hints under INR 25,000 in India"
+    "4 GB / 128 GB - INR 23,999 in India (INR 21,999 effective with bank offer); Pakistan price Expected (converted from India price, not officially launched in Pakistan)"
    ]
   ]
  }

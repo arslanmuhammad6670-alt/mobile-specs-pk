@@ -3913,6 +3913,48 @@
   "sb": 11
  },
  {
+  "slug": "htc-wildfire-e9-plus",
+  "name": "HTC Wildfire E9 Plus",
+  "brand": "HTC",
+  "cat": "Smartphones",
+  "price": 199,
+  "price_pkr": 54999,
+  "path": "phones/htc-wildfire-e9-plus.html",
+  "sb": 19,
+  "exp": 1,
+  "pl": "Expected price"
+ },
+ {
+  "slug": "vivo-y700-pro-max-5g",
+  "name": "vivo Y700 Pro Max",
+  "brand": "Vivo",
+  "cat": "Smartphones",
+  "price": null,
+  "price_pkr": null,
+  "path": "phones/vivo-y700-pro-max-5g.html",
+  "sb": 11
+ },
+ {
+  "slug": "vivo-y700-pro-lite-edition-5g",
+  "name": "vivo Y700 Pro Lite Edition",
+  "brand": "Vivo",
+  "cat": "Smartphones",
+  "price": null,
+  "price_pkr": null,
+  "path": "phones/vivo-y700-pro-lite-edition-5g.html",
+  "sb": 11
+ },
+ {
+  "slug": "xiaomi-redmi-a8-pro-5g",
+  "name": "Xiaomi Redmi A8 Pro 5G",
+  "brand": "Xiaomi",
+  "cat": "Smartphones",
+  "price": null,
+  "price_pkr": null,
+  "path": "phones/xiaomi-redmi-a8-pro-5g.html",
+  "sb": 5
+ },
+ {
   "slug": "samsung-galaxy-tab-s8",
   "name": "Samsung Galaxy Tab S8",
   "brand": "Samsung",

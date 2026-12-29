@@ -7434,6 +7434,51 @@
   "Colors": "Black (leaked images; other colours not confirmed)",
   "Variants": "Price not announced (predecessor OnePlus N6 Lite starts at INR 15,499 in India, for reference only)"
  },
+ "htc-wildfire-e9-plus": {
+  "Launch Year": "2026 (Launched internationally in late December 2026; on sale at retailers in Saudi Arabia, Qatar and Nepal; Pakistan launch not announced)",
+  "Region": "International (Saudi Arabia, Qatar, Nepal confirmed; Pakistan launch and price not announced - PKR price is Expected, converted from the verified Qatar price of about $200)",
+  "Network": "GSM / HSPA / LTE (dual SIM, 4G)",
+  "Body": "172.2 x 79 x 9.2 mm, 225 g",
+  "Display": "6.75 inches IPS LCD, 720 x 1600 pixels, 20:9 ratio, 120Hz",
+  "Chipset": "Unisoc T7300 (octa-core, up to 2.2 GHz), Mali-G57 GPU",
+  "Memory": "256 GB storage, 8 GB RAM (plus up to 16 GB virtual RAM), microSDXC up to 512 GB",
+  "Main Camera": "64 MP wide with autofocus + 0.3 MP secondary",
+  "Selfie Camera": "13 MP",
+  "Battery": "6,800 mAh, 18W wired charging (USB Type-C)",
+  "Features": "Android 16, Wi-Fi 5, Bluetooth 5.4, NFC, fingerprint sensor, face unlock, 3.5mm headphone jack",
+  "Colors": "Black, Orange",
+  "Variants": "8GB/256GB - about $200 in Qatar (QAR 729), about $205 in Saudi Arabia (SAR 770), about $249 in Nepal; Pakistan price not announced, Rs 54,999 Expected"
+ },
+ "vivo-y700-pro-max-5g": {
+  "Launch Year": "2027 (Upcoming - vivo officially confirmed the China launch on 5 January 2027; pre-orders open in China; price not announced; global / Pakistan launch not announced; only the specs below are confirmed so far, full specs at launch)",
+  "Region": "China (first; global and Pakistan launch not announced)",
+  "Network": "GSM / HSPA / LTE / 5G (expected)",
+  "Body": "Thickened microcrystalline front glass, aerospace-grade aluminium alloy frame, industry-leading waterproofing with acoustic breathable membranes (vivo confirmed; IP rating not announced yet)",
+  "Battery": "12,300 mAh (vivo confirmed - the largest battery vivo has put in a phone; charging speed not announced yet)",
+  "Colors": "Black, Burgundy, Beige",
+  "Variants": "Price not announced"
+ },
+ "vivo-y700-pro-lite-edition-5g": {
+  "Launch Year": "2027 (Upcoming - vivo officially confirmed the China launch on 5 January 2027 alongside the Y700 Pro Max; pre-orders open in China; price not announced; global / Pakistan launch not announced; only the specs below are confirmed so far, full specs at launch)",
+  "Region": "China (first; global and Pakistan launch not announced)",
+  "Network": "GSM / HSPA / LTE / 5G (expected)",
+  "Body": "IP69 dust and water resistance (vivo confirmed)",
+  "Display": "1.5K resolution display (vivo confirmed; size and refresh rate not announced yet)",
+  "Chipset": "MediaTek Dimensity 7400 Full Power Edition (vivo confirmed)",
+  "Main Camera": "50 MP main camera (vivo confirmed)",
+  "Selfie Camera": "50 MP (vivo confirmed)",
+  "Variants": "Price not announced"
+ },
+ "xiaomi-redmi-a8-pro-5g": {
+  "Launch Year": "2027 (Upcoming - Redmi officially confirmed the India launch on 11 January 2027; more details to be revealed between 30 December 2026 and 8 January 2027; price not announced; Pakistan launch not announced; only the specs below are confirmed so far, full specs at launch)",
+  "Region": "India (first; other markets and Pakistan launch not announced)",
+  "Network": "GSM / HSPA / LTE / 5G",
+  "Chipset": "Qualcomm Snapdragon (exact model not announced yet - confirmed by Redmi, switching from the Unisoc chip in the Redmi A7 Pro 5G)",
+  "Main Camera": "50 MP single rear AI camera (Redmi confirmed)",
+  "Battery": "Large 'marathon' battery (Redmi confirmed; capacity and charging speed not announced yet)",
+  "Colors": "Black, Green, Pink",
+  "Variants": "Price not announced (predecessor Redmi A7 Pro 5G launched in India at INR 12,499, for reference only)"
+ },
  "samsung-galaxy-tab-s8": {
   "Launch Year": "2022 (announced 2022, February 09)",
   "Region": "Global",

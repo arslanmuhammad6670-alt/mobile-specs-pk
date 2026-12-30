@@ -3955,6 +3955,36 @@
   "sb": 5
  },
  {
+  "slug": "vivo-t6-lite-5g",
+  "name": "vivo T6 Lite 5G",
+  "brand": "Vivo",
+  "cat": "Smartphones",
+  "price": null,
+  "price_pkr": null,
+  "path": "phones/vivo-t6-lite-5g.html",
+  "sb": 6
+ },
+ {
+  "slug": "vivo-iqoo-16r-5g",
+  "name": "vivo iQOO 16R",
+  "brand": "Vivo",
+  "cat": "Smartphones",
+  "price": null,
+  "price_pkr": null,
+  "path": "phones/vivo-iqoo-16r-5g.html",
+  "sb": 16
+ },
+ {
+  "slug": "vivo-pad-fe",
+  "name": "vivo Pad FE",
+  "brand": "Vivo",
+  "cat": "Tablets",
+  "price": null,
+  "price_pkr": null,
+  "path": "tablets/vivo-pad-fe.html",
+  "sb": 15
+ },
+ {
   "slug": "samsung-galaxy-tab-s8",
   "name": "Samsung Galaxy Tab S8",
   "brand": "Samsung",

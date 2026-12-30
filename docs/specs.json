@@ -7479,6 +7479,43 @@
   "Colors": "Black, Green, Pink",
   "Variants": "Price not announced (predecessor Redmi A7 Pro 5G launched in India at INR 12,499, for reference only)"
  },
+ "vivo-t6-lite-5g": {
+  "Launch Year": "2027 (Upcoming - vivo officially started teasing the T6 Lite 5G in India on 30 December 2026 via a Flipkart Coming Soon page; exact launch date not announced yet, more details promised 31 December 2026 at 12 PM IST; price not announced; Pakistan launch not announced; only the specs below are confirmed so far, full specs at launch)",
+  "Region": "India (first, Flipkart exclusive; other markets and Pakistan launch not announced)",
+  "Network": "GSM / HSPA / LTE / 5G",
+  "Body": "Glossy rear panel with wave-like pattern, flat metallic-finish frame, square-ish camera module with two circular cutouts, LED flash and ring-shaped element (vivo teaser image)",
+  "Main Camera": "Dual rear camera setup (vivo teaser image; megapixels not announced yet)",
+  "Battery": "6,500 mAh (vivo confirmed; charging speed not announced yet)",
+  "Features": "OriginOS (vivo confirmed; version not named yet), 'Get. Set. Turbo' tagline",
+  "Colors": "Light blue / silver colourway shown in teaser (official colour name not announced yet)",
+  "Variants": "Price not announced"
+ },
+ "vivo-iqoo-16r-5g": {
+  "Launch Year": "2027 (Upcoming - surfaced in a China Telecom carrier listing with a 13 January 2027 China launch date attached, reported by GSMArena 26 December 2026; iQOO has not officially announced it yet; price not announced; global / Pakistan launch not announced; specs below are from the carrier listing, to be confirmed at launch; note the iQOO 16s was certified as 16R in some markets, but this listing describes a substantially different phone)",
+  "Region": "China (first, per China Telecom listing; other markets and Pakistan launch not announced)",
+  "Network": "GSM / HSPA / LTE / 5G (expected)",
+  "Body": "157.55 x 74.73 x 8.3 mm, 214 g, glass fiber and glass body (carrier listing)",
+  "Display": "6.59 inches (carrier listing; panel type and resolution not listed yet)",
+  "Chipset": "MediaTek Dimensity 9500M (binned Dimensity 9500 with one fewer GPU core, carrier listing)",
+  "Memory": "12 GB / 16 GB RAM, 256 GB / 512 GB storage (carrier listing)",
+  "Main Camera": "200 MP main camera with OIS + 50 MP + 8 MP triple rear camera (carrier listing; roles of the 50 MP and 8 MP units not specified)",
+  "Selfie Camera": "32 MP (carrier listing)",
+  "Battery": "9,100 mAh, 100W wired charging (carrier listing)",
+  "Features": "Android 17 (carrier listing)",
+  "Colors": "Nightfall, Cloud Watching, Listening to Bamboo (machine-translated colour names from the carrier listing)",
+  "Variants": "Price not announced"
+ },
+ "vivo-pad-fe": {
+  "Launch Year": "2027 (Upcoming - unannounced tablet, model number VP2601, appeared in the Google Play Console and certification databases in December 2026, reported by GSMArena 29 December 2026; launch date and price not announced; Pakistan launch not announced; specs below are from the Play Console / certification listings, to be confirmed at launch)",
+  "Region": "International (certified in India (BIS, 21 December 2026), Malaysia, Taiwan, Europe and UAE; Pakistan launch not announced)",
+  "Network": "Wi-Fi only (UAE TDRA certification listing)",
+  "Display": "1200 x 1920 pixels resolution (Google Play Console listing; screen size not listed yet)",
+  "Chipset": "Unisoc T7300 (6 nm, 2x Cortex-A78 at 2.2 GHz + 6x Cortex-A55 at 2.0 GHz, Mali-G57 GPU)",
+  "Memory": "4 GB RAM (Google Play Console listing; storage not listed yet)",
+  "Battery": "15W wired charging (TÜV Rheinland certification; battery capacity not listed yet)",
+  "Features": "Android 17 (Google Play Console listing)",
+  "Variants": "Price not announced"
+ },
  "samsung-galaxy-tab-s8": {
   "Launch Year": "2022 (announced 2022, February 09)",
   "Region": "Global",

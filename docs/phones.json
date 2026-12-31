@@ -3985,6 +3985,30 @@
   "sb": 15
  },
  {
+  "slug": "oppo-a7c",
+  "name": "Oppo A7c",
+  "brand": "Oppo",
+  "cat": "Smartphones",
+  "price": 210,
+  "price_pkr": 57999,
+  "path": "phones/oppo-a7c.html",
+  "sb": 10,
+  "exp": 1,
+  "pl": "Expected price"
+ },
+ {
+  "slug": "honor-play-90-pro-5g",
+  "name": "Honor Play 90 Pro",
+  "brand": "Honor",
+  "cat": "Smartphones",
+  "price": 387,
+  "price_pkr": 106999,
+  "path": "phones/honor-play-90-pro-5g.html",
+  "sb": 6,
+  "exp": 1,
+  "pl": "Expected price"
+ },
+ {
   "slug": "samsung-galaxy-tab-s8",
   "name": "Samsung Galaxy Tab S8",
   "brand": "Samsung",

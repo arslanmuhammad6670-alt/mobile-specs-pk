@@ -7297,11 +7297,14 @@
   "Variants": "Price not announced; full specifications not yet revealed"
  },
  "huawei-nova-17-se-5g": {
-  "Launch Year": "2027 (Upcoming - Huawei officially confirmed the nova 17 series China launch on 5 January 2027; only the nova 17 View is officially confirmed so far, the nova 17 SE / Super Edition is from leaks; Pakistan launch not announced)",
+  "Launch Year": "2027 (Upcoming - Huawei officially confirmed the nova 17 series China launch on 5 January 2027; the nova 17 SE, also called the Super Edition, was officially teased on 31 December 2026 with reservations open in China; price not announced; Pakistan launch not announced)",
   "Region": "China (first; other markets and Pakistan not announced)",
-  "Chipset": "Kirin 9010S (leaked, unconfirmed)",
-  "Battery": "10,000 mAh (rumoured, unconfirmed)",
-  "Variants": "Price not announced; full specifications not yet revealed"
+  "Body": "Rectangular rear camera island with three sensors and pill-shaped LED flash (confirmed design)",
+  "Chipset": "Kirin 8020 (leaked, unconfirmed - earlier reports tipped Kirin 9010S; Huawei has not confirmed the chipset)",
+  "Memory": "256GB / 512GB storage (confirmed); RAM not announced yet",
+  "Battery": "12,100 mAh typical capacity, 11,800 mAh rated (Huawei confirmed 31 December 2026; charging speed not announced yet)",
+  "Colors": "Phantom Night Black, Velvet Red, Zero Degree White (confirmed)",
+  "Variants": "Price not announced; full specifications to be revealed at launch"
  },
  "nothing-phone-(4c)-5g": {
   "Launch Year": "2026 (Launched in India on 28 December 2026; on sale in India from 8 January 2027 via Flipkart, Croma, Reliance Digital and Vijay Sales; Pakistan / global launch not announced)",
@@ -7515,6 +7518,36 @@
   "Battery": "15W wired charging (TÜV Rheinland certification; battery capacity not listed yet)",
   "Features": "Android 17 (Google Play Console listing)",
   "Variants": "Price not announced"
+ },
+ "oppo-a7c": {
+  "Launch Year": "2026 (Launched in Egypt on 31 December 2026, listed on Oppo's official Egypt website and in stock at Egyptian retailers; Pakistan launch not announced)",
+  "Region": "Egypt (first; other markets and Pakistan launch not announced - PKR price is Expected, converted from the verified Egypt price of EGP 11,500)",
+  "Network": "GSM / HSPA / LTE (dual SIM, 4G, no 5G)",
+  "Body": "166.48 x 78.23 x 8.95 mm, about 215 g, IP64 dust and splash resistant",
+  "Display": "6.75 inches LCD, 1570 x 720 pixels, adaptive 60/90/120Hz, 700 nits typical, 900 nits high-brightness mode",
+  "Chipset": "Unisoc T7250 octa-core",
+  "Memory": "64GB / 128GB UFS 2.2 storage, 4GB LPDDR4X RAM, microSD card slot",
+  "Main Camera": "13 MP wide, f/2.2, autofocus, 1080p video at 30fps",
+  "Selfie Camera": "5 MP",
+  "Battery": "7,000 mAh, 15W wired charging (USB Type-C), 5W reverse wired charging via USB OTG",
+  "Features": "Wi-Fi 5, Bluetooth 5.2, side-mounted fingerprint sensor, 3.5mm headphone jack",
+  "Colors": "Feather White, Rock Grey",
+  "Variants": "4GB/64GB - EGP 11,500 in Egypt; 4GB/128GB - EGP 13,590 in Egypt; Pakistan price not announced"
+ },
+ "honor-play-90-pro-5g": {
+  "Launch Year": "2026 (Quietly launched in China in late December 2026, listed in Honor's official China online store; Pakistan launch not announced; note: its model number MRK-AN00 is the same as the Honor Play11 launched in China in September 2026, so the hardware is closely related)",
+  "Region": "China (only so far; other markets and Pakistan launch not announced - PKR price is Expected, converted from the verified China price of CNY 2,599)",
+  "Network": "GSM / HSPA / LTE / 5G",
+  "Body": "168.3 x 78.5 x 8.3 mm, 216.5 g, IP68/IP69/IP69K dust and water resistant",
+  "Display": "6.87 inches LCD, 1592 x 720 pixels, 120Hz, up to 1,020 nits",
+  "Chipset": "Qualcomm Snapdragon 4 Gen 4",
+  "Memory": "256GB storage, 6GB / 8GB RAM",
+  "Main Camera": "50 MP wide, LED flash",
+  "Selfie Camera": "5 MP",
+  "Battery": "8,300 mAh typical (7,900 mAh rated), 45W wired fast charging, reverse wired charging",
+  "Features": "Android 16, MagicOS 10, NFC, side-mounted fingerprint sensor",
+  "Colors": "Midnight Black, Sunrise Orange, Snowfield White",
+  "Variants": "6GB/256GB - CNY 2,599 in China; 8GB/256GB - CNY 2,899 in China; Pakistan price not announced"
  },
  "samsung-galaxy-tab-s8": {
   "Launch Year": "2022 (announced 2022, February 09)",

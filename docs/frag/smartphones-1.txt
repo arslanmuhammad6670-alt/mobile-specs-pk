@@ -1,6 +1,6 @@
 <div class="card" data-name="hmd rise hmd smartphones" data-brand="HMD" data-price="29999" data-year="2026">
 <span class="badge cont">Continued</span>
-<picture><source type="image/webp" srcset="img/hmd-rise/main.webp"><img class="cardimg" src="img/hmd-rise/main.jpg" alt="HMD Rise" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/hmd-rise/main-card.webp"><img class="cardimg" src="img/hmd-rise/main-card.jpg" alt="HMD Rise" width="480" height="461" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/hmd-rise.html">HMD Rise</a></p>
@@ -10,7 +10,7 @@
 <a class="btn alt" href="compare.html?a=hmd-rise">Compare</a></div>
 </div></div><div class="card" data-name="htc wildfire e9 plus htc smartphones" data-brand="HTC" data-price="54999" data-year="2026">
 <span class="badge cont">Continued</span>
-<picture><source type="image/webp" srcset="img/htc-wildfire-e9-plus/main.webp"><img class="cardimg" src="img/htc-wildfire-e9-plus/main.jpg" alt="HTC Wildfire E9 Plus" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="img/htc-wildfire-e9-plus/main-card.webp"><img class="cardimg" src="img/htc-wildfire-e9-plus/main-card.jpg" alt="HTC Wildfire E9 Plus" width="480" height="270" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/htc-wildfire-e9-plus.html">HTC Wildfire E9 Plus</a></p>
@@ -1690,7 +1690,7 @@
 <a class="btn alt" href="compare.html?a=oppo-a7-ultra">Compare</a></div>
 </div></div><div class="card" data-name="oppo a7c oppo smartphones" data-brand="Oppo" data-price="57999" data-year="2026">
 <span class="badge cont">Continued</span>
-<div class="cardph">📱</div>
+<picture><source type="image/webp" srcset="img/oppo-a7c/main-card.webp"><img class="cardimg" src="img/oppo-a7c/main-card.jpg" alt="Oppo A7c" width="480" height="270" loading="lazy"></picture>
 <div class="cbody">
 <span class="cat">Smartphones</span>
 <p class="ct"><a href="phones/oppo-a7c.html">Oppo A7c</a></p>

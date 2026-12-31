@@ -364,7 +364,13 @@ EXPECTED_SLUGS = {
     # watch 2026-12-25: Honor Tablet X10 Note finalised (China announced
     # 25 Dec 2026, first sale 30 Dec, verified list CNY 1,899 -> Expected
     # at CNY x 41.3, floor ...999 = Rs 77,999); not officially in Pakistan.
-    "honor-tablet-x10-note"}
+    "honor-tablet-x10-note",
+    # nightly 2027-01-01: Oppo A7c (Egypt launch 31 Dec 2026, verified
+    # EGP 11,500 -> Expected at site EGP rate, floor ...999 = Rs 57,999)
+    # + Honor Play 90 Pro (China launch late Dec 2026, verified list
+    # CNY 2,599 -> Expected at CNY x 41.3, floor ...999 = Rs 106,999);
+    # neither officially in Pakistan.
+    "oppo-a7c", "honor-play-90-pro-5g"}
 for _d in ALL:
     _d["price_expected"] = _d["slug"] in EXPECTED_SLUGS
 

@@ -1,0 +1,144 @@
+[
+ {
+  "brand": "Oppo",
+  "cat": "Smartphones",
+  "hl": [
+   "6.75\" HD+ 120Hz LCD",
+   "Unisoc T7250",
+   "13MP rear camera",
+   "7,000 mAh, 15W charging"
+  ],
+  "name": "Oppo A7c",
+  "price": 57999,
+  "price_src": "approx",
+  "rows": [
+   [
+    "Launch Year",
+    "2026 (Launched in Egypt on 31 December 2026, listed on Oppo's official Egypt website and in stock at Egyptian retailers; Pakistan launch not announced)"
+   ],
+   [
+    "Region",
+    "Egypt (first; other markets and Pakistan launch not announced - PKR price is Expected, converted from the verified Egypt price of EGP 11,500)"
+   ],
+   [
+    "Network",
+    "GSM / HSPA / LTE (dual SIM, 4G, no 5G)"
+   ],
+   [
+    "Body",
+    "166.48 x 78.23 x 8.95 mm, about 215 g, IP64 dust and splash resistant"
+   ],
+   [
+    "Display",
+    "6.75 inches LCD, 1570 x 720 pixels, adaptive 60/90/120Hz, 700 nits typical, 900 nits high-brightness mode"
+   ],
+   [
+    "Chipset",
+    "Unisoc T7250 octa-core"
+   ],
+   [
+    "Memory",
+    "64GB / 128GB UFS 2.2 storage, 4GB LPDDR4X RAM, microSD card slot"
+   ],
+   [
+    "Main Camera",
+    "13 MP wide, f/2.2, autofocus, 1080p video at 30fps"
+   ],
+   [
+    "Selfie Camera",
+    "5 MP"
+   ],
+   [
+    "Battery",
+    "7,000 mAh, 15W wired charging (USB Type-C), 5W reverse wired charging via USB OTG"
+   ],
+   [
+    "Features",
+    "Wi-Fi 5, Bluetooth 5.2, side-mounted fingerprint sensor, 3.5mm headphone jack"
+   ],
+   [
+    "Colors",
+    "Feather White, Rock Grey"
+   ],
+   [
+    "Variants",
+    "4GB/64GB - EGP 11,500 in Egypt; 4GB/128GB - EGP 13,590 in Egypt; Pakistan price not announced"
+   ]
+  ],
+  "slug": "oppo-a7c",
+  "source": "https://www.gizmochina.com/2026/12/31/oppo-a7c-launch-specs/",
+  "year": 2026,
+  "tag": "Egypt launch: 6.75\" 120Hz display aur 7,000 mAh battery wala budget phone"
+ },
+ {
+  "brand": "Honor",
+  "cat": "Smartphones",
+  "hl": [
+   "6.87\" HD+ 120Hz LCD",
+   "Snapdragon 4 Gen 4",
+   "50MP rear camera",
+   "8,300 mAh, 45W charging"
+  ],
+  "name": "Honor Play 90 Pro",
+  "price": 106999,
+  "price_src": "approx",
+  "rows": [
+   [
+    "Launch Year",
+    "2026 (Quietly launched in China in late December 2026, listed in Honor's official China online store; Pakistan launch not announced; note: its model number MRK-AN00 is the same as the Honor Play11 launched in China in September 2026, so the hardware is closely related)"
+   ],
+   [
+    "Region",
+    "China (only so far; other markets and Pakistan launch not announced - PKR price is Expected, converted from the verified China price of CNY 2,599)"
+   ],
+   [
+    "Network",
+    "GSM / HSPA / LTE / 5G"
+   ],
+   [
+    "Body",
+    "168.3 x 78.5 x 8.3 mm, 216.5 g, IP68/IP69/IP69K dust and water resistant"
+   ],
+   [
+    "Display",
+    "6.87 inches LCD, 1592 x 720 pixels, 120Hz, up to 1,020 nits"
+   ],
+   [
+    "Chipset",
+    "Qualcomm Snapdragon 4 Gen 4"
+   ],
+   [
+    "Memory",
+    "256GB storage, 6GB / 8GB RAM"
+   ],
+   [
+    "Main Camera",
+    "50 MP wide, LED flash"
+   ],
+   [
+    "Selfie Camera",
+    "5 MP"
+   ],
+   [
+    "Battery",
+    "8,300 mAh typical (7,900 mAh rated), 45W wired fast charging, reverse wired charging"
+   ],
+   [
+    "Features",
+    "Android 16, MagicOS 10, NFC, side-mounted fingerprint sensor"
+   ],
+   [
+    "Colors",
+    "Midnight Black, Sunrise Orange, Snowfield White"
+   ],
+   [
+    "Variants",
+    "6GB/256GB - CNY 2,599 in China; 8GB/256GB - CNY 2,899 in China; Pakistan price not announced"
+   ]
+  ],
+  "slug": "honor-play-90-pro-5g",
+  "source": "https://www.gsmarena.com/honor_play_90_pro_makes_a_silent_debut_with_an_8300_mah_battery-news-76129.php",
+  "year": 2026,
+  "tag": "China launch: 8,300 mAh battery aur IP69K rating wala budget phone"
+ }
+]

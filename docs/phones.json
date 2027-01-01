@@ -4009,6 +4009,16 @@
   "pl": "Expected price"
  },
  {
+  "slug": "motorola-razr-27-5g",
+  "name": "Motorola Razr 27",
+  "brand": "Motorola",
+  "cat": "Smartphones",
+  "price": null,
+  "price_pkr": null,
+  "path": "phones/motorola-razr-27-5g.html",
+  "sb": 13
+ },
+ {
   "slug": "samsung-galaxy-tab-s8",
   "name": "Samsung Galaxy Tab S8",
   "brand": "Samsung",

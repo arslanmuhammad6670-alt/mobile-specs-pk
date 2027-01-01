@@ -1,4 +1,14 @@
-<div class="card" data-name="tecno spark 8p tecno smartphones" data-brand="Tecno" data-price="30999" data-year="2021">
+<div class="card" data-name="tecno spark 8 pro tecno smartphones" data-brand="Tecno" data-price="43999" data-year="2021">
+<span class="badge disc">Discontinued</span>
+<picture><source type="image/webp" srcset="img/tecno-spark-8-pro/main-card.webp"><img class="cardimg" src="img/tecno-spark-8-pro/main-card.jpg" alt="Tecno Spark 8 Pro" width="480" height="480" loading="lazy"></picture>
+<div class="cbody">
+<span class="cat">Smartphones</span>
+<p class="ct"><a href="phones/tecno-spark-8-pro.html">Tecno Spark 8 Pro</a></p>
+<div class="price"><span class="prc" data-pkr="43999"><b class="pkrv">Rs 43,999</b> <span class="usdv">$159</span></span><span class="plabel">Official price · Pakistan</span></div><div class="spec">6.8&quot; display</div><div class="spec">Mediatek MT6769Z Helio G85</div><div class="spec">4 / 6 GB RAM</div><div class="spec">5000 mAh</div>
+<div class="spec">6.8&quot; display · Mediatek MT6769Z Helio G85 · 4 / 6 GB RAM · 5000 mAh</div>
+<div class="btnrow"><a class="btn" href="phones/tecno-spark-8-pro.html">Full Specs</a>
+<a class="btn alt" href="compare.html?a=tecno-spark-8-pro">Compare</a></div>
+</div></div><div class="card" data-name="tecno spark 8p tecno smartphones" data-brand="Tecno" data-price="30999" data-year="2021">
 <span class="badge disc">Discontinued</span>
 <picture><source type="image/webp" srcset="img/tecno-spark-8p/main-card.webp"><img class="cardimg" src="img/tecno-spark-8p/main-card.jpg" alt="Tecno Spark 8p" width="480" height="480" loading="lazy"></picture>
 <div class="cbody">
@@ -3988,14 +3998,4 @@
 <div class="spec">6.56&quot; display · Exynos 1080 · 8 / 12 GB RAM · 4300 mAh</div>
 <div class="btnrow"><a class="btn" href="phones/vivo-x60.html">Full Specs</a>
 <a class="btn alt" href="compare.html?a=vivo-x60">Compare</a></div>
-</div></div><div class="card" data-name="vivo x60 pro 5g vivo smartphones" data-brand="Vivo" data-price="186999" data-year="2020">
-<span class="badge disc">Discontinued</span>
-<picture><source type="image/webp" srcset="img/vivo-x60-pro-5g/main-card.webp"><img class="cardimg" src="img/vivo-x60-pro-5g/main-card.jpg" alt="Vivo X60 Pro 5G" width="480" height="480" loading="lazy"></picture>
-<div class="cbody">
-<span class="cat">Smartphones</span>
-<p class="ct"><a href="phones/vivo-x60-pro-5g.html">Vivo X60 Pro 5G</a></p>
-<div class="price"><span class="prc" data-pkr="186999"><b class="pkrv">Rs 186,999</b> <span class="usdv">$676</span></span><span class="plabel">Estimated price</span></div><div class="spec">6.56&quot; display</div><div class="spec">Exynos 1080</div><div class="spec">12 GB RAM</div><div class="spec">4200 mAh</div>
-<div class="spec">6.56&quot; display · Exynos 1080 · 12 GB RAM · 4200 mAh</div>
-<div class="btnrow"><a class="btn" href="phones/vivo-x60-pro-5g.html">Full Specs</a>
-<a class="btn alt" href="compare.html?a=vivo-x60-pro-5g">Compare</a></div>
 </div></div>

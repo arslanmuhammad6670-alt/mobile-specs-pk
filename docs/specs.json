@@ -7020,8 +7020,8 @@
   "Variants": "China prices: CNY 1,899 (6/128), CNY 2,099 (6/256), CNY 2,399 (8/256), CNY 2,799 (8/512); Pakistan price is Expected (converted from CNY 1,899), not officially launched in Pakistan"
  },
  "motorola-razr-flex-27-5g": {
-  "Launch Year": "2027 (Upcoming — Motorola officially teased 'a whole new way to flex, coming soon. January 6, 2027' for CES 2027 on 14 December 2026; the Razr Flex 27 name is rumoured and not confirmed by Motorola; price and Pakistan launch not announced; specs below are leaked/rumoured, final specs at launch)",
-  "Region": "Global (CES 2027 unveiling; model XT2761 in certification filings; markets not announced)",
+  "Launch Year": "2027 (Upcoming - Motorola officially teased a CES 2027 unveiling on 6 January 2027; in China the same phone is officially named moto razr X with reservations open on Lenovo China / JD and a 7 January 2027 launch; the global Razr Flex 27 name is from leaks and not confirmed by Motorola; price and Pakistan launch not announced; specs below are leaked/rumoured, final specs at launch)",
+  "Region": "China as moto razr X (launch 7 January 2027, reservations open) and global as Motorola Razr Flex 27 (rumoured name, CES 2027 unveiling 6 January 2027; other markets and Pakistan not announced)",
   "Network": "GSM / HSPA / LTE / 5G (rumoured)",
   "Display": "6.92 inches foldable OLED inner display, 1728 x 2364 pixels, 165Hz (rumoured); 4.97 inches OLED cover display, 1140 x 1736 pixels (rumoured)",
   "Operating System": "Android 17 (certification filings)",
@@ -7324,16 +7324,16 @@
   "Variants": "4 GB / 128 GB - INR 23,999 in India (INR 21,999 effective with bank offer); Pakistan price Expected (converted from India price, not officially launched in Pakistan)"
  },
  "wobble-speed-5g": {
-  "Launch Year": "2026 (Announced in India 23 December 2026 by Indkal Technologies; exact price and sale date not announced; Pakistan launch not announced)",
+  "Launch Year": "2027 (Upcoming - Wobble confirmed the Speed 5G will launch in India on 5 January 2027 at 12 PM IST via Flipkart; exact price not announced, confirmed under INR 20,000; Pakistan launch not announced)",
   "Region": "India (first; other markets and Pakistan not announced)",
   "Network": "GSM / HSPA / LTE / 5G",
-  "Display": "FHD+ display (size, panel type and refresh rate not announced)",
-  "Chipset": "MediaTek Dimensity 6300 (6 nm)",
+  "Display": "6.78 inches Full HD+ flat display, 120Hz refresh rate, 240Hz touch sampling rate, hole-punch selfie camera (Flipkart microsite)",
+  "Chipset": "MediaTek Dimensity 6300 (6 nm), octa-core up to 2.4 GHz",
   "Memory": "Three RAM / storage configurations confirmed, capacities not announced",
-  "Main Camera": "64 MP Sony sensor, circular rear camera module with secondary camera and LED flash (secondary details not announced)",
+  "Main Camera": "64 MP Sony LYTIA main camera, f/1.89 + 2 MP macro camera, f/2.4 + auxiliary sensor, LED flash, circular rear camera module",
   "Battery": "6,000 mAh (charging speed not announced)",
   "Colors": "Cherry Red, Velocity Blue, Frost Silver",
-  "Variants": "Price not announced; confirmed under INR 20,000 in India, sold via Flipkart and other retail channels"
+  "Variants": "Price not announced; confirmed under INR 20,000 in India, sold via Flipkart and offline retail"
  },
  "oneplus-16r-5g": {
   "Launch Year": "2027 (Upcoming - India launch tipped for January 2027; OnePlus has not confirmed the phone, its name, date or price; Pakistan launch not announced; specs below are leaked)",
@@ -7483,14 +7483,18 @@
   "Variants": "Price not announced (predecessor Redmi A7 Pro 5G launched in India at INR 12,499, for reference only)"
  },
  "vivo-t6-lite-5g": {
-  "Launch Year": "2027 (Upcoming - vivo officially started teasing the T6 Lite 5G in India on 30 December 2026 via a Flipkart Coming Soon page; exact launch date not announced yet, more details promised 31 December 2026 at 12 PM IST; price not announced; Pakistan launch not announced; only the specs below are confirmed so far, full specs at launch)",
+  "Launch Year": "2027 (Upcoming - vivo confirmed the T6 Lite 5G will launch in India on 5 January 2027 at 12 PM IST, revealed 31 December 2026 on Flipkart and vivo India pages; price not announced; Pakistan launch not announced; confirmed specs below are from vivo, leaked items are labelled)",
   "Region": "India (first, Flipkart exclusive; other markets and Pakistan launch not announced)",
   "Network": "GSM / HSPA / LTE / 5G",
-  "Body": "Glossy rear panel with wave-like pattern, flat metallic-finish frame, square-ish camera module with two circular cutouts, LED flash and ring-shaped element (vivo teaser image)",
-  "Main Camera": "Dual rear camera setup (vivo teaser image; megapixels not announced yet)",
-  "Battery": "6,500 mAh (vivo confirmed; charging speed not announced yet)",
-  "Features": "OriginOS (vivo confirmed; version not named yet), 'Get. Set. Turbo' tagline",
-  "Colors": "Light blue / silver colourway shown in teaser (official colour name not announced yet)",
+  "Body": "8.39 mm thick, IP65 dust and water resistance (vivo confirmed); glossy rear panel with wave-like pattern, square-ish camera module with two circular cutouts and LED flash (vivo teaser image)",
+  "Display": "120Hz refresh rate, up to 1,200 nits brightness, TÜV Rheinland eye protection (vivo confirmed); 6.74 inches IPS LCD, 720 x 1600 pixels (leaked, not confirmed by vivo)",
+  "Chipset": "MediaTek Dimensity 6300 (leaked, not confirmed by vivo)",
+  "Memory": "4 GB / 64 GB, 4 GB / 128 GB, 6 GB / 128 GB (leaked variants, not confirmed by vivo)",
+  "Main Camera": "50 MP main rear camera (vivo confirmed), dual rear camera setup",
+  "Selfie Camera": "5 MP (leaked, not confirmed by vivo)",
+  "Battery": "6,500 mAh, 44W FlashCharge wired charging, reverse charging (vivo confirmed)",
+  "Features": "OriginOS with AI features (vivo confirmed; version not named yet), side-mounted fingerprint sensor (leaked)",
+  "Colors": "Wave Blue, Twilight Shadow",
   "Variants": "Price not announced"
  },
  "vivo-iqoo-16r-5g": {
@@ -7548,6 +7552,20 @@
   "Features": "Android 16, MagicOS 10, NFC, side-mounted fingerprint sensor",
   "Colors": "Midnight Black, Sunrise Orange, Snowfield White",
   "Variants": "6GB/256GB - CNY 2,599 in China; 8GB/256GB - CNY 2,899 in China; Pakistan price not announced"
+ },
+ "motorola-razr-27-5g": {
+  "Launch Year": "2027 (Upcoming - Motorola Razr 27 name confirmed by certification in December 2026 and marketing images leaked 31 December 2026; announcement expected 6 January 2027 at CES 2027 alongside the Razr Flex 27, not confirmed by Motorola; price and Pakistan launch not announced; specs below are leaked/rumoured, final specs at launch)",
+  "Region": "Global (expected CES 2027 unveiling; markets and Pakistan launch not announced)",
+  "Network": "GSM / HSPA / LTE / 5G (expected)",
+  "Body": "Flip-style foldable, textured plastic lower rear panel (leaked images); IP49 dust and water resistance (leaked)",
+  "Display": "6.9 inches foldable OLED inner display, 144Hz (leaked); 4.0 inches OLED cover display, 120Hz (leaked)",
+  "Chipset": "Not confirmed - leaks conflict between MediaTek Dimensity 7550X and Qualcomm Snapdragon 8 Gen 5",
+  "Memory": "8 GB RAM, 256 GB storage (leaked)",
+  "Main Camera": "50 MP main camera + 50 MP ultrawide camera (leaked)",
+  "Selfie Camera": "32 MP (leaked)",
+  "Battery": "5,000 mAh, 45W wired charging, 15W wireless charging (leaked)",
+  "Colors": "Dark green, light brown, light blue-green (leaked Pantone colours)",
+  "Variants": "Price not announced"
  },
  "samsung-galaxy-tab-s8": {
   "Launch Year": "2022 (announced 2022, February 09)",

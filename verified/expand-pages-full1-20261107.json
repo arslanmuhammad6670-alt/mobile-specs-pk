@@ -652,17 +652,24 @@
    "5000 mAh"
   ],
   "name": "Infinix Smart 20e",
-  "price": null,
-  "price_src": "approx",
-  "price_unverified": true,
+  "price": 37999,
+  "price_src": "https://priceoye.pk/mobiles/infinix/infinix-smart-20e",
   "rows": [
    [
+    "Launch Year",
+    "2026 (Announced October 2026; Pakistan retail started 1 January 2027)"
+   ],
+   [
     "Region",
-    "Global"
+    "Pakistan (officially available in Pakistan from 1 January 2027; also sold in other markets)"
+   ],
+   [
+    "Network",
+    "GSM / HSPA / LTE (dual SIM, 4G, no 5G)"
    ],
    [
     "Display",
-    "IPS LCD; 6.75 inches; 720 x 1576 pixels"
+    "IPS LCD, 6.75 inches, 720 x 1576 pixels, 120Hz"
    ],
    [
     "Operating System",
@@ -673,12 +680,8 @@
     "Unisoc T7250"
    ],
    [
-    "RAM",
-    "4 GB"
-   ],
-   [
-    "Storage",
-    "64GB/128GB"
+    "Memory",
+    "64GB / 128GB storage, 4GB / 6GB RAM"
    ],
    [
     "Main Camera",
@@ -690,17 +693,21 @@
    ],
    [
     "Battery",
-    "5000 mAh"
+    "5,000 mAh, 10W wired charging"
    ],
    [
-    "Charging",
-    "10W"
+    "Colors",
+    "Night Pulse, Silver Dancer, Deep Cherry, Hush Blue (Pakistan)"
+   ],
+   [
+    "Variants",
+    "4GB/64GB - Rs 37,999 in Pakistan; 6GB/128GB - Rs 50,000 in Pakistan"
    ]
   ],
   "slug": "infinix-smart-20e",
   "source": "",
   "tag": "6.75\" display · Unisoc T7250 · 4 GB RAM · 5000 mAh",
-  "year": null
+  "year": 2026
  },
  {
   "brand": "Samsung",

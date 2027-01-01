@@ -46990,11 +46990,11 @@
   "name": "Infinix Smart 20e",
   "brand": "Infinix",
   "cat": "Smartphones",
-  "price": null,
-  "price_pkr": null,
+  "price": 137,
+  "price_pkr": 37999,
   "path": "phones/infinix-smart-20e.html",
   "sb": 4,
-  "unv": 1
+  "pl": "Official price"
  },
  {
   "slug": "samsung-galaxy-mega-6.3",

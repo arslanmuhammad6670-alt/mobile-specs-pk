@@ -87663,16 +87663,18 @@
   "Battery": "Li-Po 3000 mAh"
  },
  "infinix-smart-20e": {
-  "Region": "Global",
-  "Display": "IPS LCD; 6.75 inches; 720 x 1576 pixels",
+  "Launch Year": "2026 (Announced October 2026; Pakistan retail started 1 January 2027)",
+  "Region": "Pakistan (officially available in Pakistan from 1 January 2027; also sold in other markets)",
+  "Network": "GSM / HSPA / LTE (dual SIM, 4G, no 5G)",
+  "Display": "IPS LCD, 6.75 inches, 720 x 1576 pixels, 120Hz",
   "Operating System": "Android 16, XOS 16.3",
   "Chipset": "Unisoc T7250",
-  "RAM": "4 GB",
-  "Storage": "64GB/128GB",
+  "Memory": "64GB / 128GB storage, 4GB / 6GB RAM",
   "Main Camera": "8 MP",
   "Selfie Camera": "5 MP",
-  "Battery": "5000 mAh",
-  "Charging": "10W"
+  "Battery": "5,000 mAh, 10W wired charging",
+  "Colors": "Night Pulse, Silver Dancer, Deep Cherry, Hush Blue (Pakistan)",
+  "Variants": "4GB/64GB - Rs 37,999 in Pakistan; 6GB/128GB - Rs 50,000 in Pakistan"
  },
  "samsung-galaxy-mega-6.3": {
   "Region": "Global",
